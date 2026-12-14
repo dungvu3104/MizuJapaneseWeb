@@ -226,5 +226,6 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 .acwho{flex:1;min-width:140px;display:flex;flex-direction:column;gap:3px}
 .acwho span{color:var(--mute);font-size:14px;overflow-wrap:anywhere}
 /* narrower screens: just the round Google button, so the section links keep their room */
-@media(max-width:1499px){.sxsign{width:44px;padding:0;justify-content:center}.sxsign span{display:none}}
+@media(max-width:1499px){.sxsign{width:44px;padding:0;justify-content:center}.sxsign span{display:none}
+ .sxsign:not([hidden])+.sxacct{width:44px;padding:0;justify-content:center;gap:0}.sxsign:not([hidden])+.sxacct .sxan{display:none}}
 @media(max-width:600px){.sxsign{height:40px;width:40px}}
