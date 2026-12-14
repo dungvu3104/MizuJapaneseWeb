@@ -1,0 +1,186 @@
+/* Mizu Japanese · Studio look (Dec 14)
+   Clean light canvas with a faint grid and soft glows, a sticky header with a pill nav,
+   eyebrow + big bold headings, rounded hairline cards, pill buttons, and smooth motion.
+   Loaded last, so it sits on top of the older sheets. The phone tab bar keeps its old look. */
+
+:root{
+ --sxe:cubic-bezier(.22,1,.36,1);
+ --sxcanvas:light-dark(#f7f9fc,#0d1016);
+ --sxcard:light-dark(#ffffff,#161a22);
+ --sxsoft:light-dark(#f1f4f8,#1d222c);
+ --sxline:light-dark(rgba(20,28,45,.09),rgba(255,255,255,.09));
+ --sxink:light-dark(#0f1420,#eef1f6);
+ --sxmute:light-dark(#566072,#a3abba);
+ --sxacc:light-dark(#2f62a8,#8db4ef);
+ --sxacc2:light-dark(#244e8a,#6f9ee6);
+ --sxsak:light-dark(#e2547f,#ff9dbb);
+ --sxtint:light-dark(rgba(47,98,168,.08),rgba(141,180,239,.12));
+ --sxsh:0 1px 2px rgba(16,24,40,.04),0 14px 34px -16px rgba(16,24,40,.16);
+ --sxshh:0 2px 4px rgba(16,24,40,.05),0 22px 44px -18px rgba(16,24,40,.24);
+ --sxhd:72px;
+}
+body{background:var(--sxcanvas)}
+
+/* ---------- Canvas: grid + soft drifting glows ---------- */
+.sxbg{position:fixed;inset:0;z-index:-3;pointer-events:none;overflow:hidden;background:var(--sxcanvas)}
+.sxbg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--sxline) 1px,transparent 1px),linear-gradient(90deg,var(--sxline) 1px,transparent 1px);background-size:56px 56px;background-position:center top;-webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 80%);mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 80%);opacity:.7}
+.sxbg i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;will-change:transform}
+.sxbg .g1{width:52vw;height:52vw;max-width:720px;max-height:720px;left:-14vw;top:-22vw;background:light-dark(rgba(84,140,220,.35),rgba(60,110,200,.28));animation:sxdrift 22s var(--sxe) infinite alternate}
+.sxbg .g2{width:44vw;height:44vw;max-width:620px;max-height:620px;right:-12vw;top:-14vw;background:light-dark(rgba(255,150,185,.32),rgba(220,90,140,.2));animation:sxdrift 26s var(--sxe) infinite alternate-reverse}
+.sxbg .g3{width:36vw;height:36vw;max-width:520px;max-height:520px;left:32vw;top:30vh;background:light-dark(rgba(120,200,230,.18),rgba(60,140,170,.12));animation:sxdrift 30s var(--sxe) infinite alternate}
+@keyframes sxdrift{to{transform:translate(6vw,5vh) scale(1.12)}}
+/* The anime wallpaper only shows when the user picked one in Me */
+body:not(.sxwall) .bgart,body:not(.sxwall) #livewall{display:none!important}
+body.sxwall .sxbg{background:transparent}
+body.sxwall .sxbg i,body.sxwall .sxbg::before{display:none}
+
+/* ---------- Top progress bar (page changes) ---------- */
+.sxbar{position:fixed;left:0;top:0;height:3px;width:100%;z-index:10000;pointer-events:none;transform-origin:0 50%;transform:scaleX(0);opacity:0;background:linear-gradient(90deg,var(--sxacc),var(--sxsak));border-radius:0 3px 3px 0;box-shadow:0 0 10px color-mix(in srgb,var(--sxacc) 55%,transparent)}
+.sxbar.go{opacity:1;transform:scaleX(.72);transition:transform .5s var(--sxe),opacity .1s}
+.sxbar.end{opacity:0;transform:scaleX(1);transition:transform .25s ease-out,opacity .35s .2s}
+
+/* ---------- Header ---------- */
+.sxhead{position:sticky;top:0;z-index:30;height:var(--sxhd);transition:background-color .35s,box-shadow .35s,border-color .35s,backdrop-filter .35s;border-bottom:1px solid transparent}
+.sxhead.sxs{background:light-dark(rgba(255,255,255,.82),rgba(13,16,22,.8));-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border-bottom-color:var(--sxline);box-shadow:0 8px 24px -18px rgba(16,24,40,.35)}
+.sxin{max-width:1240px;height:100%;margin:0 auto;padding:0 max(4vw,16px);display:flex;align-items:center;gap:16px}
+.sxbrand{display:flex;align-items:center;gap:10px;color:var(--sxink);text-decoration:none;flex:none;border-radius:14px}
+.sxbrand img{width:40px;height:40px;border-radius:12px;box-shadow:0 6px 16px -6px rgba(47,98,168,.55);transition:transform .5s var(--sxe)}
+.sxbrand:hover img{transform:rotate(-8deg) scale(1.06)}
+.sxbrand span{display:flex;flex-direction:column;line-height:1.05}
+.sxbrand b{font:800 18px/1.1 var(--uif);letter-spacing:-.02em}
+.sxbrand small{font:700 11px/1.2 var(--jpf);color:var(--sxmute);letter-spacing:.08em;margin-top:2px}
+.sxslot{flex:1;display:flex;justify-content:center;min-width:0}
+.sxact{display:flex;align-items:center;gap:10px;flex:none}
+.sxseg{display:inline-flex;padding:4px;border-radius:999px;background:var(--sxsoft);border:1px solid var(--sxline)}
+.sxseg button{font:700 14px/1 var(--uif);width:34px;height:30px;border:0;border-radius:999px;background:transparent;color:var(--sxmute);cursor:pointer;transition:background-color .3s,color .3s,box-shadow .3s}
+.sxseg button:hover{color:var(--sxink)}
+.sxseg button.on{background:var(--sxcard);color:var(--sxink);box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.sxcta,.sxchip{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font:700 15px/1 var(--uif);border-radius:999px;white-space:nowrap}
+.sxcta{height:44px;padding:0 18px 0 20px;color:#fff;background:linear-gradient(180deg,var(--sxacc),var(--sxacc2));box-shadow:0 10px 22px -10px color-mix(in srgb,var(--sxacc) 80%,transparent);transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),filter .3s}
+:root[data-theme=dark] .sxcta{color:#0d1016}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sxcta{color:#0d1016}}
+.sxcta svg,.sxchip svg{width:18px;height:18px;transition:transform .35s var(--sxe)}
+.sxcta:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px color-mix(in srgb,var(--sxacc) 85%,transparent)}
+.sxcta:hover svg,.sxchip:hover svg{transform:translateX(4px)}
+.sxcta:active{transform:scale(.97)}
+
+/* ---------- Pill nav (tablet and desktop) ---------- */
+@media (min-width:601px){
+ nav.tabs{position:static;background:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:0;z-index:auto}
+ nav.tabs .scroll{position:relative;display:flex;gap:2px;padding:4px!important;margin:0;max-width:none;border-radius:999px;overflow-x:auto;scrollbar-width:none}
+ nav.tabs .scroll::-webkit-scrollbar{display:none}
+ nav.tabs a{position:relative;z-index:1;flex:none;gap:7px;padding:9px 14px!important;border-radius:999px!important;font:600 15px/1 var(--uif);color:var(--sxmute)!important;background:transparent!important;box-shadow:none!important;transition:color .3s,background-color .3s}
+ nav.tabs a svg{width:18px;height:18px;opacity:.85}
+ nav.tabs a:hover{color:var(--sxink)!important;background:color-mix(in srgb,var(--sxsoft) 70%,transparent)!important}
+ nav.tabs a.on{color:var(--sxink)!important;font-weight:700}
+ nav.tabs a.on:hover{background:transparent!important}
+ nav.tabs a.on svg{animation:none;opacity:1;color:var(--sxacc)}
+ nav.tabs a.game:not(.on){color:var(--sxmute)!important}
+ .sxind{position:absolute;z-index:0;left:0;top:4px;height:calc(100% - 8px);width:0;border-radius:999px;background:var(--sxsoft);box-shadow:inset 0 0 0 1px var(--sxline);transition:transform .55s var(--sxe),width .55s var(--sxe),opacity .3s;opacity:0;pointer-events:none}
+ .sxind.on{opacity:1}
+ .sxhead.sxs .sxind{background:light-dark(#eef1f5,#232935)}
+}
+/* tablets: nav gets its own row under the brand */
+@media (min-width:601px) and (max-width:1099px){
+ :root{--sxhd:118px}
+ .sxin{flex-wrap:wrap;align-content:center;row-gap:6px;padding-top:8px;padding-bottom:8px}
+ .sxslot{order:3;flex-basis:100%}
+ .sxbrand{flex:1}
+ nav.tabs a{padding:8px 12px!important;font-size:14px}
+}
+/* phones: header slims down, the old bottom tab bar stays as it was */
+@media (max-width:600px){
+ :root{--sxhd:60px}
+ .sxbrand img{width:34px;height:34px;border-radius:10px}
+ .sxbrand b{font-size:16px}
+ .sxcta{display:none}
+ .sxseg button{width:30px;height:28px;font-size:13px}
+ .sxind{display:none}
+ body.gm .sxhead,body.fdv .sxhead,body.fmv .sxhead{display:none}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+}
+
+/* ---------- Page body ---------- */
+main.wrap{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding-top:20px}
+.view>h2:first-child,.vhead h2,.lhead h2,#v-lessons>h2{font:800 clamp(34px,5.2vw,60px)/1.02 var(--uif);letter-spacing:-.035em;color:var(--sxink);margin:6px 0 12px}
+#v-lessons>h2::before,#v-kanji>h2:first-child::before,#v-kana .vhead h2::before{display:flex;align-items:center;gap:8px;font:800 12px/1 var(--uif);letter-spacing:.16em;text-transform:uppercase;color:var(--sxacc);margin:0 0 14px;-webkit-text-fill-color:currentColor}
+#v-lessons>h2::before{content:"学ぶ · Minna no Nihongo"}
+#v-kanji>h2:first-child::before{content:"漢字 · Hán Việt"}
+#v-kana .vhead h2::before{content:"五十音 · Hiragana & Katakana"}
+.sxeye,.sxeyeb{display:inline-flex;align-items:center;gap:8px;font:800 12px/1 var(--uif);letter-spacing:.16em;text-transform:uppercase;color:var(--sxacc);margin:0 0 14px}
+.sxeye::before,.sxeyeb::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sxsak);box-shadow:0 0 0 4px color-mix(in srgb,var(--sxsak) 22%,transparent);animation:sxpulse 2.4s ease-in-out infinite}
+@keyframes sxpulse{50%{box-shadow:0 0 0 7px color-mix(in srgb,var(--sxsak) 0%,transparent)}}
+.hint{color:var(--sxmute)}
+
+/* ---------- Hero (Today) ---------- */
+.sxhero{text-align:center;padding:clamp(28px,7vw,84px) 0 clamp(24px,5vw,56px);display:flex;flex-direction:column;align-items:center}
+.sxhero h1{display:block;background:none!important;padding:0!important;border-radius:0!important;text-shadow:none!important;color:var(--sxink)!important;margin:0;font:900 clamp(46px,10.5vw,112px)/1 var(--jpf);letter-spacing:-.02em}
+.sxhero h1 span{display:block;background:linear-gradient(100deg,var(--sxacc) 10%,var(--sxsak) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-bottom:.06em}
+.sxsub{margin:20px auto 0;max-width:34em;color:var(--sxmute);font:500 clamp(16px,1.6vw,19px)/1.55 var(--uif)}
+.sxchips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.sxchip{height:48px;padding:0 20px;background:var(--sxcard);color:var(--sxink);border:1px solid var(--sxline);box-shadow:var(--sxsh);transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),border-color .3s}
+a.sxchip:hover{transform:translateY(-2px);box-shadow:var(--sxshh);border-color:color-mix(in srgb,var(--sxacc) 35%,transparent)}
+.sxstreak b{font:900 20px/1 var(--jpf);color:var(--sxacc);font-variant-numeric:tabular-nums}
+.sxstreak small{font:700 14px/1 var(--uif);color:var(--sxmute)}
+@media (max-width:600px){
+ .sxhero{padding-top:30px}
+ .sxchips{flex-direction:column;align-self:stretch}
+ .sxchip{justify-content:center}
+}
+
+/* ---------- Cards, rows and buttons ---------- */
+.card{background:var(--sxcard)!important;border:1px solid var(--sxline)!important;border-radius:24px!important;box-shadow:var(--sxsh)!important;position:relative;isolation:isolate}
+.card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background:radial-gradient(420px 220px at 100% 0%,var(--sxtint),transparent 70%)}
+.li,.kc,.tasks li{border-color:var(--sxline)!important;box-shadow:var(--sxsh);background:var(--sxcard)}
+.li{border-radius:20px}
+@media (hover:hover){
+ .li:hover,.kc:hover{transform:translateY(-4px)!important;box-shadow:var(--sxshh)}
+}
+.li,.kc{transition:transform .45s var(--sxe),box-shadow .45s var(--sxe),border-color .3s,background-color .3s!important}
+.btn{border-radius:999px!important;font-family:var(--uif);transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),background-color .3s,border-color .3s,color .3s,filter .3s!important}
+.btn:not(.pri){background:var(--sxcard);border:1px solid var(--sxline)!important}
+.btn.pri{background:linear-gradient(180deg,var(--sxacc),var(--sxacc2))!important;border-color:transparent!important;box-shadow:0 10px 22px -12px color-mix(in srgb,var(--sxacc) 85%,transparent)!important}
+@media (hover:hover){
+ .btn:hover{transform:translateY(-2px)!important;box-shadow:var(--sxsh)!important}
+ .btn.pri:hover{box-shadow:0 16px 28px -12px color-mix(in srgb,var(--sxacc) 90%,transparent)!important;filter:none!important}
+}
+.btn:active{transform:scale(.97)!important}
+.chip{border-width:1px!important;border-color:var(--sxline);transition:transform .3s var(--sxe),background-color .3s,border-color .3s,color .3s}
+.seg{background:var(--sxsoft)!important;border:1px solid var(--sxline)!important;border-radius:999px!important}
+.seg button{border-radius:999px!important}
+select{border-radius:14px;border:1px solid var(--sxline);background:var(--sxcard);transition:border-color .3s,box-shadow .3s}
+select:hover{border-color:color-mix(in srgb,var(--sxacc) 40%,transparent)}
+select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
+
+/* ---------- Footer ---------- */
+.foot{background:transparent!important;border-top:1px solid var(--sxline);margin-top:40px;padding-top:28px;padding-bottom:40px;color:var(--sxmute);font-size:14px}
+
+/* ---------- Loading screen ---------- */
+#boot{background:var(--sxcanvas)}
+#boot .bl{animation:sxbreath 1.6s ease-in-out infinite}
+@keyframes sxbreath{50%{transform:scale(1.06)}}
+
+/* ---------- Motion: page change, scroll reveal ---------- */
+.view:not(#v-game):not(#v-feed):not([hidden]),body:not(.gm) #v-game:not([hidden]){animation:sxview .6s var(--sxe) both!important}
+@keyframes sxview{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.view[data-dir=r]:not(#v-feed):not([hidden]){animation-name:sxviewr!important}
+.view[data-dir=l]:not(#v-feed):not([hidden]){animation-name:sxviewl!important}
+@keyframes sxviewr{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes sxviewl{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
+.sxjs .sxr{opacity:0;transform:translateY(22px)}
+.sxjs .sxr.sxin{opacity:1;transform:none;transition:opacity .8s var(--sxe) var(--sxd,0s),transform .9s var(--sxe) var(--sxd,0s)!important}
+.sxhero>*{animation:sxup .9s var(--sxe) both}
+.sxhero>:nth-child(2){animation-delay:.08s}
+.sxhero>:nth-child(3){animation-delay:.16s}
+.sxhero>:nth-child(4){animation-delay:.24s}
+@keyframes sxup{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.sxhero h1 span{background-size:200% 100%;animation:sxup .9s var(--sxe) .08s both,sxshine 8s ease-in-out 1s infinite}
+@keyframes sxshine{50%{background-position:100% 0}}
+
+@media (prefers-reduced-motion:reduce){
+ .sxbg i,.sxeye::before,.sxeyeb::before,#boot .bl,.sxhero>*,.sxhero h1 span{animation:none!important}
+ .sxjs .sxr{opacity:1;transform:none}
+ .sxbar{display:none}
+ .view:not([hidden]){animation:none!important}
+ .sxind{transition:none}
+}
