@@ -199,3 +199,8 @@
 #fdcnt svg{width:16px;height:16px}#fdcnt b{font-size:14px}#fdcnt span{color:var(--mute);font-weight:700}#fdcnt i{font-style:normal;font-weight:800;margin-left:4px}
 #fdcnt.pop{animation:fdpop .5s cubic-bezier(.3,1.6,.5,1)}
 @media(prefers-reduced-motion:reduce){.ch *,.fland,.fbird,.fwave,.fconf i,.fmt-vlog .fscene{animation:none!important}}
+
+/* PC and tablet: the Feed fills the screen with its own top bar, so the site header steps aside (as on phones),
+   and the one-time "swipe up" hint sits above the subtitles instead of covering them. */
+@media (min-width:601px){body.fdv .sxhead{display:none!important}}
+.fdhint{bottom:150px!important}

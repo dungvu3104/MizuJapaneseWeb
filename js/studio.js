@@ -1,4 +1,4 @@
-/* Mizu Japanese · Studio look: header, pill nav, page bar and scroll reveal (Dec 14) */
+/* Mizu Japanese · Studio look: header, pill nav, and page bar (Dec 14) */
 (function(){
  const d=document,root=d.documentElement,body=d.body;
  const RM=matchMedia('(prefers-reduced-motion: reduce)');
@@ -41,30 +41,8 @@
   barT=setTimeout(()=>{bar.className='sxbar end';barT=setTimeout(()=>{bar.className='sxbar'},600)},320);
  }
 
- /* Cards and rows rise in as they come into view */
- const SEL=['.sxchips','.tday','#tses>.card','#tses>*','.tdone>*','.theat','.lvl','.llist>.lirow','.llist>.li','.card','.kgrid','.vhead','.lhead','.hint','#glib>*','.foot'].join(',');
- const SKIP='#v-game .gwrap,#v-feed,#v-farm,.sxhero,dialog';
- const io='IntersectionObserver' in window?new IntersectionObserver(es=>{
-  let k=0;es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);show(e.target,k++)})
- },{rootMargin:'0px 0px -6% 0px',threshold:.04}):null;
- function show(el,k){
-  el.style.setProperty('--sxd',Math.min(k,8)*0.06+'s');
-  requestAnimationFrame(()=>el.classList.add('sxon'));
-  setTimeout(()=>{el.classList.remove('sxr','sxon');el.style.removeProperty('--sxd')},1300+Math.min(k,8)*60);
- }
- function scan(){
-  if(RM.matches||!io)return;
-  const v=d.querySelector('main .view:not([hidden])');if(!v||v.id==='v-feed'||v.id==='v-farm')return;
-  const H=innerHeight;let k=0;
-  v.querySelectorAll(SEL).forEach(el=>{
-   if(el.dataset.sxr||el.closest(SKIP))return;
-   if(el.parentElement&&el.parentElement.closest('[data-sxr]'))return;
-   el.dataset.sxr='1';
-   const r=el.getBoundingClientRect();if(!r.height)return;
-   el.classList.add('sxr');
-   if(r.top<H*0.96)show(el,k++);else io.observe(el);
-  });
- }
+ /* Page content shows straight away: no scroll-in animation (it looked shaky when scrolling fast) */
+ function scan(){}
 
  /* Count up a number the first time it shows */
  function countUp(el){
