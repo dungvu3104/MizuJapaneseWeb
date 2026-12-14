@@ -202,5 +202,5 @@
 
 /* PC and tablet: the site header stays on top, and the Feed fits in the space under it.
    The one-time "swipe up" hint sits above the subtitles instead of covering them. */
-@media (min-width:601px){body.fdv #v-feed{top:var(--sxhd)!important}}
+@media (min-width:601px){html body.fdv #v-feed{top:var(--sxhd)!important}}
 .fdhint{bottom:150px!important}
