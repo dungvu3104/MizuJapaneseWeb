@@ -1,0 +1,68 @@
+/* Mizu Japanese · Calm panels and readable colours */
+/* ===== Calm look (Dec 11): plain, readable panels over the live wallpaper ===== */
+:root{--bg:light-dark(#f6f7f9,#15171d);--card:light-dark(#ffffff,#1e2129);--ink:light-dark(#1f2430,#e9ebf0);--mute:light-dark(#5b6270,#a7adba);--link:light-dark(#2f62a8,#8db4ef);--shu:light-dark(#b8432f,#f0937f);--sak:light-dark(#2f62a8,#8db4ef);--panel:light-dark(#f1f3f6,#272b35);--line:light-dark(#e2e5ea,#333845);--grid:transparent;--glass:light-dark(#ffffff,#1e2129);--glass0:light-dark(rgba(246,247,249,.95),rgba(21,23,29,.95));--glassb:light-dark(#e2e5ea,#333845);--olsh:light-dark(rgba(20,30,50,.06),rgba(0,0,0,.3));--acc:light-dark(#2f62a8,#5b8fd6);--grad:linear-gradient(var(--acc),var(--acc));--sh:0 1px 3px var(--olsh)}
+body{font-family:var(--uif)}
+h1{font:800 clamp(28px,5.6vw,52px)/1.1 var(--uif);color:#fff;letter-spacing:0;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+h1 small{color:#fff}
+h2{font-family:var(--uif);font-weight:800;background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--ink);width:auto}
+.sub,.hanko{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.hanko b{font:700 18px/1 var(--jpf);color:var(--acc)}
+main.wrap{background:var(--glass0);backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid var(--line);border-radius:18px}
+.card{background:var(--card);backdrop-filter:none;-webkit-backdrop-filter:none;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh)}
+#wcard{border:1px solid var(--line);background:var(--card)}
+#wcard::before{display:none}
+.paper{background-image:none}
+.btn{border-radius:12px;border:1px solid var(--line);background:var(--card);box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.btn:hover{transform:none;box-shadow:none;background:var(--panel)}
+.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc);box-shadow:none}
+.btn.pri:hover{background:var(--acc);filter:brightness(1.08)}
+.tabs{background:var(--card);backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--line)}
+.tabs a{border-radius:10px}
+.tabs a.on{background:var(--acc);color:#fff;box-shadow:none}
+.tabs a.game:not(.on){color:var(--acc)}
+.seg{border-radius:12px;border:1px solid var(--line)}
+.seg button{border-radius:9px}
+.seg button.on{background:var(--acc);box-shadow:none}
+.pill.red{background:var(--acc)}
+.mean{color:var(--shu)}
+.promo{background:var(--acc)}
+.promo .btn{color:var(--acc)}
+.gplay{background:var(--acc);box-shadow:none}
+.foot{background:var(--glass0);backdrop-filter:none;-webkit-backdrop-filter:none}
+.lwpick button{border:1px solid var(--line);border-radius:12px}
+.lwpick button.on{border-color:var(--acc);box-shadow:0 0 0 2px var(--acc)}
+.tkcard.mine{box-shadow:0 0 0 2px var(--acc)}
+.tkmeter.again i{background:#d9822b}
+.spword{border-radius:12px;border:1px solid var(--line)}
+
+/* ===== Readable colours + desktop game (Dec 11) ===== */
+:root{--ai:light-dark(#2b2d7c,#c9c5ff);--acc:light-dark(#2f62a8,#8db4ef);--accbg:light-dark(#2f62a8,#3566b0);--grad:linear-gradient(var(--accbg),var(--accbg));--gold:#ffd166}
+.tabs a.on,.btn.pri,.btn.pri:hover,.seg button.on,.pill.red,.gn,.promo,.chip.on,.ib:hover,.gplay{background:var(--accbg);color:#fff}
+.promo .btn{background:#fff;color:#1f3f73}
+.qbig{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--acc);-webkit-text-fill-color:currentColor}
+h2{-webkit-text-fill-color:currentColor}
+.N5g{--lg:#b42a45}.N4g{--lg:#4a3eb0}.N3g{--lg:#a34a12}.N2g{--lg:#0d6670}.N1g{--lg:#7a2ea6}
+.tag.N5{background:#b42a45}.tag.N4{background:#4a3eb0}.tag.N3{background:#a34a12}.tag.N2{background:#0d6670}.tag.N1{background:#7a2ea6}
+.tag.N5,.tag.N4,.tag.N3,.tag.N2,.tag.N1,.lvl::before,.li .num{color:#fff}
+h1{display:inline-block;background:rgba(14,16,28,.62);padding:.12em .4em;border-radius:14px;text-shadow:none}
+/* game text always sits on a dark or white backing */
+.gtop>span{background:rgba(14,16,32,.86);color:#fff}
+#ghearts{color:#ff9db5}
+.gbtn{background:rgba(14,16,32,.86);color:#fff}
+.gover{background:rgba(14,16,32,.88);color:#fff}
+.gover h3 small{color:#ffd6e3}
+.gmodes button,.gpick button{background:rgba(14,16,32,.9);color:#fff;border-color:#fff}
+.gmodes button.on,.gpick button.on{background:#fff;color:#b3123f}
+.gtoast{background:rgba(14,16,32,.9);color:#fff}
+.ghpn{background:rgba(14,16,32,.86);padding:4px 10px;border-radius:10px;text-shadow:none;color:#fff}
+.gsp span{text-shadow:0 0 3px #000,0 0 3px #000,0 1px 0 #000;font-size:11px}
+.gring span{background:rgba(14,16,32,.9);padding:4px 12px;border-radius:12px;text-shadow:none}
+.glink{background:rgba(14,16,32,.88);color:#fff;padding:0 14px;border-radius:12px}
+.gload{background:rgba(14,16,32,.88);margin:0 16px;padding:12px;border-radius:14px}
+.gcard{background:#fff;color:#1d1633}
+.gprompt{background:#fff}
+@media(min-width:861px){
+ .gwrap{grid-template-columns:clamp(300px,calc((100dvh - 150px)*.5625),440px) minmax(0,1fr)}
+ .gstage{width:clamp(300px,calc((100dvh - 150px)*.5625),440px);max-width:none}
+}
+.gstage:focus{outline:none}.gstage:focus-visible{outline:3px solid var(--acc);outline-offset:3px}

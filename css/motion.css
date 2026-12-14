@@ -1,0 +1,45 @@
+/* Mizu Japanese · Motion */
+/* ---------- Motion: quick and soft, switched off for reduced motion ---------- */
+@keyframes vin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes popin{0%{opacity:0;transform:scale(.7)}60%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@keyframes okpop{0%{transform:scale(1)}40%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes okring{0%{box-shadow:0 0 0 0 rgba(26,127,55,.45)}100%{box-shadow:0 0 0 12px rgba(26,127,55,0)}}
+@keyframes nope{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes nowring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 50%,transparent)}70%,100%{box-shadow:0 0 0 10px transparent}}
+.view:not(#v-game):not([hidden]),body:not(.gm) #v-game:not([hidden]){animation:vin .32s cubic-bezier(.2,.8,.2,1)}
+@keyframes vinr{from{opacity:0;transform:translateX(28px)}to{opacity:1;transform:none}}
+@keyframes vinl{from{opacity:0;transform:translateX(-28px)}to{opacity:1;transform:none}}
+@keyframes tabpop{0%{transform:scale(1)}45%{transform:scale(1.22) translateY(-2px)}100%{transform:scale(1)}}
+.view[data-dir=r]:not(#v-game):not([hidden]),body:not(.gm) #v-game[data-dir=r]:not([hidden]){animation:vinr .34s cubic-bezier(.2,.8,.2,1)}
+.view[data-dir=l]:not(#v-game):not([hidden]),body:not(.gm) #v-game[data-dir=l]:not([hidden]){animation:vinl .34s cubic-bezier(.2,.8,.2,1)}
+main{overflow-x:clip}
+.tabs a svg{transition:transform .2s}.tabs a.on svg{animation:tabpop .36s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.view[data-dir]:not([hidden]),body:not(.gm) #v-game:not([hidden]){animation:fin .15s linear}.tabs a.on svg{animation:none}}
+.btn,.chip,.opt,.sdot,.gdp,.tabs a,.li,.lk,.kjc,.kc,.vc,.gpick button,.gpick .gpgd{transition:transform .16s cubic-bezier(.2,.8,.2,1),background-color .2s,border-color .2s,box-shadow .2s,color .2s,opacity .2s}
+.btn:active,.chip:active,.opt:active,.sdot:active,.gdp:active,.tabs a:active,.li:active,.kc:active,.kjc:active,.lk:active,.gpick button:active,.gpick .gpgd:active{transform:scale(.95)}
+@media (hover:hover){.opt:not(.right):not(.wrong):hover,.gdp:hover,.li:hover,.lk:hover,.kjc:hover,.sdot:hover{transform:translateY(-2px)}}
+.qlab,.qpr{animation:rise .3s ease-out backwards}
+.opts .opt{animation:rise .3s ease-out backwards}
+.opts .opt:nth-child(2){animation-delay:.05s}.opts .opt:nth-child(3){animation-delay:.1s}.opts .opt:nth-child(4){animation-delay:.15s}
+.opt.right{animation:okpop .4s ease-out,okring .7s ease-out}
+.opt.wrong{animation:nope .42s ease-out}
+.fb.good,.fb.bad{animation:rise .25s ease-out}
+[data-qnext]:not([hidden]){animation:rise .25s ease-out backwards}
+.qend .qbig{animation:popin .5s cubic-bezier(.2,.8,.2,1) backwards}
+.qend p:not(.qbig),.qend .btn{animation:rise .35s .15s ease-out backwards}
+.sbody,.sin,.sdone,.gdinfo:not(:empty){animation:rise .3s ease-out backwards}
+.ses h3{animation:fin .3s ease-out}
+.ssteps span.now{animation:popin .35s ease-out backwards}
+.sdot.ok{animation:popin .35s ease-out backwards}
+.sdot.now{animation:nowring 2s ease-out infinite}
+.vgrid .vc,.lkj .lk,.sbody .gp,.gdplots .gdp{animation:rise .35s ease-out backwards}
+.vgrid .vc:nth-child(2),.lkj .lk:nth-child(2),.gdp:nth-child(2){animation-delay:.03s}.vgrid .vc:nth-child(3),.lkj .lk:nth-child(3),.gdp:nth-child(3){animation-delay:.06s}.vgrid .vc:nth-child(4),.lkj .lk:nth-child(4),.gdp:nth-child(4){animation-delay:.09s}.vgrid .vc:nth-child(5),.lkj .lk:nth-child(5),.gdp:nth-child(5){animation-delay:.12s}.vgrid .vc:nth-child(6),.gdp:nth-child(6){animation-delay:.15s}.vgrid .vc:nth-child(7),.gdp:nth-child(7){animation-delay:.18s}.vgrid .vc:nth-child(n+8),.gdp:nth-child(n+8){animation-delay:.21s}
+.gdp.due .e{animation:bob 1.8s ease-in-out infinite}
+.gdpi{animation:bob 3.2s ease-in-out infinite}
+.gdst b{animation:popin .4s ease-out backwards}
+details[open]>:not(summary){animation:rise .25s ease-out}
+.qbar span{transition:width .45s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}

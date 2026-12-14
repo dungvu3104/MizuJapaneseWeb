@@ -1,0 +1,26 @@
+/* Mizu Japanese · Kanji Wizard duel */
+/*DUEL*/.wzdu{position:absolute;inset:0;z-index:6;pointer-events:none;display:flex;flex-direction:column;align-items:center;padding:10px}
+.wzdu>*{pointer-events:auto}.wzdu[hidden]{display:none}
+.wzdt{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;width:100%}
+.wzvs{font-weight:900;color:#fff;background:#1d1b45;border-radius:50%;width:34px;height:34px;display:grid;place-items:center;font-size:13px}
+.wzp{background:rgba(255,255,255,.95);color:#1d1b45;border-radius:14px;padding:6px 9px;box-shadow:0 6px 16px rgba(0,0,0,.25);min-width:0}
+.wzp.hit{animation:wzshk .45s}@keyframes wzshk{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+.wzpn{font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.wzpn em{font-style:normal;color:#a06800}
+.wzhp{position:relative;height:16px;background:#e4e2f0;border-radius:9px;overflow:hidden;margin-top:4px}
+.wzhp i{position:absolute;inset:0 auto 0 0;background:#2f9e5b;transition:width .4s}.wzhp.low i{background:#d23a3a}
+.wzhp span{position:relative;display:block;text-align:center;font-size:11px;font-weight:800;line-height:16px;color:#1d1b45}
+.wzbt{display:block;position:relative;height:14px;background:#eceaf6;border-radius:8px;overflow:hidden;margin-top:4px}
+.wzbt i{position:absolute;inset:0 auto 0 0;background:#f0b44c}.wzbt span{position:relative;font-size:10px;font-weight:700;line-height:14px;padding-left:6px;color:#3a2a00}
+.wzdq{margin-top:8px;background:#fff;color:#1d1b45;border-radius:16px;padding:8px 14px 10px;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.28);max-width:92%}
+.wzdq small{display:block;font-size:13px;color:#4a4770;font-weight:700}.wzdq b{display:block;font-size:26px;font-weight:900}.wzdq span{display:block;font-size:14px;color:#4a4770}
+.wzdq .wzt{display:block;height:6px;background:#e4e2f0;border-radius:4px;overflow:hidden;margin-top:6px}.wzdq .wzt i{display:block;height:100%;background:#3b7be0}.wzdq .wzt.low i{background:#d23a3a}
+.wzdc{position:absolute;inset:0;display:grid;place-items:center;background:rgba(10,10,25,.45);padding:16px}.wzdc[hidden]{display:none}
+.wzdcin{background:#fff;color:#1d1b45;border-radius:20px;padding:16px 18px;max-width:340px;width:100%;text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.4)}
+.wzdcin h3{margin:0 0 8px;font-size:20px}.wzdcin h3 span{color:#6a678f;font-size:15px}.wzdcin p{margin:6px 0;color:#2c2a50;font-size:15px}
+.wzdcin .gplay{margin-top:10px}.wzdcin .glink{color:#1d1b45}
+.wzres{font-weight:800}.wzres.ok{color:#1f7a42!important}.wzres.bad{color:#b02a2a!important}
+.wzans{display:flex;gap:12px;align-items:center;justify-content:center;margin:8px 0;text-align:left}.wzans b{font-size:52px;line-height:1;font-weight:400}.wzans span{font-size:14px;color:#2c2a50}
+.wzdcin .gstat div{background:#f1f0f8;color:#1d1b45}.wzdcin .gmiss li{color:#1d1b45}
+.wzdx{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#1d1b45;font-size:18px;font-weight:900;box-shadow:0 4px 12px rgba(0,0,0,.3);cursor:pointer}
+#gstage.duel .gtop,#gstage.duel #gprompt,#gstage.duel #gtime{display:none!important}
+.wzmodes{margin-bottom:6px}.wzbd{grid-template-columns:repeat(3,1fr)}.wzbd button{min-height:40px;font-size:13px}

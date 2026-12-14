@@ -1,0 +1,28 @@
+/* Mizu Japanese · Special sounds and Talk */
+/* special sounds and talk */
+.spseg{flex-wrap:wrap;margin-top:6px}
+.sphead{display:flex;align-items:center;gap:14px;margin-bottom:8px}.sphead b{font:400 34px/1 var(--jpf);color:var(--shu)}.sphead h3{margin:0}.vi-l{margin:0;color:var(--mute);font-weight:700}
+.bi{display:grid;gap:4px}.bi [lang=vi]{color:var(--mute)}
+.sprules{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.sprules li{display:grid;grid-template-columns:minmax(90px,auto) 1fr auto;gap:10px;align-items:center;padding:8px 12px;border-radius:12px;background:var(--panel)}
+.sprules b{font:400 20px/1.2 var(--jpf)}
+.spw{font:inherit;font-weight:700;border:0;background:none;color:var(--link);cursor:pointer;min-height:40px}
+.sppairs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}
+.sppair{display:flex;align-items:center;gap:8px;padding:10px;border-radius:16px;background:var(--panel)}
+.vs{font-weight:900;color:var(--mute);font-size:13px}
+.spword{flex:1;font:inherit;border:1.5px solid var(--glassb);background:var(--glass);color:var(--ink);border-radius:14px 4px 14px 4px;padding:8px;cursor:pointer;display:grid;gap:6px;justify-items:center;text-align:center}
+.spword small{color:var(--mute);font-size:13px;line-height:1.3}.spword small [lang=vi]{font-size:12px}
+.beats{display:flex;gap:3px;justify-content:center}.beats i{font-style:normal;font:400 20px/1 var(--jpf);min-width:30px;height:34px;display:grid;place-items:center;border:1.5px dashed var(--line);border-radius:8px;background:var(--card)}
+.spquiz{margin-top:20px;padding-top:16px;border-top:1.5px dashed var(--line)}.spquiz .opts{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.spquiz .opt{padding:10px}
+.big{font-size:22px;font-weight:800}
+.tkctl{gap:10px;flex-wrap:wrap;align-items:center}
+.tksel{display:flex;gap:8px;align-items:center;font-weight:700}.tksel select{font:inherit;min-height:44px;border-radius:12px;border:1.5px solid var(--glassb);background:var(--glass);color:var(--ink);padding:0 10px;max-width:70vw}
+.tkcard{display:grid;gap:12px}.tkpos{margin:0;color:var(--mute);font-weight:700;font-size:14px}
+.tkcard.mine{box-shadow:0 0 0 3px rgba(255,79,154,.35),0 10px 30px var(--olsh)}
+.tkjp{font-size:clamp(24px,4.4vw,34px);line-height:1.9;margin:0}.tkjp rt{font-size:.45em}
+.tkprompt{margin:0;font-weight:800}
+.tkbtns{gap:10px;flex-wrap:wrap}
+.tkmic.on{animation:pulse 1s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(255,79,154,.25)}}
+.tkmeter{height:12px;border-radius:99px;background:var(--panel);overflow:hidden}.tkmeter i{display:block;height:100%;border-radius:99px;background:var(--grad)}
+.tkmeter.great i{background:linear-gradient(90deg,#24c38a,#2fa8ff)}.tkmeter.again i{background:linear-gradient(90deg,#ff7a59,#ff4f9a)}
+.tkres p{margin:6px 0 0}.tkbad{color:var(--shu);font-weight:700}.tkwarn{color:var(--shu)}

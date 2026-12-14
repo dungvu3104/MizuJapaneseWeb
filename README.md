@@ -2,13 +2,67 @@
 
 A Japanese study site that goes from JLPT N5 up to N1, one small step a day.
 
-- Lessons with vocabulary, grammar notes, stories and quizzes
-- Kanji with Hán Việt readings, meanings, parts and memory tips
-- Kana practice, a speaking tab and learning games
+- Lessons with vocabulary, grammar notes, stories and quizzes (Minna no Nihongo order, then N3 to N1)
+- Kanji with Hán Việt readings, meanings, parts and memory tips, plus stroke order practice
+- Kana, special sounds, a Talk tab for speaking practice and a swipeable Feed of short clips
+- Games: Sakura Run, Quick Quiz, Kanji Wizard, Kotoba Farm, Castle Sniper, Kotoba Knights and more
 - Progress is saved in your browser, with a backup download on the My data page
 
-## Open it
+It is a plain static site: HTML, CSS and JavaScript with no framework and no build step.
 
-The whole site is one file, `index.html`. Open it in a browser, or visit the GitHub Pages address once Pages is turned on for this repo.
+## Run it locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```sh
+python3 -m http.server 8000
+# then open http://localhost:8000
+```
+
+## Project layout
+
+```
+index.html              page markup; loads the styles and scripts below in order
+favicon.ico
+assets/icons/           site icons (tab icon, home screen icon, 192 and 512 px)
+css/                    styles, split by area (base, games, feed, phone layouts, ...)
+data/                   course content
+  course.js             lesson titles (Vietnamese, English) and grammar points
+  lessons.js            full lessons: words, grammar, stories, quizzes
+  lesson-translations.js  Vietnamese translations for the lessons
+  grammar-notes.js      extra grammar notes and examples, N5 to N1
+  kanji.js              kanji table: Hán Việt, meaning, parts, memory tip
+  kanjivg.js            stroke order data (KanjiVG, packed)
+  special-sounds.js     long vowels, small っ, ん and other special sounds
+  feed-scripts.js       skits and clip scripts for the Feed
+  games.js              game catalog
+js/                     app code, one file per feature
+  core.js               shared helpers and speech
+  state.js              saved progress
+  quiz.js               quiz engine
+  today*.js, lessons.js, kanji.js, kana.js, stories.js, review.js, garden.js
+  games/                each game in its own file, plus shared scenery and the dojo shop
+  feed/                 Feed tab and its animated clips
+  me.js, wallpaper.js   My data page, theme, backups, wallpapers
+  sounds.js, talk.js    special sounds and speaking practice
+  router.js, main.js    tab order, events and start-up
+tools/build-single.js   optional: bundles everything into one HTML file
+```
+
+The scripts are ordinary (non-module) scripts that share one global scope, so their order in `index.html` matters: data first, then `js/core.js`, then the features, and `js/main.js` last. Code that has to wait until every file is loaded goes through `afterLoad()` (defined in `js/core.js`), which `js/main.js` runs first.
+
+## One-file build
+
+```sh
+node tools/build-single.js            # writes dist/mizu-japanese.html
+```
+
+## Notes
 
 When it runs outside Claude, the daily story uses each lesson's own story and cloud save is off. Everything else works the same.
+
+## Credits
+
+- Lesson order and grammar points follow Minna no Nihongo as listed on [vnjpclub.com](https://www.vnjpclub.com/minna-no-nihongo/). Explanations, examples, stories and quizzes are written fresh.
+- Kanji are taught part by part, the way [KanjiDamage](https://www.kanjidamage.com/) does it; the readings, breakdowns and tips here are written fresh.
+- Stroke order data comes from [KanjiVG](https://kanjivg.tagaini.net/) by Ulrich Apel, CC BY-SA 3.0.

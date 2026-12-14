@@ -1,0 +1,13 @@
+/* Mizu Japanese · Loading screen */
+#boot{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:light-dark(#f6f7f9,#15171d);color:light-dark(#1f2430,#e9ebf0);transition:opacity .45s ease,visibility .45s;font-family:"Be Vietnam Pro","Noto Sans JP",system-ui,sans-serif;color-scheme:light dark}
+#boot.out{opacity:0;visibility:hidden;pointer-events:none}
+#boot .bx{display:grid;justify-items:center;gap:14px;width:min(280px,76vw)}
+#boot .bl{width:76px;height:76px;border-radius:22px;background:#2f62a8;color:#fff;display:grid;place-items:center;font:700 42px/1 "Noto Sans JP","Hiragino Sans",sans-serif;box-shadow:0 10px 30px rgba(47,98,168,.35);animation:bootb 1.6s ease-in-out infinite}
+#boot b{font-size:22px;font-weight:800}
+#boot .bt{width:100%;height:8px;border-radius:99px;background:light-dark(#e3e6eb,#2a2e38);overflow:hidden}
+#boot .bt i{display:block;height:100%;width:6%;border-radius:99px;background:linear-gradient(90deg,#2f62a8,#2da44e);transition:width .35s ease;animation:bootf 6s cubic-bezier(.1,.6,.2,1) forwards}
+#boot.done .bt i{animation:none;width:100%!important}
+#boot small{font-size:14px;font-weight:600;color:light-dark(#5b6270,#a7adba);min-height:1.4em}
+@keyframes bootf{from{width:6%}to{width:88%}}
+@keyframes bootb{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){#boot .bl{animation:none}#boot .bt i{animation-duration:2s}}

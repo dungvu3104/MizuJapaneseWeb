@@ -1,0 +1,28 @@
+/* Mizu Japanese · Special sounds lessons */
+const SPS=[
+ {id:'long',jp:'長音',t:'Long vowels',vi:'Trường âm',
+  en:'Some vowels are held for two beats. A word with a long vowel is a different word, so hold it the full extra beat.',
+  vn:'Một số nguyên âm được kéo dài thành hai nhịp. Kéo dài hay không sẽ thành hai từ khác nhau, nên hãy giữ đủ một nhịp nữa.',
+  rules:[['ああ','あ row + あ','おかあさん'],['いい','い row + い','おにいさん'],['うう','う row + う','ゆうき'],['えい / ええ','え row + い (sometimes え)','せんせい・おねえさん'],['おう / おお','お row + う (sometimes お)','こうこう・おおきい'],['ー','Katakana uses a dash','ビール・コーヒー']],
+  pairs:[['おばさん','aunt','cô, dì','おばあさん','grandmother','bà'],['おじさん','uncle','chú, bác','おじいさん','grandfather','ông'],['ゆき','snow','tuyết','ゆうき','courage','dũng khí'],['ここ','here','ở đây','こうこう','high school','trường cấp ba'],['とり','bird','con chim','とおり','street','con đường'],['ビル','building','tòa nhà','ビール','beer','bia'],['いえ','house','ngôi nhà','いいえ','no','không']]},
+ {id:'tsu',jp:'促音',t:'Small っ',vi:'Âm ngắt (っ nhỏ)',
+  en:'A small っ is a silent beat: stop for one beat, then say the next sound sharply. It is not read "tsu".',
+  vn:'っ nhỏ là một nhịp im lặng: ngừng lại một nhịp rồi bật mạnh âm tiếp theo. Không đọc thành "tsu".',
+  rules:[['っか','pause, then a hard k','がっこう'],['った','pause, then a hard t','きって'],['っぱ','pause, then a hard p','いっぱい'],['っさ','hold the s a beat longer','ざっし'],['ッ','Same in katakana','カップ・ベッド']],
+  pairs:[['きて','come','hãy đến','きって','stamp','con tem'],['おと','sound','âm thanh','おっと','husband','chồng'],['かこ','the past','quá khứ','かっこ','brackets','dấu ngoặc'],['さか','slope','con dốc','さっか','writer','nhà văn'],['いち','one','số một','いっち','match, agreement','sự trùng khớp'],['まくら','pillow','cái gối','まっくら','pitch dark','tối om']]},
+ {id:'n',jp:'撥音',t:'The sound ん',vi:'Âm mũi ん',
+  en:'ん is a full beat of its own. Its sound changes with the next letter: m before m, b, p; n before t, d, n, r; ng before k, g.',
+  vn:'ん là một nhịp riêng. Âm của nó đổi theo chữ phía sau: thành m trước m, b, p; thành n trước t, d, n, r; thành ng trước k, g.',
+  rules:[['ん + m b p','sounds like m','さんぽ・しんぶん'],['ん + t d n r','sounds like n','あんない・べんり'],['ん + k g','sounds like ng','げんき・りんご'],['ん at the end','soft, through the nose','ほん・せんせい']],
+  pairs:[['かに','crab','con cua','かんい','simple','đơn giản'],['たに','valley','thung lũng','たんい','unit, credit','đơn vị, tín chỉ'],['きのう','yesterday','hôm qua','きんよう','Friday','thứ Sáu'],['こい','love','tình yêu','こんい','close friendship','thân thiết']]},
+ {id:'dak',jp:'濁音・半濁音',t:'Voiced marks ゛ and ゜',vi:'Âm đục ゛ và âm bán đục ゜',
+  en:'Two dots ゛ make a sound voiced (k→g, s→z, t→d, h→b). A circle ゜ on the h row makes p.',
+  vn:'Hai chấm ゛ làm âm thành âm đục (k→g, s→z, t→d, h→b). Vòng tròn ゜ trên hàng h tạo thành âm p.',
+  rules:[['か→が','k becomes g','かぎ'],['さ→ざ','s becomes z','かぜ'],['た→だ','t becomes d','だいがく'],['は→ば','h becomes b','ばんごはん'],['は→ぱ','h becomes p','さんぽ']],
+  pairs:[['かき','persimmon','quả hồng','かぎ','key','chìa khóa'],['てんき','weather','thời tiết','でんき','electricity, light','điện, đèn'],['ふた','lid','cái nắp','ぶた','pig','con heo'],['はん','half','một nửa','パン','bread','bánh mì'],['さる','monkey','con khỉ','ざる','bamboo basket','cái rổ']]},
+ {id:'yo',jp:'拗音',t:'Combined sounds',vi:'Âm ghép (ゃゅょ nhỏ)',
+  en:'A small ゃ, ゅ or ょ joins the letter before it into one beat: き+ょ = きょ (kyo). A big よ is a separate beat.',
+  vn:'ゃ, ゅ, ょ nhỏ ghép với chữ phía trước thành một nhịp: き+ょ = きょ (kyo). よ to là một nhịp riêng.',
+  rules:[['きゃ きゅ きょ','kya kyu kyo','きょう'],['しゃ しゅ しょ','sha shu sho','しゃしん'],['ちゃ ちゅ ちょ','cha chu cho','おちゃ'],['じゃ じゅ じょ','ja ju jo','じゅぎょう'],['りゃ りゅ りょ','rya ryu ryo','りょこう']],
+  pairs:[['びよういん','beauty salon','tiệm làm tóc','びょういん','hospital','bệnh viện'],['じゆう','freedom','tự do','じゅう','ten','số mười'],['ひやく','leap','bước nhảy vọt','ひゃく','hundred','một trăm'],['きよう','skilful','khéo tay','きょう','today','hôm nay']]}
+];
