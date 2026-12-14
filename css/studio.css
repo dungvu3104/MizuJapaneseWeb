@@ -138,7 +138,7 @@ a.sxchip:hover{transform:translateY(-2px);box-shadow:var(--sxshh);border-color:c
 }
 .li,.kc{transition:transform .45s var(--sxe),box-shadow .45s var(--sxe),border-color .3s,background-color .3s!important}
 .btn{border-radius:999px!important;font-family:var(--uif);transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),background-color .3s,border-color .3s,color .3s,filter .3s!important}
-.btn:not(.pri){background:var(--sxcard);border:1px solid var(--sxline)!important}
+.btn:not(.pri):not(.okb){background:var(--sxcard);border:1px solid var(--sxline)!important}
 .btn.pri{background:linear-gradient(180deg,var(--sxacc),var(--sxacc2))!important;border-color:transparent!important;box-shadow:0 10px 22px -12px color-mix(in srgb,var(--sxacc) 85%,transparent)!important}
 @media (hover:hover){
  .btn:hover{transform:translateY(-2px)!important;box-shadow:var(--sxsh)!important}
@@ -168,7 +168,7 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 @keyframes sxviewr{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
 @keyframes sxviewl{from{opacity:0;transform:translateX(-26px)}to{opacity:1;transform:none}}
 .sxjs .sxr{opacity:0;transform:translateY(22px)}
-.sxjs .sxr.sxin{opacity:1;transform:none;transition:opacity .8s var(--sxe) var(--sxd,0s),transform .9s var(--sxe) var(--sxd,0s)!important}
+.sxjs .sxr.sxon{opacity:1;transform:none;transition:opacity .8s var(--sxe) var(--sxd,0s),transform .9s var(--sxe) var(--sxd,0s)!important}
 .sxhero>*{animation:sxup .9s var(--sxe) both}
 .sxhero>:nth-child(2){animation-delay:.08s}
 .sxhero>:nth-child(3){animation-delay:.16s}
