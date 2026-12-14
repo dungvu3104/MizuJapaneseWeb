@@ -31,7 +31,7 @@ body{background:var(--sxcanvas)}
 @keyframes sxdrift{to{transform:translate(6vw,5vh) scale(1.12)}}
 /* The anime wallpaper only shows when the user picked one in Me */
 body:not(.sxwall) .bgart,body:not(.sxwall) #livewall{display:none!important}
-body.sxwall .sxbg{background:transparent}
+body.sxwall,body.sxwall .sxbg{background:transparent}
 body.sxwall .sxbg i,body.sxwall .sxbg::before{display:none}
 
 /* ---------- Top progress bar (page changes) ---------- */
