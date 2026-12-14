@@ -34,5 +34,6 @@ function fbCloudMsg(tm){const u=FB.user,who=u?(u.email||u.displayName||'your Goo
   ok:['ok','Synced to your Google account','Signed in as '+who+'. Your progress follows you to any device where you sign in.'+(tm?' Last saved '+tm+'.':'')],
   err:['err','Couldn\'t reach your account just now','Your progress is still saved on this device, and it will sync when the connection comes back.'],
   off:['off','Saved on this device only','']}}
-function fbButtons(){if(!FB.on||!FB.auth)return '';return FB.user?'<div class="row" style="margin-top:10px"><button class="btn" data-fb="out">Sign out</button></div>':'<div class="row" style="margin-top:10px"><button class="btn pri" data-fb="in">Sign in with Google</button></div>'}
+function fbButtons(){return '';/* Sign in and Sign out now live in the Account card (js/account.js) */
+ if(!FB.on||!FB.auth)return '';return FB.user?'<div class="row" style="margin-top:10px"><button class="btn" data-fb="out">Sign out</button></div>':'<div class="row" style="margin-top:10px"><button class="btn pri" data-fb="in">Sign in with Google</button></div>'}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-fb]');if(!b)return;e.preventDefault();if(b.dataset.fb==='in')fbSignIn();else fbSignOut()});
