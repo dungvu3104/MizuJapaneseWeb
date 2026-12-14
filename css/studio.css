@@ -177,6 +177,17 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 .sxhero h1 span{background-size:200% 100%;animation:sxup .9s var(--sxe) .08s both,sxshine 8s ease-in-out 1s infinite}
 @keyframes sxshine{50%{background-position:100% 0}}
 
+/* profile / account button (replaces Play) */
+.sxacct{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 16px 0 5px;border-radius:999px;text-decoration:none;color:var(--sxink);background:var(--sxcard);border:1px solid var(--sxline);box-shadow:var(--sxsh);font:700 15px/1 var(--uif);white-space:nowrap;max-width:220px;transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),border-color .3s}
+.sxacct:hover{transform:translateY(-2px);box-shadow:var(--sxshh);border-color:color-mix(in srgb,var(--sxacc) 35%,var(--sxline))}
+.sxacct:active{transform:scale(.97)}
+.sxacct.on{border-color:color-mix(in srgb,var(--sxacc) 55%,var(--sxline))}
+.sxav{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;overflow:hidden;color:#fff;background:linear-gradient(180deg,var(--sxacc),var(--sxacc2));font:800 16px/1 var(--jpf)}
+.sxav svg{width:18px;height:18px}
+.sxav img{width:100%;height:100%;object-fit:cover;display:block}
+.sxan{overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.sxacct{height:40px;width:40px;padding:0;justify-content:center;gap:0}.sxacct .sxan{display:none}.sxav{width:32px;height:32px}}
+
 @media (prefers-reduced-motion:reduce){
  .sxbg i,.sxeye::before,.sxeyeb::before,#boot .bl,.sxhero>*,.sxhero h1 span{animation:none!important}
  .sxjs .sxr{opacity:1;transform:none}

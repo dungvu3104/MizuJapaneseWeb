@@ -81,8 +81,29 @@
  new MutationObserver(wallMode).observe(body,{attributes:true,attributeFilter:['class']});
  d.addEventListener('click',e=>{if(e.target.closest('[data-live],[data-wall]'))setTimeout(wallMode,60)});
 
+
+ /* Profile button: shows the user's picture and name from Me */
+ const acct=d.getElementById('sxacct'),sav=d.getElementById('sxav'),san=d.getElementById('sxan');
+ const ICON=sav?sav.innerHTML:'';let akey='';
+ function acctUp(){
+  if(!acct)return;
+  let nm='',img='',ch='',bg='';
+  try{nm=(typeof S!=='undefined'&&S.pname)||'';if(typeof pfImg==='function')img=pfImg()||'';if(!img&&typeof pfAv==='function'&&typeof S!=='undefined'&&S.pav!=null&&S.pav!=='img'){const a=pfAv();ch=a[0];bg=a[1]}}catch(e){}
+  const k=nm+'|'+img.length+'|'+ch+bg;
+  acct.classList.toggle('on',location.hash==='#me');
+  if(k===akey)return;akey=k;
+  san.textContent=nm||'Profile';
+  acct.setAttribute('aria-label',nm?'Profile: '+nm:'Profile and account');
+  sav.style.background=bg||'';
+  if(img){sav.textContent='';const i=d.createElement('img');i.src=img;i.alt='';sav.appendChild(i)}
+  else if(ch){sav.textContent=ch}
+  else sav.innerHTML=ICON;
+ }
+ d.addEventListener('input',e=>{if(e.target&&e.target.id==='pfname')acctUp()});
+ d.addEventListener('click',()=>setTimeout(acctUp,120));
+ d.addEventListener('change',()=>setTimeout(acctUp,120));
  function onRoute(){
-  runBar();
+  runBar();acctUp();
   requestAnimationFrame(()=>{moveInd(false);scan();setTimeout(scan,350)});
  }
  addEventListener('hashchange',onRoute);
@@ -90,7 +111,7 @@
  (WIDE.addEventListener?WIDE.addEventListener('change',placeNav):WIDE.addListener(placeNav));
  if(d.fonts&&d.fonts.ready)d.fonts.ready.then(()=>moveInd(true));
 
- placeNav();wallMode();
+ placeNav();wallMode();acctUp();
  setTimeout(()=>{moveInd(true);scan();countUp(d.getElementById('hk'))},60);
  const boot=d.getElementById('boot');
  if(boot&&!boot.classList.contains('out'))new MutationObserver((m,o)=>{if(boot.classList.contains('out')){o.disconnect();runBar()}}).observe(boot,{attributes:true,attributeFilter:['class']});
