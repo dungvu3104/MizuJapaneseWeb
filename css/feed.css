@@ -200,7 +200,7 @@
 #fdcnt.pop{animation:fdpop .5s cubic-bezier(.3,1.6,.5,1)}
 @media(prefers-reduced-motion:reduce){.ch *,.fland,.fbird,.fwave,.fconf i,.fmt-vlog .fscene{animation:none!important}}
 
-/* PC and tablet: the Feed fills the screen with its own top bar, so the site header steps aside (as on phones),
-   and the one-time "swipe up" hint sits above the subtitles instead of covering them. */
-@media (min-width:601px){body.fdv .sxhead{display:none!important}}
+/* PC and tablet: the site header stays on top, and the Feed fits in the space under it.
+   The one-time "swipe up" hint sits above the subtitles instead of covering them. */
+@media (min-width:601px){body.fdv #v-feed{top:var(--sxhd)!important}}
 .fdhint{bottom:150px!important}
