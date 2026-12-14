@@ -8,7 +8,7 @@ async function cloudWrite(){if(!CLOUD.ref||CLOUD.busy||!CLOUD.dirty)return;CLOUD
  CLOUD.busy=false;drawCloud();if(CLOUD.dirty)setTimeout(cloudWrite,8000)}
 function adopt(o){if(!o||typeof o!=='object')return;for(const k of Object.keys(S))delete S[k];Object.assign(S,{days:[],cur:6,best:{},gbest:{}},o);if(!Array.isArray(S.days))S.days=[];if(!S.best||typeof S.best!=='object')S.best={};if(!S.gbest||typeof S.gbest!=='object')S.gbest={};if(!Array.isArray(S.dhist))S.dhist=[];if(!(S.cur>=1&&S.cur<=NALL))S.cur=6;if(typeof sesMig==='function')sesMig();
  try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}applyTheme();$('#hk').textContent=streak();if(GM.state!=='play')route()}
-async function cloudInit(){const c=(typeof window.claude==='object'&&window.claude&&typeof window.claude.use==='function')?window.claude:null;if(!c){CLOUD.st='off';drawCloud();return}
+async function cloudInit(){const c=(typeof window.claude==='object'&&window.claude&&typeof window.claude.use==='function')?window.claude:null;if(!c){if(typeof fbInit==='function'&&await fbInit())return;CLOUD.st='off';drawCloud();return}
  try{const [db,user]=await Promise.all([c.use('db'),c.use('user')]);if(!db||!user){CLOUD.st='off';drawCloud();return}
   const id=await user.id();if(!id){CLOUD.st='off';drawCloud();return}
   const ref=db.doc('data/users/'+id+'/save');
@@ -18,6 +18,7 @@ async function cloudInit(){const c=(typeof window.claude==='object'&&window.clau
  }catch(e){CLOUD.st='err'}drawCloud()}
 function drawCloud(){const el=$('#cloudst');if(!el)return;const tm=CLOUD.at?new Date(CLOUD.at).toLocaleTimeString([], {hour:'numeric',minute:'2-digit'}):'';
  const m={wait:['wait','Connecting to your Claude account…','Your progress is already saved on this device.'],ok:['ok','Synced to your Claude account','Your progress follows you to any device where you open this page signed in.'+(tm?' Last saved '+tm+'.':'')],off:['off','Saved on this device only',APP?'Download a backup now and then, so you can bring your progress back if this phone is lost or reset.':'Tap Sign in at the top and your progress syncs to all your devices by itself, with nothing more to set up. Or use a sync code below.'],err:['err','Couldn\'t reach your account just now','Your progress is safe on this device, and I\'ll keep trying to save it to your account.']}[CLOUD.st];
+ if(typeof FB==='object'&&FB.on){const f=fbCloudMsg(tm)[CLOUD.st]||fbCloudMsg(tm).off;el.className='cloud '+f[0];el.innerHTML=`<b>${f[1]}</b><span>${esc(f[2])}</span>`+fbButtons();return}
  el.className='cloud '+m[0];el.innerHTML=`<b>${m[1]}</b><span>${m[2]}</span>`}
 const DGROUPS=[
  ['days','Study days',()=>`${S.days.length} day${S.days.length===1?'':'s'} stamped`,()=>{S.days=[];S.act={}}],

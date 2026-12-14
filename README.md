@@ -66,3 +66,20 @@ When it runs outside Claude, the daily story uses each lesson's own story and cl
 - Lesson order and grammar points follow Minna no Nihongo as listed on [vnjpclub.com](https://www.vnjpclub.com/minna-no-nihongo/). Explanations, examples, stories and quizzes are written fresh.
 - Kanji are taught part by part, the way [KanjiDamage](https://www.kanjidamage.com/) does it; the readings, breakdowns and tips here are written fresh.
 - Stroke order data comes from [KanjiVG](https://kanjivg.tagaini.net/) by Ulrich Apel, CC BY-SA 3.0.
+
+## Accounts and cloud save (Firebase)
+
+Outside Claude, people can sign in with Google on the Me page, and their progress saves to Firestore at `users/{uid}`, one document each. The code is in `js/cloud-firebase.js`. It switches on only when `js/firebase-config.js` holds your Firebase web app's settings; with it empty, progress stays in each browser as before.
+
+Firestore security rules (Firebase console > Firestore Database > Rules) so each person can only read and write their own progress:
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+```
