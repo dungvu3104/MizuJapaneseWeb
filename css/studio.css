@@ -204,6 +204,7 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 .sxsw-fuji{background:linear-gradient(135deg,#6a4bc4,#e2547f)}
 .sxsw-sunset{background:linear-gradient(135deg,#d2551f,#d6337a)}
 .lw-studio{background:linear-gradient(var(--sxline) 1px,transparent 1px) 0 0/14px 14px,linear-gradient(90deg,var(--sxline) 1px,transparent 1px) 0 0/14px 14px,radial-gradient(circle at 75% 30%,color-mix(in srgb,var(--sxacc) 30%,transparent),transparent 60%),var(--sxcanvas)}
+.wdim input,#v-me input[type=range]{accent-color:var(--sxacc)}
 @media (prefers-reduced-motion:reduce){
  .sxbg i,.sxeye::before,.sxeyeb::before,#boot .bl,.sxhero>*,.sxhero h1 span{animation:none!important}
  .sxjs .sxr{opacity:1;transform:none}
