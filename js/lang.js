@@ -11,17 +11,19 @@ var LANG={owner:false,vi:false};
   if(typeof VI==='object'&&typeof VIEN==='object'&&VIEN.length===VI.length)VIEN.forEach((t,i)=>VI[i]=t);
   if(typeof KJ==='object'&&typeof KJE==='object')for(const c in KJ){const e=KJE[c];if(!e)continue;const k=KJ[c];k.hv=e[0]||k.hv;k.kun=e[1];k.m=e[2];k.parts=e[3];k.tip=''}
   const st=document.createElement('style');st.id='novi-css';
-  st.textContent='html.novi [lang=vi],html.novi .vi,html.novi .vim,html.novi .vi-l,html.novi .fwvi,html.novi .fsv,html.novi .ktip,html.novi [data-lang=vi]{display:none!important}';
+  st.textContent='html.novi [lang=vi],html.novi .vi,html.novi .vim,html.novi .vi-l,html.novi .fwvi,html.novi .fsv,html.novi .ktip,html.novi [data-lang=vi]{display:none!important}html.novi #v-kanji>h2:first-child::before{content:"漢字 · Kanji"}';
   document.head.appendChild(st);
  }
 })();
 /* Bilingual labels such as "Ví dụ · Examples" keep only their English side. */
 const VIRX=/[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ]/;
 const VIPH=[[/Hán Việt/g,'reading'],[/Hán tự/g,'Kanji'],[/\bbài (\d+)/g,'lesson $1']];
-function viStrip(t){if(!VIRX.test(t))return null;let s=t;for(const [a,b] of VIPH)s=s.replace(a,b);if(!VIRX.test(s))return s;
+const VIRX2=/[àáèéìíòóùúýõãÀÁÈÉÌÍÒÓÙÚÝÕÃ]/,VIBAI=/(^|[^\p{L}])[Bb]ài(?![\p{L}])/u;
+let viPair=false;const viT=x=>VIRX.test(x)||VIBAI.test(x)||(viPair&&VIRX2.test(x));
+function viStrip(t){viPair=/\s·\s/.test(t);if(!viT(t))return null;let s=t;for(const [a,b] of VIPH)s=s.replace(a,b);if(!viT(s))return s;
  const lead=s.match(/^\s*/)[0],trail=s.match(/\s*$/)[0],segs=s.trim().split(/\s+·\s+/);
- if(segs.length<2){const ss=s.split(/(?<=[.!?])\s+/),kp=ss.filter(x=>!VIRX.test(x));return kp.length&&kp.length<ss.length?lead+kp.join(' ').trim()+trail:(s===t?null:s)}
- const keep=segs.filter(x=>!VIRX.test(x));
+ if(segs.length<2){const ss=s.split(/(?<=[.!?])\s+/),kp=ss.filter(x=>!viT(x));return kp.length&&kp.length<ss.length?lead+kp.join(' ').trim()+trail:(s===t?null:s)}
+ const keep=segs.filter(x=>!viT(x));
  if(!keep.length||keep.length===segs.length)return s===t?null:s;
  return lead+keep.join(' · ')+trail}
 function viWalk(root){if(LANG.vi||!root)return;
