@@ -66,6 +66,7 @@ When it runs outside Claude, the daily story uses each lesson's own story and cl
 - Lesson order and grammar points follow Minna no Nihongo as listed on [vnjpclub.com](https://www.vnjpclub.com/minna-no-nihongo/). Explanations, examples, stories and quizzes are written fresh.
 - Kanji are taught part by part, the way [KanjiDamage](https://www.kanjidamage.com/) does it; the readings, breakdowns and tips here are written fresh.
 - Stroke order data comes from [KanjiVG](https://kanjivg.tagaini.net/) by Ulrich Apel, CC BY-SA 3.0.
+- English kanji meanings and readings (`data/kanji-en.js`) come from [KANJIDIC2](https://www.edrdg.org/wiki/index.php/KANJIDIC_Project) by the Electronic Dictionary Research and Development Group, CC BY-SA 4.0. Rebuild with `node tools/make-kanji-en.js <kanji.json> .`
 
 ## Accounts and cloud save (Firebase)
 
@@ -83,3 +84,13 @@ service cloud.firestore {
   }
 }
 ```
+
+## English version, owner sign-in, paid plan and ads
+
+- **Everyone sees English.** `js/lang.js` hides the Vietnamese text and swaps in English lesson titles (`data/course-en.js`) and English kanji meanings and readings (`data/kanji-en.js`).
+- **The owner sees Vietnamese too.** When the site owner signs in with Google, the Me page shows an owner panel with a "Show Vietnamese" switch. The owner is decided by the Firestore rules in the Firebase console (only the owner's account can read `owner/check`), so no email is stored in this repo.
+- **Owner panel** (`js/owner.js`), on the Me page under the sync card:
+  - Paid plan: on or off, name, price, payment link and perks. Shown to everyone as "Your plan" when on.
+  - Ads: on or off, AdSense publisher ID and ad unit ID. Ads never show for paid-plan users or inside games.
+  - Give or remove a plan for a user ID (each user can copy theirs from their plan card), for a number of days or forever.
+- **Firestore paths:** `users/{uid}` (each person's progress), `site/settings` (public read, owner write), `plans/{uid}` (owner writes, the person reads their own), `owner/check` (owner only).

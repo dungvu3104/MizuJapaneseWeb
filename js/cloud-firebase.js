@@ -11,7 +11,8 @@ async function fbInit(){const c=fbConf();if(!c)return false;FB.on=true;CLOUD.st=
   const app=firebase.apps.length?firebase.app():firebase.initializeApp(c);
   FB.auth=app.auth();FB.db=app.firestore();
   try{await FB.auth.getRedirectResult()}catch(e){}
-  FB.auth.onAuthStateChanged(u=>{FB.user=u||null;if(u)fbAttach(u);else{CLOUD.ref=null;CLOUD.st='signin';CLOUD.at=0;drawCloud()}});
+  FB.auth.onAuthStateChanged(u=>{FB.user=u||null;if(u)fbAttach(u);else{CLOUD.ref=null;CLOUD.st='signin';CLOUD.at=0;drawCloud()}if(typeof ownAuth==='function')ownAuth(FB.user)});
+  if(typeof ownLoadSite==='function')ownLoadSite();
  }catch(e){CLOUD.st='err';drawCloud()}
  return true}
 async function fbAttach(u){CLOUD.st='wait';drawCloud();
