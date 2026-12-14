@@ -20,7 +20,8 @@
 <link rel="stylesheet" href="css/duel.css">
 <link rel="stylesheet" href="css/feed.css">
 <link rel="stylesheet" href="css/phone.css">
-<link rel="stylesheet" href="css/boot.css"></head><body><div id="boot" role="progressbar" aria-label="Loading Mizu Japanese" aria-valuetext="Loading"><div class="bx"><div class="bl">水</div><b>Mizu Japanese</b><div class="bt"><i id="bootbar"></i></div><small id="bootmsg">Loading lessons…</small></div></div><script id="bootsafe">setTimeout(function(){var b=document.getElementById("boot");if(b)b.remove()},15000)</script>
+<link rel="stylesheet" href="css/boot.css">
+<link rel="stylesheet" href="css/studio.css?v=7"></head><body><div id="boot" role="progressbar" aria-label="Loading Mizu Japanese" aria-valuetext="Loading"><div class="bx"><div class="bl">水</div><b>Mizu Japanese</b><div class="bt"><i id="bootbar"></i></div><small id="bootmsg">Loading lessons…</small></div></div><script id="bootsafe">setTimeout(function(){var b=document.getElementById("boot");if(b)b.remove()},15000)</script>
 <svg class="bgart" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
 <defs><linearGradient id="bgsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--s1)"/><stop offset=".55" style="stop-color:var(--s2)"/><stop offset=".85" style="stop-color:var(--s3)"/></linearGradient>
 <radialGradient id="bgsun"><stop offset="0" style="stop-color:var(--sunc)"/><stop offset=".25" style="stop-color:var(--sunc);stop-opacity:.7"/><stop offset="1" style="stop-color:var(--sunc);stop-opacity:0"/></radialGradient>
@@ -38,13 +39,14 @@
 <g class="birds"><path d="M560 380 q8 -8 16 0 q8 -8 16 0"/><path d="M600 350 q8 -8 16 0 q8 -8 16 0"/><path d="M640 395 q8 -8 16 0 q8 -8 16 0"/><path d="M520 410 q8 -8 16 0 q8 -8 16 0"/></g>
 </svg>
 <canvas id="livewall" aria-hidden="true"></canvas><div id="wall" aria-hidden="true"></div>
-<header class="top">
-<div class="petals" aria-hidden="true"><i style="left:8%;animation-duration:9s;animation-delay:-2s"></i><i style="left:22%;animation-duration:11s;animation-delay:-6s"></i><i style="left:37%;animation-duration:8s;animation-delay:-1s"></i><i style="left:51%;animation-duration:12s;animation-delay:-8s"></i><i style="left:64%;animation-duration:10s;animation-delay:-4s"></i><i style="left:78%;animation-duration:9.5s;animation-delay:-7s"></i><i style="left:90%;animation-duration:13s;animation-delay:-3s"></i></div>
-<button class="thmbtn" id="thm" type="button" aria-label="Switch light or dark theme" title="Theme"></button>
-<div class="wrap topin"><div class="ttl"><h1><small>みず · にほんご</small>Mizu Japanese</h1><div class="trow"><p class="sub">Minna no Nihongo, one small step every day</p><div class="hanko" title="Days in a row"><b id="hk">0</b><small>日連続</small></div></div></div></div>
-
-</header>
-<nav class="tabs" aria-label="Sections"><div class="wrap scroll" id="tabs">
+<div class="sxbg" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+<div class="sxbar" id="sxbar" aria-hidden="true"></div>
+<header class="sxhead" id="sxhead"><div class="sxin">
+<a class="sxbrand" href="#today" aria-label="Mizu Japanese: Today"><img src="assets/icons/icon-192.png" alt="" width="40" height="40"><span><b>Mizu Japanese</b><small>みず · にほんご</small></span></a>
+<div class="sxslot" id="sxslot"></div>
+<div class="sxact"><div class="sxseg" role="group" aria-label="Theme"><button type="button" data-thm="auto" aria-label="Theme: auto" title="Auto">◐</button><button type="button" data-thm="light" aria-label="Theme: light" title="Light">☀</button><button type="button" data-thm="dark" aria-label="Theme: dark" title="Dark">☾</button></div><a class="sxacct" id="sxacct" href="#me" aria-label="Profile and account" title="Profile"><span class="sxav" id="sxav" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><span class="sxan" id="sxan">Profile</span></a></div>
+</div></header>
+<nav class="tabs" aria-label="Sections"><div class="scroll" id="tabs"><i class="sxind" aria-hidden="true"></i>
 <a href="#today"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>Today</a>
 <a href="#lessons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5.5C6 4 9 4 12 6c3-2 6-2 9-.5V19c-3-1.5-6-1.5-9 .5-3-2-6-2-9-.5z"/><path d="M12 6v13.5"/></svg>Lessons</a>
 <a href="#feed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 9.5v5l4-2.5z" fill="currentColor"/></svg>Feed</a>
@@ -56,6 +58,7 @@
 </div></nav>
 <main class="wrap">
 <section id="v-today" class="view">
+<div class="sxhero"><p class="sxeye">Minna no Nihongo · N5 → N1</p><h1>毎日、<span>少しずつ。</span></h1><p class="sxsub">Mizu Japanese: one small step every day, from your first kana to JLPT N1.</p><div class="sxchips"><span class="sxchip sxstreak" title="Days in a row"><b id="hk">0</b><small>日連続 · days in a row</small></span><a class="sxchip" href="#lessons">All lessons<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></div>
 <div class="tday"><p class="date" id="tdate"></p><div class="pick"><label for="cur">I'm on</label><select id="cur"></select></div></div>
 <div id="tses"></div>
 <div class="tdone" id="tdone"></div><div id="theat" class="theat"></div>
@@ -146,14 +149,15 @@
 <script src="js/games/castle-sniper.js"></script>
 <script src="js/games/kotoba-knights.js"></script>
 <script src="js/firebase-config.js"></script>
-<script src="js/me.js"></script>
+<script src="js/me.js?v=4"></script>
 <script src="js/cloud-firebase.js"></script>
-<script src="js/wallpaper.js"></script>
+<script src="js/wallpaper.js?v=4"></script>
 <script src="js/sounds.js"></script>
 <script src="js/talk.js"></script>
 <script src="js/router.js"></script>
 <script src="js/feed/feed.js"></script>
 <script src="js/feed/clips.js"></script>
 <script src="js/games/wizard-duel.js"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=4"></script>
+<script src="js/studio.js?v=5"></script>
 </body></html>
