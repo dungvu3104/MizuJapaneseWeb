@@ -189,10 +189,10 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 @media(max-width:600px){.sxacct{height:40px;width:40px;padding:0;justify-content:center;gap:0}.sxacct .sxan{display:none}.sxav{width:32px;height:32px}}
 
 /* colour styles (Me > Look) */
-:root[data-acc=sakura]{--sxacc:light-dark(#c93c6e,#ff8fb6);--sxacc2:light-dark(#a92d5a,#f07aa3);--sxsak:light-dark(#f08a3c,#ffb37a);--sxtint:light-dark(rgba(201,60,110,.08),rgba(255,143,182,.12))}
-:root[data-acc=matcha]{--sxacc:light-dark(#2f7d4f,#7fd3a0);--sxacc2:light-dark(#256a41,#63c08a);--sxsak:light-dark(#b0a12a,#e3d36a);--sxtint:light-dark(rgba(47,125,79,.08),rgba(127,211,160,.12))}
-:root[data-acc=fuji]{--sxacc:light-dark(#6a4bc4,#b7a2ff);--sxacc2:light-dark(#5739a8,#9f86f5);--sxsak:light-dark(#e2547f,#ff9dbb);--sxtint:light-dark(rgba(106,75,196,.08),rgba(183,162,255,.12))}
-:root[data-acc=sunset]{--sxacc:light-dark(#d2551f,#ffa36b);--sxacc2:light-dark(#b4441a,#f28a4f);--sxsak:light-dark(#d6337a,#ff86b4);--sxtint:light-dark(rgba(210,85,31,.08),rgba(255,163,107,.12))}
+:root[data-acc=sakura]{--acc:light-dark(#c93c6e,#ff8fb6);--accbg:light-dark(#c93c6e,#b8325f);--link:light-dark(#c93c6e,#ff8fb6);--sak:light-dark(#c93c6e,#ff8fb6);--sxacc:light-dark(#c93c6e,#ff8fb6);--sxacc2:light-dark(#a92d5a,#f07aa3);--sxsak:light-dark(#f08a3c,#ffb37a);--sxtint:light-dark(rgba(201,60,110,.08),rgba(255,143,182,.12))}
+:root[data-acc=matcha]{--acc:light-dark(#2f7d4f,#7fd3a0);--accbg:light-dark(#2f7d4f,#2b7047);--link:light-dark(#2f7d4f,#7fd3a0);--sak:light-dark(#2f7d4f,#7fd3a0);--sxacc:light-dark(#2f7d4f,#7fd3a0);--sxacc2:light-dark(#256a41,#63c08a);--sxsak:light-dark(#b0a12a,#e3d36a);--sxtint:light-dark(rgba(47,125,79,.08),rgba(127,211,160,.12))}
+:root[data-acc=fuji]{--acc:light-dark(#6a4bc4,#b7a2ff);--accbg:light-dark(#6a4bc4,#5d42b0);--link:light-dark(#6a4bc4,#b7a2ff);--sak:light-dark(#6a4bc4,#b7a2ff);--sxacc:light-dark(#6a4bc4,#b7a2ff);--sxacc2:light-dark(#5739a8,#9f86f5);--sxsak:light-dark(#e2547f,#ff9dbb);--sxtint:light-dark(rgba(106,75,196,.08),rgba(183,162,255,.12))}
+:root[data-acc=sunset]{--acc:light-dark(#d2551f,#ffa36b);--accbg:light-dark(#d2551f,#b84a1c);--link:light-dark(#d2551f,#ffa36b);--sak:light-dark(#d2551f,#ffa36b);--sxacc:light-dark(#d2551f,#ffa36b);--sxacc2:light-dark(#b4441a,#f28a4f);--sxsak:light-dark(#d6337a,#ff86b4);--sxtint:light-dark(rgba(210,85,31,.08),rgba(255,163,107,.12))}
 .sxaccs{display:flex;flex-wrap:wrap;gap:8px}
 .sxaccs button{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 8px;border-radius:999px;border:1px solid var(--sxline);background:var(--sxcard);color:var(--sxink);font:600 14px/1 var(--uif);cursor:pointer;transition:transform .35s var(--sxe),border-color .3s,box-shadow .35s var(--sxe)}
 .sxaccs button:hover{transform:translateY(-2px);box-shadow:var(--sxsh)}
