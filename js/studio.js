@@ -75,7 +75,7 @@
 
  /* The anime wallpaper shows only when the user chose one in Me */
  function wallMode(){
-  let live=false;try{live=typeof S!=='undefined'&&!!S.live}catch(e){}
+  let live=false;try{live=typeof S!=='undefined'&&!!S.live&&S.live!=='studio'}catch(e){}
   body.classList.toggle('sxwall',body.classList.contains('haswall')||live);
  }
  new MutationObserver(wallMode).observe(body,{attributes:true,attributeFilter:['class']});
@@ -102,8 +102,18 @@
  d.addEventListener('input',e=>{if(e.target&&e.target.id==='pfname')acctUp()});
  d.addEventListener('click',()=>setTimeout(acctUp,120));
  d.addEventListener('change',()=>setTimeout(acctUp,120));
+
+ /* Colour style picked in Me > Look */
+ const ACC=['blue','sakura','matcha','fuji','sunset'];
+ function accApply(){
+  let a='blue';try{if(typeof S!=='undefined'&&ACC.includes(S.acc))a=S.acc}catch(e){}
+  if(a==='blue')delete d.documentElement.dataset.acc;else d.documentElement.dataset.acc=a;
+  d.querySelectorAll('[data-acc]').forEach(b=>{if(b===d.documentElement)return;const on=b.dataset.acc===a;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+ }
+ d.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('button[data-acc]');if(!b||!ACC.includes(b.dataset.acc))return;try{S.acc=b.dataset.acc;if(typeof save==='function')save()}catch(x){}accApply()});
+ accApply();
  function onRoute(){
-  runBar();acctUp();
+  runBar();acctUp();accApply();
   requestAnimationFrame(()=>{moveInd(false);scan();setTimeout(scan,350)});
  }
  addEventListener('hashchange',onRoute);

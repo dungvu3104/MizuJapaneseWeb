@@ -17,10 +17,10 @@ async function wallSet(f){if(!f)return;if(!/^(image|video)\//.test(f.type)){gToa
  if(location.hash==='#me')drawMe()}
 async function wallClear(){try{await WDB.del()}catch(e){}wallShow(null);delete S.wname;save();gToastPage('Back to the live wallpaper');if(location.hash==='#me')drawMe()}
 /* ---------- Live wallpaper: anime-style scenes this page draws and animates itself ---------- */
-const LIVE=[['sakura','Sakura dawn','桜'],['summer','Summer sky','夏'],['night','Star night','星'],['rain','Rainy city','雨'],['off','Still sky','静']];
+const LIVE=[['studio','Clean grid','白'],['sakura','Sakura dawn','桜'],['summer','Summer sky','夏'],['night','Star night','星'],['rain','Rainy city','雨'],['off','Still sky','静']];
 const LW={cv:null,g:null,bg:null,W:0,H:0,k:1,raf:0,last:0,acc:0,t:0,sc:'',cl:[],p:[],fx:[],glow:null,next:0};
 const lwDark=()=>{const t=document.documentElement.dataset.theme;return t?t==='dark':!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)};
-const lwCur=()=>LIVE.some(x=>x[0]===S.live)?S.live:(lwDark()?'night':'sakura');
+const lwCur=()=>LIVE.some(x=>x[0]===S.live)?S.live:'studio';
 const lwStill=()=>!!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches);
 function lwRng(n){let s=n;return()=>(s=(s*16807)%2147483647)/2147483647}
 function lwSky(g,W,H,st){const gr=g.createLinearGradient(0,0,0,H);st.forEach(([o,c])=>gr.addColorStop(o,c));g.fillStyle=gr;g.fillRect(0,0,W,H)}
@@ -86,7 +86,7 @@ function lwSize(force){const cv=LW.cv;if(!cv)return;const d=Math.min(window.devi
 function lwStop(){if(LW.raf)cancelAnimationFrame(LW.raf);LW.raf=0}
 function lwLoop(){if(LW.raf||lwStill()||document.hidden)return;LW.last=performance.now();const f=now=>{LW.raf=requestAnimationFrame(f);const dt=Math.min(.1,(now-LW.last)/1000);LW.last=now;LW.acc+=dt;const step=document.body.classList.contains('gm')?1/20:1/30;if(LW.acc<step)return;lwFrame(LW.acc);LW.acc=0};LW.raf=requestAnimationFrame(f)}
 function lwApply(){const sc=lwCur(),own=document.body.classList.contains('haswall');if(!LW.cv){LW.cv=$('#livewall');if(!LW.cv)return;LW.g=LW.cv.getContext('2d');let tm;addEventListener('resize',()=>{clearTimeout(tm);tm=setTimeout(()=>lwSize(),250)})}
- const on=sc!=='off'&&!own;document.body.classList.toggle('haslive',on);if(!on){lwStop();return}
+ const on=sc!=='off'&&sc!=='studio'&&!own;document.body.classList.toggle('haslive',on);if(!on){lwStop();return}
  if(!LW.W)lwSize(true);else if(sc!==LW.sc){lwBuild();lwFrame(0)}lwLoop()}
 document.addEventListener('visibilitychange',()=>{if(document.hidden)lwStop();else if(document.body.classList.contains('haslive'))lwLoop()});
 

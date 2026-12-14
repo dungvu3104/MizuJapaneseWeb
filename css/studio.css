@@ -188,6 +188,22 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 .sxan{overflow:hidden;text-overflow:ellipsis}
 @media(max-width:600px){.sxacct{height:40px;width:40px;padding:0;justify-content:center;gap:0}.sxacct .sxan{display:none}.sxav{width:32px;height:32px}}
 
+/* colour styles (Me > Look) */
+:root[data-acc=sakura]{--sxacc:light-dark(#c93c6e,#ff8fb6);--sxacc2:light-dark(#a92d5a,#f07aa3);--sxsak:light-dark(#f08a3c,#ffb37a);--sxtint:light-dark(rgba(201,60,110,.08),rgba(255,143,182,.12))}
+:root[data-acc=matcha]{--sxacc:light-dark(#2f7d4f,#7fd3a0);--sxacc2:light-dark(#256a41,#63c08a);--sxsak:light-dark(#b0a12a,#e3d36a);--sxtint:light-dark(rgba(47,125,79,.08),rgba(127,211,160,.12))}
+:root[data-acc=fuji]{--sxacc:light-dark(#6a4bc4,#b7a2ff);--sxacc2:light-dark(#5739a8,#9f86f5);--sxsak:light-dark(#e2547f,#ff9dbb);--sxtint:light-dark(rgba(106,75,196,.08),rgba(183,162,255,.12))}
+:root[data-acc=sunset]{--sxacc:light-dark(#d2551f,#ffa36b);--sxacc2:light-dark(#b4441a,#f28a4f);--sxsak:light-dark(#d6337a,#ff86b4);--sxtint:light-dark(rgba(210,85,31,.08),rgba(255,163,107,.12))}
+.sxaccs{display:flex;flex-wrap:wrap;gap:8px}
+.sxaccs button{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 8px;border-radius:999px;border:1px solid var(--sxline);background:var(--sxcard);color:var(--sxink);font:600 14px/1 var(--uif);cursor:pointer;transition:transform .35s var(--sxe),border-color .3s,box-shadow .35s var(--sxe)}
+.sxaccs button:hover{transform:translateY(-2px);box-shadow:var(--sxsh)}
+.sxaccs button.on{border-color:var(--sxacc);box-shadow:0 0 0 2px color-mix(in srgb,var(--sxacc) 35%,transparent)}
+.sxsw{width:24px;height:24px;border-radius:50%;flex:none}
+.sxsw-blue{background:linear-gradient(135deg,#2f62a8,#e2547f)}
+.sxsw-sakura{background:linear-gradient(135deg,#c93c6e,#f08a3c)}
+.sxsw-matcha{background:linear-gradient(135deg,#2f7d4f,#b0a12a)}
+.sxsw-fuji{background:linear-gradient(135deg,#6a4bc4,#e2547f)}
+.sxsw-sunset{background:linear-gradient(135deg,#d2551f,#d6337a)}
+.lw-studio{background:linear-gradient(var(--sxline) 1px,transparent 1px) 0 0/14px 14px,linear-gradient(90deg,var(--sxline) 1px,transparent 1px) 0 0/14px 14px,radial-gradient(circle at 75% 30%,color-mix(in srgb,var(--sxacc) 30%,transparent),transparent 60%),var(--sxcanvas)}
 @media (prefers-reduced-motion:reduce){
  .sxbg i,.sxeye::before,.sxeyeb::before,#boot .bl,.sxhero>*,.sxhero h1 span{animation:none!important}
  .sxjs .sxr{opacity:1;transform:none}

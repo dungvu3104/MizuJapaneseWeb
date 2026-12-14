@@ -21,7 +21,7 @@ document.addEventListener('click',e=>{const t=e.target;
  const pc=t.closest('[data-pfcode]');if(pc){if(pc.dataset.pfcode==='load')pfLoad();else pfCode(pc.dataset.pfcode);return}
  if(t.closest('[data-bk=out]')){bkOut();return}
  if(t.closest('[data-wall=clear]')){wallClear();return}
- const lv=t.closest('[data-live]');if(lv){S.live=lv.dataset.live;save();if(S.wname)wallClear();else{lwApply();drawMe()}gToastPage(lv.dataset.live==='off'?'Still sky wallpaper':'Live wallpaper on');return}
+ const lv=t.closest('[data-live]');if(lv){S.live=lv.dataset.live;save();if(S.wname)wallClear();else{lwApply();drawMe()}gToastPage(lv.dataset.live==='off'?'Still sky wallpaper':lv.dataset.live==='studio'?'Clean grid background':'Live wallpaper on');return}
  const ga=t.closest('[data-gans]');if(ga){gAnsPick(+ga.dataset.gans);return}
  const gg=t.closest('[data-ggame]');if(gg){gSwitch(gg.dataset.ggame);return}
  if(t.closest('[data-gplay]')){S.gmode=S.gmode||GM.mode;GM.panel=null;if(GM.R)gStart();return}
