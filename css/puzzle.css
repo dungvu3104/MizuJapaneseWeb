@@ -1,0 +1,54 @@
+/* Mizu Japanese · Lantern Sort and Kotoba Sort */
+.pz{position:relative;max-width:760px;margin:0 auto;padding:14px 14px 28px;border-radius:28px;background:radial-gradient(120% 80% at 50% 0%,#fff3e3 0%,#ffe0ec 45%,#e3e6ff 100%);box-shadow:0 18px 50px rgba(43,45,124,.18);overflow:hidden;color:#2b1d33}
+.pz.pzjp{background:radial-gradient(120% 80% at 50% 0%,#fdf6e3 0%,#e7f3e4 50%,#dde8ff 100%)}
+.pzhead{display:flex;align-items:center;gap:10px}
+.pzback{font-weight:800;text-decoration:none;color:#5b3cc4;padding:6px 10px;border-radius:12px;background:rgba(255,255,255,.7)}
+.pzttl{flex:1;text-align:center;line-height:1.1}.pzttl b{display:block;font-size:22px;font-weight:900}.pzttl small{color:#7a6a88}
+.pzlv{font-weight:900;background:#2b1d33;color:#ffd86a;padding:6px 12px;border-radius:14px}
+.pzseg{display:flex;gap:6px;justify-content:center;margin:12px 0 4px}
+.pzseg a{text-decoration:none;font-weight:800;font-size:14px;padding:7px 14px;border-radius:16px;background:rgba(255,255,255,.65);color:#4a3a58}
+.pzseg a.on{background:#5b3cc4;color:#fff}
+.pztip{text-align:center;font-size:13.5px;color:#5a4a68;margin:6px auto 10px;max-width:520px}
+.pzboard{display:grid;grid-template-columns:repeat(var(--per),minmax(0,1fr));gap:18px 10px;padding:46px 4px 10px;justify-items:center}
+.pzp{--ph:44px;position:relative;width:100%;max-width:76px;height:calc(var(--cap)*var(--ph) + 22px);border:0;padding:0 0 8px;cursor:pointer;background:linear-gradient(90deg,rgba(255,255,255,.55),rgba(255,255,255,.18) 40%,rgba(255,255,255,.45));border-radius:14px 14px 26px 26px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.9),inset 0 -8px 0 rgba(91,60,196,.12),0 8px 18px rgba(43,45,124,.18);transition:transform .18s cubic-bezier(.2,.9,.3,1.3),box-shadow .2s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.pzjp .pzp{--ph:48px;max-width:96px}
+.pzp::after{content:'';position:absolute;left:50%;bottom:-6px;width:70%;height:8px;transform:translateX(-50%);border-radius:50%;background:rgba(43,45,124,.18)}
+.pzp:hover{transform:translateY(-2px)}
+.pzp.up{box-shadow:inset 0 0 0 3px #ffd86a,0 10px 24px rgba(255,170,40,.35)}
+.pzp.full{box-shadow:inset 0 0 0 3px #3fd07a,0 0 0 4px rgba(63,208,122,.25),0 10px 24px rgba(63,208,122,.35);animation:pzfull .5s cubic-bezier(.2,.9,.3,1.4)}
+.pzp.no{animation:pzno .35s}
+.pzp.hinta{box-shadow:inset 0 0 0 3px #3f7cf0,0 0 0 6px rgba(63,124,240,.3);animation:pzpulse .5s 3 alternate}
+.pzp.hintb{box-shadow:inset 0 0 0 3px #ff6fae,0 0 0 6px rgba(255,111,174,.3);animation:pzpulse .5s 3 alternate}
+.pzt{position:absolute;left:5px;right:5px;bottom:8px;display:flex;flex-direction:column-reverse;align-items:stretch}
+.pzk{height:var(--ph);display:grid;place-items:center;transition:transform .32s cubic-bezier(.2,.9,.3,1.15);position:relative}
+.pzk.lift{transform:translateY(calc(-1 * (var(--cap) * var(--ph) - 100%) - 28px))}
+.pzp:not(.up) .pzk.lift{transform:none}
+/* a paper lantern */
+.pzl i{width:86%;height:86%;border-radius:46% 46% 44% 44%/50% 50% 50% 50%;background:radial-gradient(60% 55% at 38% 34%,rgba(255,255,255,.75),transparent 60%),repeating-linear-gradient(0deg,transparent 0 7px,rgba(0,0,0,.13) 7px 8.5px),radial-gradient(circle at 50% 50%,var(--a),var(--b));box-shadow:0 3px 0 rgba(0,0,0,.18),inset 0 -4px 6px rgba(0,0,0,.18);position:relative}
+.pzl i::before,.pzl i::after{content:'';position:absolute;left:28%;right:28%;height:5px;background:#2b1d33;border-radius:2px}
+.pzl i::before{top:-1px}.pzl i::after{bottom:-1px}
+/* a word card */
+.pzw{margin:2px 0;height:calc(var(--ph) - 4px);border-radius:10px;background:#fffaf0;border:2px solid #5a3a1e;box-shadow:0 3px 0 #5a3a1e;align-content:center;gap:0;padding:0 3px;text-align:center;overflow:hidden}
+.pzw b{font-size:14px;line-height:1.1;font-weight:900;word-break:break-word}
+.pzw.jp b{font-size:17px}.pzw small{font-size:10px;line-height:1;color:#7a5a3a}
+.pzw.ro b{font-style:italic;color:#1d47a8}.pzw.en b{font-size:12.5px;color:#2b1d33}
+.pzp.full .pzw{background:#e9fbe9;border-color:#23832f;box-shadow:0 3px 0 #23832f}
+.pztools{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.pztools button{font:inherit;font-weight:800;padding:9px 14px;border-radius:16px;border:2px solid #2b1d33;background:#fff;color:#2b1d33;box-shadow:0 3px 0 #2b1d33;cursor:pointer}
+.pztools button:disabled{opacity:.4;cursor:default}.pztools button em{font-style:normal;color:#a4231b}
+.pzmv{text-align:center;color:#7a6a88;font-size:13px;margin:8px 0 0}
+.pzfx{position:absolute;inset:0;pointer-events:none}
+.pzfx i{position:absolute;width:8px;height:8px;border-radius:2px;animation:pzconf .9s ease-out forwards}
+.pzwin{position:absolute;inset:0;display:grid;place-items:center;background:rgba(43,29,51,.35);backdrop-filter:blur(2px);animation:pzin .3s}
+.pzwc{background:#fff;border-radius:24px;padding:20px 22px;text-align:center;max-width:92%;box-shadow:0 20px 50px rgba(0,0,0,.3);animation:pzpop .45s cubic-bezier(.2,.9,.3,1.4)}
+.pzwt{font-size:22px;font-weight:900;margin:0}.pzws{font-size:30px;color:#ffb300;margin:4px 0;letter-spacing:4px}
+.pzwl{list-style:none;padding:0;margin:8px 0 14px;text-align:left;font-size:14px}.pzwl li{padding:4px 0;border-bottom:1px dashed #e4dcea}
+.pzwl button{border:0;background:none;cursor:pointer;font-size:16px;margin-right:4px}
+@keyframes pzno{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+@keyframes pzfull{40%{transform:scale(1.08)}}
+@keyframes pzpulse{to{transform:translateY(-6px)}}
+@keyframes pzconf{to{transform:translate(var(--dx),var(--dy)) rotate(360deg);opacity:0}}
+@keyframes pzin{from{opacity:0}}@keyframes pzpop{from{transform:scale(.7);opacity:0}}
+@media(max-width:520px){.pzboard{gap:16px 6px;padding-top:40px}.pzp{--ph:40px}.pzjp .pzp{--ph:46px}.pzw b{font-size:12.5px}.pzw.jp b{font-size:15px}.pzw.en b{font-size:11px}.pzttl b{font-size:19px}}
+html[data-theme=dark] .pz,body.dark .pz{color:#2b1d33}
+@media (prefers-reduced-motion:reduce){.pzk,.pzp{transition:none}.pzp.full,.pzp.no,.pzwc,.pzfx i{animation:none}}

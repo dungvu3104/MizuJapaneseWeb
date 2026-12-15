@@ -57,11 +57,12 @@ function jvFill(){const sel=$('#jvsel');if(!sel)return;const vs=fdJaVoices();con
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-jvtest]');if(b)say('こんにちは。いっしょに 日本語を べんきょうしましょう。')});
 function route(){let h=location.hash.slice(1);let view=h,ln=0,kc='';let m=/^lesson-(\d+)$/.exec(h);if(m){ln=+m[1];view=ln>=1&&ln<=NALL?'lesson':'today'}
  m=/^kanji-(\d+)$/.exec(h);if(m){kc=String.fromCodePoint(+m[1]);view='kanji'}
- if(!['today','lessons','lesson','feed','kanji','game','garden','farm','kana','quiz','me'].includes(view))view='today';if(view!=='feed')fdStop();if(view!=='farm')fmStop();
+ if(view==='kotobasort'){view='puzzle';PZ.mode='jp'}else if(view==='puzzle')PZ.mode='color';
+ if(!['today','lessons','lesson','feed','kanji','game','garden','farm','puzzle','kana','quiz','me'].includes(view))view='today';if(view!=='puzzle'&&typeof pzStop==='function')pzStop();if(view!=='feed')fdStop();if(view!=='farm')fmStop();
  if(view==='quiz'){GOPEN='quiz';view='game';try{history.replaceState(null,'','#game')}catch(e){}}
  $$('.view').forEach(v=>v.hidden=v.id!=='v-'+view);{const v=$('#v-'+view);const ti=TABO.indexOf(TABOF[view]||view);let dir='';if(ti>=0&&TABLAST>=0&&ti!==TABLAST)dir=ti>TABLAST?'r':'l';TABLAST=ti;if(v&&v.dataset){if(dir)v.dataset.dir=dir;else delete v.dataset.dir}if(v&&v.style){v.style.animation='none';void v.offsetWidth;v.style.animation=''}}document.body.classList.toggle('gm',view==='game');
- $$('#tabs a').forEach(a=>{const on=a.getAttribute('href')==='#'+(view==='lesson'?'lessons':view==='garden'||view==='farm'?'game':view);a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ $$('#tabs a').forEach(a=>{const on=a.getAttribute('href')==='#'+(view==='lesson'?'lessons':view==='garden'||view==='farm'||view==='puzzle'?'game':view);a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
  if(view!=='game'){gPause();gStop();qgHalt()}
- if(view==='today')drawToday();if(view==='lessons')drawList();if(view==='lesson'){drawLesson(ln);const kk=dk(new Date())+':'+ln;if(!act.seen)act.seen=new Set();if(!act.seen.has(kk)){act.seen.add(kk);act(2)}}if(view==='stories')drawStories();if(view==='kanji'){if(kc)drawKanji(kc);else drawKanjiList()}if(view==='kana')drawKana();if(view==='game')drawGame();if(view==='garden'){GDQ=null;drawGarden()}if(view==='me')drawMe();if(view==='feed')drawFeed();if(view==='farm')drawFarm();if(view==='talk')drawTalk();
+ if(view==='today')drawToday();if(view==='lessons')drawList();if(view==='lesson'){drawLesson(ln);const kk=dk(new Date())+':'+ln;if(!act.seen)act.seen=new Set();if(!act.seen.has(kk)){act.seen.add(kk);act(2)}}if(view==='stories')drawStories();if(view==='kanji'){if(kc)drawKanji(kc);else drawKanjiList()}if(view==='kana')drawKana();if(view==='game')drawGame();if(view==='garden'){GDQ=null;drawGarden()}if(view==='me')drawMe();if(view==='feed')drawFeed();if(view==='farm')drawFarm();if(view==='puzzle')drawPuzzle();if(view==='talk')drawTalk();
  applyPrefs();window.scrollTo(0,0)}
 addEventListener('hashchange',route);
