@@ -28,13 +28,13 @@ TD.pick=function(l){const q=TD.q;if(!q||GM.state!=='play')return;const oi=(GM.an
   const fast=TD.t-TD.qT<3.5,g=50+10*Math.min(GM.combo-1,6)+(fast?10:0);TD.ki+=g;TD.cn=Math.min(1,TD.cn+.25);TD.pop(60,96,'+'+g+' 気'+(fast?' fast!':''),'#ffd86a',1);TD.burst(0,110,8,'#ffd86a');
   if(TD.cn>=1&&!TD.cnSaid){TD.cnSaid=1;setTimeout(()=>gToast('Cannon ready! Tap 砲'),500)}
   if(GM.combo>0&&GM.combo%5===0){const b=40+8*GM.combo;TD.ki+=b;TD.fx.push({k:'aura',t:0,life:1.2});gToast(`Combo ${GM.combo}! +${b} bonus ki`+(GM.combo===5?', and new units come out golden':''))}
-  TD.qWait=.45;if(!q.ear)setTimeout(()=>say(q.say),150)}
+  TD.qWait=.45;gSayOk(q.say)}
  else{GM.combo=gKeep();GM.wrong++;pr.className='gprompt bad';gReveal(false,q);sBad();TD.shake=.35;TD.flash=.35;TD.flashC='230,50,60';
   const lost=Math.max(40,Math.round(TD.ki*.3));TD.ki=Math.max(0,TD.ki-lost);TD.cn=Math.max(0,TD.cn-.34);TD.cnSaid=0;TD.cdl=TD.cdl.map((c,i)=>Math.min(TDU[i].cd,c+2));
   TD.pop(60,96,'−'+lost+' 気','#ff7a7a',1);
   if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say});GM.retry.push(q.item);
   const k=GM.stg||1,rush=['imp','imp'];if(k>=2)rush.push('wisp');if(k>=4)rush.push('ogre');TD.fx.push({k:'gate',x:1000,t:0,life:.9});rush.forEach((ty,i)=>setTimeout(()=>{if(GM.state==='play')TD.spawn(ty)},150+i*380));
-  TD.hitC(6);gToast(`Wrong! You lose ${lost} ki, the cannon drains, and ${rush.length} oni rush out`);TD.qWait=2.6;setTimeout(()=>say(q.say),300)}
+  TD.hitC(6);gToast(`Wrong! You lose ${lost} ki, the cannon drains, and ${rush.length} oni rush out`);TD.qWait=2.6;gSayOk(q.say,300)}
  gHud();TD.ui(1)};
 /* ---------- questions: many kinds, plus listening ---------- */
 TD.KD=[...kanaOf(DAK,0)],TD.KDK=[...kanaOf(DAK,1)];

@@ -20,7 +20,7 @@ function duHit(win,great,secs){if(DU.stage!=='draw')return;DU.stage='res';const 
  if(win===0){dmg=Math.max(8,18+(great?10:0)+Math.round(Math.max(0,DU.lim-secs)/DU.lim*10)-(DU.hint?10:0));DU.hp[1]-=dmg;GM.correct++;S.wzk=S.wzk||{};S.wzk[q.c]=1;act(1);sGood();WZ.burst(true);gPop((great?'Critical! ':'')+'−'+dmg+' HP',great);if(great)gStamp('Critical!','会心');const p=$('#wzp1');if(p){p.classList.remove('hit');void p.offsetWidth;p.classList.add('hit')}}
  else if(win===1){dmg=b.d;DU.hp[0]-=dmg;GM.wrong++;GM.retry.push(q.c);if(!GM.missed.some(m=>m.show===q.c))GM.missed.push({show:q.c,say:q.ex?q.ex.r:q.c});sBad();WZ.burst(false);WZ.shake=.35;const p=$('#wzp0');if(p){p.classList.remove('hit');void p.offsetWidth;p.classList.add('hit')}if(typeof gFlash==='function')gFlash()}
  else{GM.wrong++;GM.retry.push(q.c);WZ.burst(false)}
- setTimeout(()=>say(q.ex?q.ex.r:q.c),200);duHud();
+ gSayOk(q.ex?q.ex.r:q.c,200);duHud();
  const head=win===0?`Bạn thắng vòng này! · You win the round! <b>−${dmg} HP</b> cho ${b.nm}`:win===1?`${b.nm} vẽ xong trước · ${b.nm} was faster <b>−${dmg} HP</b>`:'Hết giờ · Time\'s up';
  duMsg(`<p class="wzres ${win===0?'ok':'bad'}">${head}</p><div class="wzans"><b class="jp">${esc(q.c)}</b><span>${esc(q.k.hv)} · ${esc(q.k.m)}${q.ex?`<br><span class="jp">${esc(q.ex.r)}</span> · ${esc(q.ex.e)}`:''}</span></div>${DU.hp[0]<=0||DU.hp[1]<=0?'':'<button class="gplay" data-du="next">Vòng tiếp · Next round</button>'}`);
  if(DU.hp[0]<=0||DU.hp[1]<=0)setTimeout(duEnd,1400)}

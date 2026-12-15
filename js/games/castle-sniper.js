@@ -103,7 +103,7 @@ FP.pickSpots=function(){let sp=(FP.spots||[]).slice();if(sp.length<3)sp=[{x:-3,y
 FP.timeUI=function(){const g=$('#gtime');if(!g)return;const f=Math.max(0,FP.tl/(FP.tl0||1));const i=g.querySelector('i');if(i)i.style.width=(f*100)+'%';g.classList.toggle('low',f<.3)};
 FP.timeUp=function(){const w=FP.wave;if(!w||w.done)return;const q=w.q;w.done=true;gEl('gtime',false);GM.hearts-=gHit(1);GM.combo=gKeep();GM.wrong++;gFlash();sBad();FP.shake=.4;gReveal(false,q,"Time's up! The answer is");gAnsMark(q,-1);$('#gprompt').className='gprompt bad';
  FP.ens.forEach(e=>{const u=e.userData;if(u.st!=='walk')return;u.t=0;if(u.opt===q.a){u.st='show';drawBoard(u.board,q.opts[q.a],'good')}else u.st='flee'});
- if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say});GM.retry.push(q.item);gHud();setTimeout(()=>say(q.say),300);FP.wait=2.6;if(GM.hearts<=0)setTimeout(gOver,900)};
+ if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say});GM.retry.push(q.item);gHud();gSayOk(q.say,300);FP.wait=2.6;if(GM.hearts<=0)setTimeout(gOver,900)};
 FP.setAim=function(e){const r=$('#gstage').getBoundingClientRect();
  if(FP.z>.3&&FP.lp){const k=.25;FP.aim.x+=(e.clientX-FP.lp.x)/r.width*k;FP.aim.y+=(e.clientY-FP.lp.y)/r.height*k}
  else{const off=e.pointerType==='mouse'?0:72;FP.aim.x=(e.clientX-r.left)/r.width;FP.aim.y=(e.clientY-r.top-off)/r.height}
@@ -127,7 +127,7 @@ FP.resolve=function(en,bull){const w=FP.wave,q=w.q,u=en.userData,ok=u.opt===q.a,
  if(ok){GM.combo++;GM.correct++;GM.coinN++;const pts=(10+5*Math.min(GM.combo-1,10)+(bull?10:0)+Math.round(Math.max(0,FP.tl||0)))*(FP.rush?2:1);if(bull)GM.bulls++;GM.score+=pts;FP.hitMark((bull?'Bullseye! ':'')+'+'+pts);FP.slow=.45;if(GM.correct%8===0)FP.phase(GM.correct/8,true);GM.level=gLv0()+Math.floor(GM.correct/5);u.st='pop';u.t=0;drawBoard(u.board,q.opts[u.opt],'good');sparkAt(FP.sparks,en.position.clone().setY(2.5),26,6);FP.ens.forEach(e=>{if(e!==en&&e.userData.st==='walk'){e.userData.st='flee';e.userData.t=0}});pr.className='gprompt good';gReveal(true,q);sGood()}
  else{FP.hitMark('',1);GM.hearts-=gHit(1);GM.combo=gKeep();GM.wrong++;u.st='flash';u.t=0;u.mat.emissive.setHex(0x8a0020);drawBoard(u.board,q.opts[u.opt],'bad');const c=FP.ens.find(e=>e.userData.opt===q.a);if(c){drawBoard(c.userData.board,q.opts[q.a],'good');c.userData.st='show';c.userData.t=0}FP.ens.forEach(e=>{if(e.userData.st==='walk'){e.userData.st='flee';e.userData.t=0}});pr.className='gprompt bad';gReveal(false,q);sBad();FP.shake=.4;gFlash();
   if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say});GM.retry.push(q.item);if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){}}
- setTimeout(()=>say(q.say),ok?120:300);gHud();FP.wait=ok?1.2:2.6;if(GM.hearts<=0)setTimeout(gOver,900)};
+ gSayOk(q.say,ok?120:300);gHud();FP.wait=ok?1.2:2.6;if(GM.hearts<=0)setTimeout(gOver,900)};
 FP.step=function(dt,t){if(GM.state==='pause')dt=0;const play=GM.state==='play';const cam=FP.cam,T=THREE;
  FP.cool=Math.max(0,FP.cool-dt);const gk=FP.gun.userData.k||0;FP.gun.position.z=-.7+gk*.1;FP.gun.rotation.x=gk*.3;FP.gun.userData.k=Math.max(0,gk-dt*7);
  if(FP.flash.visible){FP.flash.userData.t-=dt;if(FP.flash.userData.t<=0)FP.flash.visible=false}

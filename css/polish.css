@@ -1,0 +1,25 @@
+/* Mizu Japanese · Final polish: small layout fixes across pages (loaded last) */
+
+/* Header on phones: keep the theme switch and Sign in inside the screen */
+@media (max-width:600px){
+ .sxact{gap:6px}
+ .sxsign{height:38px;padding:0 13px;font-size:14px}
+ html,body{overflow-x:clip}
+}
+@media (max-width:380px){
+ .sxseg button{width:26px}
+ .sxbrand small{display:none}
+}
+
+/* Profile: an odd last stat card spans the row on two-column phones */
+@media (max-width:600px){.pfst{grid-template-columns:1fr 1fr}.pfst div:last-child:nth-child(odd){grid-column:1/-1}}
+
+/* Quick Quiz: the top row stays on one line, answer numbers sit beside the words */
+.qgtop{flex-wrap:wrap;row-gap:6px}
+.qgtop>*,.qghs,.qggoal{white-space:nowrap}
+.qgp .opt{display:flex;align-items:center;text-align:left;gap:0}
+.qgp .opt .qgk{flex:none}
+@media (max-width:400px){.qgtop{font-size:14px;gap:8px}.qgtop b{font-size:16px}.qghs span{font-size:19px}}
+
+/* Today: the session label stays on one line; the Mark button moves below when space is short */
+@media (max-width:600px){.ses .shd{flex-wrap:wrap;row-gap:10px}.ses .shd .sub{white-space:nowrap}}

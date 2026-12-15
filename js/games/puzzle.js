@@ -45,7 +45,7 @@ function drawPuzzle(fresh){const el=$('#v-puzzle');if(!el)return;document.body.c
  const jp=PZ.mode==='jp',nm=jp?'Kotoba Sort':'Lantern Sort',jn=jp?'ことばソート':'ちょうちんソート';const n=PZ.P.length,per=n<=(jp?4:6)?n:Math.ceil(n/2);
  const tip=jp?'Each word has 3 cards: the Japanese, the romaji and the meaning. Put the 3 cards of one word on one pole. A card can only go on an empty pole or on a card of the same word.':'Tap a pole to lift the top lantern, then tap another pole to drop it. It can only go on an empty pole or on the same colour. Fill each pole with one colour.';
  const old={};if(!fresh)el.querySelectorAll('.pzk').forEach(k=>{old[k.dataset.id]=k.getBoundingClientRect()});
- el.innerHTML=`<div class="pz ${jp?'pzjp':''}"><div class="pzhead"><a class="pzback" href="#game">‹ Games</a><div class="pzttl"><b>${nm}</b><small class="jp">${jn}</small></div><span class="pzlv">Level ${PZ.lv}</span></div>
+ el.innerHTML=`<div class="pz ${jp?'pzjp':''}"><div class="pzhead"><a class="pzback" href="#game">‹ Games</a><div class="pzttl"><b>${nm}</b><small class="jp">${jn}</small></div>${ownAll()?`<span class="pzlv pzlvp"><button type="button" data-pzlv="-1" aria-label="Previous level"${PZ.lv<=1?' disabled':''}>‹</button>Level ${PZ.lv}<button type="button" data-pzlv="1" aria-label="Next level">›</button></span>`:`<span class="pzlv">Level ${PZ.lv}</span>`}</div>
  <div class="pzseg"><a href="#puzzle" class="${jp?'':'on'}">Lantern Sort</a><a href="#kotobasort" class="${jp?'on':''}">Kotoba Sort <span class="jp">日本語</span></a></div>
  <p class="pztip">${esc(tip)}</p>
  <div class="pzboard" style="--per:${per};--cap:${PZ.cap}">${PZ.P.map((p,i)=>`<button type="button" class="pzp${i===PZ.lift?' up':''}${PZ.full.has(i)?' full':''}" style="--up:${PZ.cap-p.length}" data-pzp="${i}" aria-label="Pole ${i+1}, ${p.length} of ${PZ.cap}"><span class="pzt">${p.map(pzPiece).join('')}</span></button>`).join('')}</div>
@@ -69,7 +69,7 @@ function pzTap(i){if(PZ.done)return;const P=PZ.P.map(p=>p.map(o=>o.g));
  PZ.hist.push(PZ.P.map(p=>p.slice()));const [,k]=pzTop(P[a]),m=Math.min(k,PZ.cap-P[i].length);for(let x=0;x<m;x++)PZ.P[i].push(PZ.P[a].pop());PZ.lift=-1;PZ.moves++;beep(660,.06,'triangle',.06);
  const G=PZ.P.map(p=>p.map(o=>o.g));let newly=-1;G.forEach((p,j)=>{if(pzFull(p,PZ.cap)&&!PZ.full.has(j)){PZ.full.add(j);newly=j}});
  if(pzWon(G,PZ.cap))pzClear();drawPuzzle(0);
- if(newly>=0){const g=G[newly][0],gr=PZ.mode==='jp'?PZ.groups[g]:null;setTimeout(()=>{pzFx(newly,gr?'#ffd86a':PZC[g%PZC.length][0]);sGood();if(gr){say(clean(gr.w.k));gToastPage(`${gr.cards[0].t} = ${gr.cards[2].t}`)}},180)}}
+ if(newly>=0){const g=G[newly][0],gr=PZ.mode==='jp'?PZ.groups[g]:null;setTimeout(()=>{pzFx(newly,gr?'#ffd86a':PZC[g%PZC.length][0]);sGood();if(gr){gSayOk(gr.w.k,0);gToastPage(`${gr.cards[0].t} = ${gr.cards[2].t}`)}},180)}}
 function pzClear(){PZ.done=true;const par=PZ.P.length*(PZ.cap-1)+2;PZ.stars=PZ.moves<=par?3:PZ.moves<=par*1.4?2:1;S.pz[PZ.mode]=(PZ.lv||1)+1;act(PZ.mode==='jp'?4:1);if(PZ.mode==='jp'&&typeof markDay==='function')markDay();save();setTimeout(()=>{beep(784,.12,'triangle',.08);setTimeout(()=>beep(1046,.2,'triangle',.08),120);for(let i=0;i<PZ.P.length;i++)setTimeout(()=>pzFx(i),i*60)},300)}
 function pzTool(t){if(t==='next'){pzNew();return}if(t==='restart'){if(PZ.hist.length){PZ.P=PZ.hist[0];PZ.hist=[];PZ.moves=0;PZ.undo=5;PZ.lift=-1;PZ.full=new Set()}drawPuzzle(0);return}
  if(t==='undo'){if(!PZ.hist.length||!PZ.undo)return;PZ.P=PZ.hist.pop();if(PZ.extra&&PZ.P.length<PZ.extraN)PZ.P.push([]);PZ.undo--;PZ.lift=-1;PZ.full=new Set();PZ.P.forEach((p,j)=>{if(pzFull(p.map(o=>o.g),PZ.cap))PZ.full.add(j)});drawPuzzle(0);return}
@@ -78,4 +78,4 @@ function pzTool(t){if(t==='next'){pzNew();return}if(t==='restart'){if(PZ.hist.le
   const [i,j]=s[0];PZ.lift=-1;drawPuzzle(0);[i,j].forEach((x,n)=>{const b=$(`#v-puzzle [data-pzp="${x}"]`);if(b){b.classList.add(n?'hintb':'hinta');setTimeout(()=>b.classList.remove('hinta','hintb'),1600)}})}}
 function pzStop(){document.body.classList.remove('pzv')}
 document.addEventListener('click',e=>{const v=e.target.closest&&e.target.closest('#v-puzzle');if(!v)return;const p=e.target.closest('[data-pzp]');if(p){pzTap(+p.dataset.pzp);return}
- const t=e.target.closest('[data-pz]');if(t&&!t.disabled){pzTool(t.dataset.pz);return}const sy=e.target.closest('[data-pzsay]');if(sy){const g=PZ.groups[+sy.dataset.pzsay];if(g)say(clean(g.w.k))}});
+ const lb=e.target.closest('[data-pzlv]');if(lb&&!lb.disabled&&ownAll()){pzLv();S.pz[PZ.mode]=Math.max(1,(PZ.lv||1)+(+lb.dataset.pzlv));save();pzNew();return}const t=e.target.closest('[data-pz]');if(t&&!t.disabled){pzTool(t.dataset.pz);return}const sy=e.target.closest('[data-pzsay]');if(sy){const g=PZ.groups[+sy.dataset.pzsay];if(g)say(clean(g.w.k))}});

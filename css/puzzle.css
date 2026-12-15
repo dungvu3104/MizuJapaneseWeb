@@ -52,3 +52,6 @@
 @media(max-width:520px){.pzboard{gap:16px 6px;padding-top:40px}.pzp{--ph:40px}.pzjp .pzp{--ph:46px}.pzw b{font-size:12.5px}.pzw.jp b{font-size:15px}.pzw.en b{font-size:11px}.pzttl b{font-size:19px}}
 html[data-theme=dark] .pz,body.dark .pz{color:#2b1d33}
 @media (prefers-reduced-motion:reduce){.pzk,.pzp{transition:none}.pzp.full,.pzp.no,.pzwc,.pzfx i{animation:none}}
+.pzlvp{display:inline-flex;align-items:center;gap:6px;padding:4px 6px}
+.pzlvp button{font:inherit;line-height:1;width:26px;height:26px;border-radius:50%;border:0;background:#ffd86a;color:#2b1d33;font-weight:900;cursor:pointer}
+.pzlvp button:disabled{opacity:.35;cursor:default}

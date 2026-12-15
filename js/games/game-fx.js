@@ -55,7 +55,7 @@ function gfxSetup(){
   else if(GM.state==='menu'&&!GM.panel&&GFX.menu){GFX.menu=0;void o.offsetWidth;o.classList.add('gfx-menu')}});
  GFX.wrap('gOpen',null,()=>{GFX.menu=1});
  /* long answers get a smaller font instead of a tall card */
- try{const mo=new MutationObserver(()=>{$$('#gans .gcard,#gcards .gcard').forEach(c=>{if(c._gfxl)return;c._gfxl=1;const b=c.querySelector('b');if(b&&b.textContent.length>5)c.classList.add('gfx-long')})});['#gans','#gcards'].forEach(s=>{const e=$(s);if(e)mo.observe(e,{childList:true})})}catch(_){}
+ try{const mo=new MutationObserver(()=>{$$('#gans .gcard,#gcards .gcard').forEach(c=>{if(c._gfxl)return;c._gfxl=1;const b=c.querySelector('b');if(b&&b.textContent.length>4)c.classList.add('gfx-long')})});['#gans','#gcards'].forEach(s=>{const e=$(s);if(e)mo.observe(e,{childList:true})})}catch(_){}
  /* Kotoba Fighter cards */
  if(typeof FG==='object'&&typeof FG.pick==='function'&&!FG.pick._gfx){const p=FG.pick;FG.pick=function(i){const r=p.apply(this,arguments);try{const w=$('#gcards .gcard.wrong'),k=$('#gcards .gcard.right');if(w)GFX.burst(w,{bad:1});else if(k&&i>=0)GFX.burst(k)}catch(_){}return r};FG.pick._gfx=1}
  /* Quick Quiz */

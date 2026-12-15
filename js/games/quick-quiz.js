@@ -19,7 +19,7 @@ function qgAns(i){if(QG.state!=='play'||QG.ans)return;const el=$('#gqz');const q
  const ti=el.querySelector('#qgti');if(ti)ti.style.animationPlayState='paused';
  el.querySelectorAll('.opt').forEach((b,j)=>{b.disabled=true;if(q.opts[j]===q.a)b.classList.add('right');else if(j===i)b.classList.add('wrong')});
  const fb=el.querySelector('.fb');
- if(ok){QG.streak++;QG.right++;const pts=10+Math.min(QG.streak,10)*2+Math.round(left);QG.score+=pts;if(S.gsnd)sGood();fb.className='fb good';fb.textContent=`正解! Correct. +${pts}`;const sc=el.querySelector('#qgsc');if(sc)sc.textContent=QG.score}
+ if(ok){QG.streak++;QG.right++;const pts=10+Math.min(QG.streak,10)*2+Math.round(left);QG.score+=pts;if(S.gsnd)sGood();gSayOk(qSayT(q));fb.className='fb good';fb.textContent=`正解! Correct. +${pts}`;const sc=el.querySelector('#qgsc');if(sc)sc.textContent=QG.score}
  else{QG.streak=0;QG.hearts--;QG.missed.push(q);if(S.gsnd)sBad();fb.className='fb bad';fb.textContent=(i<0?'Time is up. ':'Not quite. ')+q.fb;const h=el.querySelector('.qghs');if(h)h.outerHTML=qgHearts()}
  QG.nx=setTimeout(()=>{if(QG.state!=='play')return;if(QG.hearts<=0){qgEnd();return}if(QG.right>=QG.goal){qgEnd(true);return}QG.i++;drawQG()},ok?850:2200)}
 function qgEnd(win){const key='quiz-'+QG.mode;if(win){const o=gSt('quiz'),k=QG.stg,st=gStars(QG.missed.length);QG.won={k,st,last:k>=GSTN};o.s[k]=Math.max(o.s[k]||0,st);if(k>=o.u&&k<GSTN)o.u=k+1;o.sel=Math.min(GSTN,k+1);QG.score+=50*k;if(S.gsnd)sGood()}QG.nb=QG.score>(S.gbest[key]||0)&&QG.score>0;S.gbest[key]=Math.max(S.gbest[key]||0,QG.score);QG.state='over';save();if(QG.right>=5)markDay();drawQG()}

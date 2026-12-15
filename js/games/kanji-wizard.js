@@ -65,7 +65,7 @@ WZ.cast=function(){if(GM.state!=='play'||!WZ.q||!WZ.cur||WZ.cur.userData.st!=='w
  const pts=(WZ.hinted?10:20)+(great?10:0)+2*Math.min(GM.combo-1,10)+Math.round(left*10);GM.score+=pts;S.wzk=S.wzk||{};S.wzk[q.c]=1;
  gPop((great?'Critical! ':'')+'+'+pts,great);if(great)gStamp('Critical!','会心');sGood();WZ.fire(e,great);
  u.hp--;if(u.hp<=0)u.st='doomed';
- const pr=$('#gpt');if(pr)pr.textContent=q.c;$('#gps').textContent=`${q.k.hv} · ${q.k.m}${q.ex?` · ${q.ex.r}, ${q.ex.e}`:''}`;setTimeout(()=>say(q.say||q.c),150);
+ const pr=$('#gpt');if(pr)pr.textContent=q.c;$('#gps').textContent=`${q.k.hv} · ${q.k.m}${q.ex?` · ${q.ex.r}, ${q.ex.e}`:''}`;gSayOk(q.say||q.c);
  WZ.burst(true);if(u.hp>0){u.pause=1.3;WZ.askT=1.1;gToast('One more spell for the big oni!')}gHud()};
 WZ.fire=function(e,great){const o=WZ.orbs.find(x=>!x.visible);WZ.castT=.5;if(WZ.ring){WZ.ring.visible=true;WZ.ring.userData.t=0}if(!o)return;const u=o.userData;u.a=WZ.tip.getWorldPosition(new THREE.Vector3());u.tgt=e;u.t=0;u.dur=.45;u.great=great;o.scale.setScalar(great?1.6:1);o.position.copy(u.a);o.visible=true};
 WZ.hit=function(e,great){const u=e.userData;sparkAt(WZ.sparks,e.position.clone().setY(e.position.y+.2),great?30:18,great?7:5);u.flash=.15;if(S.gsnd)beep(900,.12,'square',.05,1.6);
@@ -73,7 +73,7 @@ WZ.hit=function(e,great){const u=e.userData;sparkAt(WZ.sparks,e.position.clone()
 WZ.spawn=function(){if(gGoalMet())return;const e=WZ.cur=WZ.en[0],u=e.userData;const boss=GM.goal?WZ.kills+1===GM.goal.n:WZ.kills>0&&(WZ.kills+1)%7===0;u.boss=boss;u.hp=boss?2:1;u.st='walk';u.t=0;u.pause=0;
  const T=Math.max(9,17-(GM.level-1)*.8)*(boss?1.5:1);u.spd=10.6/T;u.left=1;e.position.set((Math.random()-.5)*1.2,1.9,-13.2);e.rotation.set(0,.5,0);e.scale.setScalar((boss?1.7:1)*1.5);u.horns.visible=boss;u.bodyM.color.setHex(boss?0x8a2a3a:0x4c3f86);e.visible=true;WZ.ask()};
 WZ.reach=function(){const e=WZ.cur,u=e.userData,q=WZ.q;u.st='die';u.t=0;WZ.q=null;sBad();WZ.shake=.4;if(typeof gFlash==='function')gFlash();
- const dmg=gHit(u.boss?2:1);GM.hearts-=dmg;GM.combo=gKeep();GM.wrong++;if(q){gReveal(false,q,'✗ The kanji was');if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say||q.c});GM.retry.push(q.c);setTimeout(()=>say(q.say||q.c),300)}
+ const dmg=gHit(u.boss?2:1);GM.hearts-=dmg;GM.combo=gKeep();GM.wrong++;if(q){gReveal(false,q,'✗ The kanji was');if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say||q.c});GM.retry.push(q.c);gSayOk(q.say||q.c,300)}
  $('#gprompt').className='gprompt bad';WZ.clear();if(navigator.vibrate)try{navigator.vibrate(120)}catch(_){}gHud();WZ.wait=2.6;if(GM.hearts<=0)setTimeout(gOver,900)};
 WZ.setup=function(){if(WZ.sc||!window.THREE)return;const T=THREE,{M,ol,tex,star}=toonKit(T);const sc=new T.Scene();WZ.sc=sc;
  sc.background=skyTex(T,'#24386e','#6f86b8','#f2c49a',(x,w,h)=>{x.fillStyle='rgba(255,250,230,.95)';x.beginPath();x.arc(w*.24,h*.2,34,0,7);x.fill();x.fillStyle='rgba(255,255,255,.85)';for(let i=0;i<40;i++){x.fillRect(Math.random()*w,Math.random()*h*.4,2,2)}});

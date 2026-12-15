@@ -19,7 +19,7 @@ function gdStart(kind){const list=kind==='water'?shuffle(gdDue()).slice(0,20).ma
  if(kind==='plant'){box.innerHTML=`<h3 style="margin:0 0 6px">5 new seeds</h3><p class="hint" style="margin:0 0 12px">Read each word and tap the speaker to hear it. Then answer a short quiz to plant them.</p><div class="vgrid">${list.map(x=>wordCard(x.w)).join('')}</div><div class="snav"><span></span><button type="button" class="btn pri" data-gdgo>Plant them: quiz ›</button></div>`}
  else gdQuiz();box.scrollIntoView&&box.scrollIntoView({block:'start',behavior:smoothB()})}
 function gdQuiz(){const box=$('#gdq');if(!box||!GDQ)return;box.innerHTML='<div id="gq"></div>';const L=GDQ.list;
- startQuiz('gq',()=>shuffle(L.map(x=>gdQ(x.n,x.w))),(sc,t)=>gdEnd(sc,t));QZ.gq.onAns=gdAns}
+ startQuiz('gq',()=>shuffle(L.map(x=>gdQ(x.n,x.w))),(sc,t)=>gdEnd(sc,t));QZ.gq.onAns=gdAns;QZ.gq.sayOk=1}
 function gdAns(q,ok){if(!GDQ||!q.gk)return;const t=gdToday();
  if(GDQ.kind==='plant'){const x=gdFind(q.gk);if(x)gdPlant(x.n,x.w);if(!ok)S.gd.w[q.gk].due=t+1}
  else{const r=S.gd.w[q.gk];if(!r)return;if(ok){r.b=Math.min(5,r.b+1);r.due=t+GD_INT[r.b]}else{r.b=Math.max(1,r.b-1);r.due=t+1}}
@@ -56,4 +56,4 @@ function drawGarden(){const el=$('#v-garden');if(!el)return;const t=gdToday(),W=
  ${beds.map((n,i)=>bed(n,i===0)).join('')}`;
 }
 function gdInfo(k){const x=gdFind(k);if(!x)return;const r=S.gd.w[k],t=gdToday(),el=$('#gdi-'+x.n);if(!el)return;const w=x.w;
- el.innerHTML=`<b class="jp">${esc(w.j||w.k)}</b>${w.j?` (${esc(w.k)})`:''} ${spk(w.k)} ${esc(w.e)}${w.v?` · <span lang="vi">${esc(w.v)}</span>`:''}<br>${r?`${GD_ST[r.b]} ${GD_STN[r.b]}, ${r.due<=t?'needs water now':`next watering in ${r.due-t} day${r.due-t===1?'':'s'}`}`:'Not planted yet.'}`}
+ el.innerHTML=`<b class="jp">${esc(w.j||w.k)}</b>${w.j?` (${esc(w.k)})`:''} ${spk(w.k)} ${esc(w.e)}${w.v?`<span lang="vi"> · ${esc(w.v)}</span>`:''}<br>${r?`${GD_ST[r.b]} ${GD_STN[r.b]}, ${r.due<=t?'needs water now':`next watering in ${r.due-t} day${r.due-t===1?'':'s'}`}`:'Not planted yet.'}`}

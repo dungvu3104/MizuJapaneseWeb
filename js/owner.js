@@ -34,7 +34,7 @@ function ownPanel(){if(!OWN.me)return '';const a=OWN.set.ads,p=OWN.set.plus,vi=L
  const chk=(k,on,l)=>`<label class="sw"><input type="checkbox" data-ownf="${k}"${on?' checked':''}><span>${l}</span></label>`;
  const tx=(k,v,l,ph)=>`<label class="mzf"><span>${l}</span><input type="text" data-ownf="${k}" value="${esc(v||'')}" placeholder="${esc(ph||'')}"></label>`;
  return `<div class="card sec mzown"><h3>Owner panel</h3><p class="hint" style="margin-top:0">You're signed in as the owner. Only you see this.</p>
- <h4>Your version</h4>${chk('vi',vi,'Show Vietnamese')}
+ <h4>Your version</h4>${chk('vi',vi,'Show Vietnamese')}${chk('ownall',!!S.ownall,'Unlock every game level (only on your account)')}
  <h4>Paid plan</h4>${chk('plus.on',p.on,'Offer a paid plan')}${tx('plus.name',p.name,'Plan name','Mizu Plus')}${tx('plus.price',p.price,'Price shown','e.g. $3 a month')}${tx('plus.link',p.link,'Payment link','https://…')}${tx('plus.perks',p.perks,'What it gives','No ads, and every lesson and game.')}
  <h4>Ads</h4>${chk('ads.on',a.on,'Show ads to free users')}${tx('ads.client',a.client,'AdSense publisher ID','ca-pub-…')}${tx('ads.slot',a.slot,'Ad unit ID','1234567890')}
  <div class="row"><button class="btn pri" data-own="save">Save settings</button></div>
@@ -46,7 +46,7 @@ function ownDraw(){const v=$('#v-me');if(!v||!v.firstElementChild)return;const o
  const sync=$('#cloudst');const card=sync&&sync.closest('.card');if(card&&card.parentNode)card.parentNode.insertBefore(box,card.nextSibling);else v.appendChild(box)}
 (function(){const go=()=>{const v=$('#v-me');if(!v)return;new MutationObserver(()=>{if(!$('#mzownbox'))ownDraw()}).observe(v,{childList:true})};if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();
 const ownVal=k=>{const e=document.querySelector(`[data-ownf="${k}"]`);return e?(e.type==='checkbox'?e.checked:e.value.trim()):''};
-document.addEventListener('change',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.ownf==='vi'){try{localStorage.setItem('mizu_vi',t.checked?'1':'0')}catch(x){}gToastPage(t.checked?'Vietnamese on':'Vietnamese off');setTimeout(()=>location.reload(),600)}});
+document.addEventListener('change',e=>{const t=e.target;if(t&&t.dataset&&t.dataset.ownf==='ownall'){S.ownall=t.checked;save();gToastPage(t.checked?'Every game level is open for you':'Game levels are back to your own progress');return}if(t&&t.dataset&&t.dataset.ownf==='vi'){try{localStorage.setItem('mizu_vi',t.checked?'1':'0')}catch(x){}gToastPage(t.checked?'Vietnamese on':'Vietnamese off');setTimeout(()=>location.reload(),600)}});
 document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('[data-own]');if(!b)return;e.preventDefault();const k=b.dataset.own;
  if(k==='copyid'){try{await navigator.clipboard.writeText(FB.user.uid);gToastPage('User ID copied')}catch(x){gToastPage('Copy it by hand: '+FB.user.uid)}return}
  if(!OWN.me||!FB.db)return;

@@ -17,7 +17,7 @@ var LANG={owner:false,vi:false};
 })();
 /* Bilingual labels such as "Ví dụ · Examples" keep only their English side. */
 const VIRX=/[ăâđêôơưĂÂĐÊÔƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴỶỸ]/;
-const VIPH=[[/Hán Việt/g,'reading'],[/Hán tự/g,'Kanji'],[/\bbài (\d+)/g,'lesson $1']];
+const VIPH=[[/Hán Việt reading/g,'reading'],[/Hán Việt/g,'reading'],[/Hán tự/g,'Kanji'],[/\bbài (\d+)/g,'Lesson $1']];
 const VIRX2=/[àáèéìíòóùúýõãÀÁÈÉÌÍÒÓÙÚÝÕÃ]/,VIBAI=/(^|[^\p{L}])[Bb]ài(?![\p{L}])/u;
 let viPair=false;const viT=x=>VIRX.test(x)||VIBAI.test(x)||(viPair&&VIRX2.test(x));
 function viStrip(t){viPair=/\s·\s/.test(t);if(!viT(t))return null;let s=t;for(const [a,b] of VIPH)s=s.replace(a,b);if(!viT(s))return s;

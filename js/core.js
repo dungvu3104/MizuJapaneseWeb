@@ -12,6 +12,8 @@ let SAYU=null,SAYOK=false,SAYJUST=0,SAYLAST=null;
 function sayNow(u){SAYU=u;const ss=speechSynthesis;try{ss.resume()}catch(e){}if(ss.speaking||ss.pending){ss.cancel();setTimeout(()=>{if(SAYU===u){try{ss.resume()}catch(e){}ss.speak(u)}},80)}else ss.speak(u)}
 function sayUnlock(){if(SAYOK||!canSay)return;SAYOK=true;SAYJUST=Date.now();try{document.body.classList.add('sayok')}catch(e){}try{const L=SAYLAST;let u;if(L&&Date.now()-L.at<6000&&typeof fdUtt==='function'&&fdVo()){u=fdUtt(L.t,L.who);L.u=u;u.onend=L.onend}else{u=new SpeechSynthesisUtterance(' ');u.volume=0;u.lang='ja-JP'}SAYU=u;speechSynthesis.cancel();speechSynthesis.resume();speechSynthesis.speak(u)}catch(e){}}
 if(canSay){['touchend','click','keydown'].forEach(ev=>addEventListener(ev,sayUnlock,{capture:true,passive:true}))}
+function gSayOk(t,d){if(!t||(typeof S!=='undefined'&&S.gsnd===false))return;t=clean(String(t).replace(/<[^>]*>/g,'').replace(/&amp;/g,'&'));if(t)setTimeout(()=>say(t),d==null?150:d)}
+function qSayT(q){if(!q)return'';if(q.say)return q.say;if(q.a&&typeof q.pr==='string'&&q.pr.includes('＿＿'))return q.pr.replace('＿＿',q.a);if(q.jo&&q.a)return q.a;return''}
 const say=t=>{if(!canSay)return;try{const u=new SpeechSynthesisUtterance(fdSayT(t));u.lang='ja-JP';u.rate=S.jrate||.95;const vs=fdJaVoices();const v=(S.jvoice&&vs.find(x=>x.name===S.jvoice))||vs[0];if(v)u.voice=v;sayNow(u)}catch(e){}};
 
 /* Start-up callbacks that need every script file loaded first. js/main.js runs them before anything else. */

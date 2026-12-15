@@ -188,7 +188,7 @@ FG.pick=function(i){const q=FG.q,ok=i===q.a,cards=$$('#gcards .gcard'),pr=$('#gp
   else FG.run([[0,()=>{pu.tx=eu.x0-.95;beep(600,.08,'triangle',.05,1.6)}],[.12,()=>actF(P,'punchL',.18)],[.2,()=>{FG.hitFx(E);actF(E,'hit',.2)}],[.32,()=>actF(P,'punchR',.18)],[.4,()=>{FG.hitFx(E);actF(E,'hit',.2)}],[.55,()=>actF(P,'kick',.3)],[.7,()=>{FG.hitFx(E,1);actF(E,'hit',.35);eu.tx=eu.x0+.45;eu.hp-=FG.crit?2:1;FG.hpUI()}],[.95,()=>{pu.tx=pu.x0;eu.tx=eu.x0}],[1.2,()=>FG.after()]]);
   gReveal(true,q)}
  else{GM.combo=gKeep();GM.wrong++;pr.className='gprompt bad';sBad();if(!GM.missed.some(m=>m.show===q.show))GM.missed.push({show:q.show,say:q.say});GM.retry.push(q.item);gReveal(false,q,i<0?'⏱ Too slow. The answer is':'');FG.foeHits()}
- FG.hpUI();setTimeout(()=>say(q.say),ok?150:350);gHud()};
+ FG.hpUI();gSayOk(q.say,ok?150:350);gHud()};
 FG.foeHits=function(after){const P=FG.P,E=FG.E,pu=P.userData,eu=E.userData;FG.run([[0,()=>{eu.tx=pu.x0+.95}],[.12,()=>actF(E,'punchR',.18)],[.2,()=>{FG.hitFx(P,1);actF(P,'hit',.35);pu.tx=pu.x0-.35;GM.hearts-=gHit(1);gHud();gFlash();if(navigator.vibrate)try{navigator.vibrate(120)}catch(e){}}],[.36,()=>actF(E,'kick',.28)],[.5,()=>FG.hitFx(P)],[.8,()=>{eu.tx=eu.x0;pu.tx=pu.x0}],[2.2,()=>FG.after()]])};
 FG.after=function(){FG.ball.visible=false;const eu=FG.E.userData;
  if(GM.hearts<=0){FG.ph='dead';actF(FG.P,'ko',.8,true);actF(FG.E,'win',1.2);setTimeout(gOver,1100);return}

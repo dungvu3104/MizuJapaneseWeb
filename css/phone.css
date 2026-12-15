@@ -42,7 +42,7 @@ body.fdv #v-feed{top:0!important;bottom:0!important}
 .fstage .fdb{width:44px;height:44px}
 .fstage .fdb>svg{width:23px;height:23px}
 .fsub{left:8px;right:62px;bottom:calc(10px + env(safe-area-inset-bottom,0px))}
-.fdtap{position:absolute;left:50%;top:52px;transform:translateX(-50%);z-index:8;background:#fff;color:#14161c;font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px;box-shadow:0 3px 12px rgba(0,0,0,.3);white-space:nowrap;pointer-events:none;animation:fdtapP 1.6s ease-in-out infinite}
+.fdtap{position:absolute;left:50%;top:98px;transform:translateX(-50%);z-index:8;background:#fff;color:#14161c;font-size:13px;font-weight:800;padding:7px 14px;border-radius:999px;box-shadow:0 3px 12px rgba(0,0,0,.3);white-space:nowrap;pointer-events:none;animation:fdtapP 1.6s ease-in-out infinite}
 body.sayok .fdtap,html.nosay .fdtap,#feed.novo~.fdtap{display:none}
 @keyframes fdtapP{50%{transform:translateX(-50%) scale(1.06)}}
 .fstage .ffx{position:absolute;left:50%;top:30%;z-index:6;transform:translate(-50%,-50%) rotate(-6deg);font:900 44px/1 system-ui,sans-serif;color:#fff;-webkit-text-stroke:2px #14161c;paint-order:stroke fill;text-shadow:0 4px 0 #14161c,0 6px 14px rgba(0,0,0,.35);white-space:nowrap;pointer-events:none;animation:ffxP 1.6s cubic-bezier(.2,1.4,.4,1) both}
