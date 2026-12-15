@@ -17,11 +17,11 @@
   if(s==='out'&&typeof fbSignIn==='function')fbSignIn()}
  function signOut(){if(state()==='in'&&typeof fbSignOut==='function')fbSignOut()}
 
- /* Header button */
+ /* Header button: plain "Sign in", shown only while signed out (Profile takes its place once signed in) */
  let hb=null;
  function head(){const acct=d.getElementById('sxacct');if(!acct)return;
   if(!hb){hb=d.createElement('button');hb.type='button';hb.className='sxsign';hb.id='sxsign';hb.dataset.acin='';
-   hb.innerHTML=G+'<span>Sign in</span>';hb.setAttribute('aria-label','Sign in with Google');acct.parentNode.insertBefore(hb,acct)}
+   hb.textContent='Sign in';acct.parentNode.insertBefore(hb,acct)}
   const s=state();hb.hidden=(s==='in'||s==='none')}
 
  /* Account card in Profile */

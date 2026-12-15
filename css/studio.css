@@ -213,9 +213,11 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
  .sxind{transition:none}
 }
 /* Sign in / Account (js/account.js) */
-.sxsign{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 12px;border-radius:999px;cursor:pointer;color:var(--sxink);background:var(--sxcard);border:1px solid var(--sxline);box-shadow:var(--sxsh);font:700 15px/1 var(--uif);transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),border-color .3s}
-.sxsign:hover{transform:translateY(-2px);box-shadow:var(--sxshh);border-color:color-mix(in srgb,var(--sxacc) 35%,var(--sxline))}
+.sxsign{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;cursor:pointer;color:#fff;background:linear-gradient(180deg,var(--sxacc),var(--sxacc2));border:1px solid var(--sxline);box-shadow:var(--sxsh);font:700 15px/1 var(--uif);transition:transform .35s var(--sxe),box-shadow .35s var(--sxe),border-color .3s}
+.sxsign:hover{transform:translateY(-2px);box-shadow:var(--sxshh)}
 .sxsign:active{transform:scale(.97)}
+:root[data-theme=dark] .sxsign{color:#0d1016}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .sxsign{color:#0d1016}}
 .sxsign[hidden]{display:none}
 .sxsign .acg,.acbtn .acg{width:20px;height:20px;flex:none}
 .acbtn{display:inline-flex;align-items:center;gap:10px}
@@ -225,7 +227,6 @@ select:focus-visible{box-shadow:0 0 0 4px var(--sxtint)}
 .acpic img{width:100%;height:100%;object-fit:cover}
 .acwho{flex:1;min-width:140px;display:flex;flex-direction:column;gap:3px}
 .acwho span{color:var(--mute);font-size:14px;overflow-wrap:anywhere}
-/* narrower screens: just the round Google button, so the section links keep their room */
-@media(max-width:1499px){.sxsign{width:44px;padding:0;justify-content:center}.sxsign span{display:none}
- .sxsign:not([hidden])+.sxacct{width:44px;padding:0;justify-content:center;gap:0}.sxsign:not([hidden])+.sxacct .sxan{display:none}}
-@media(max-width:600px){.sxsign{height:40px;width:40px}}
+/* signed out: Sign in stands where Profile is (the Me link still opens Profile) */
+.sxsign:not([hidden])+.sxacct{display:none}
+@media(max-width:600px){.sxsign{height:40px;padding:0 14px;font-size:14px}}
