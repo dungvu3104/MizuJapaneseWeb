@@ -5,7 +5,7 @@ A Japanese study site that goes from JLPT N5 up to N1, one small step a day.
 - Lessons with vocabulary, grammar notes, stories and quizzes (Minna no Nihongo order, then N3 to N1)
 - Kanji with Hán Việt readings, meanings, parts and memory tips, plus stroke order practice
 - Kana, special sounds, a Talk tab for speaking practice and a swipeable Feed of short clips
-- Games: Sakura Run, Quick Quiz, Kanji Wizard, Kotoba Farm, Castle Sniper, Kotoba Knights and more
+- Games: Sakura Run, Quick Quiz, Kanji Wizard, Kotoba Farm, Castle Sniper, Kotoba Tower Defense and more
 - Progress is saved in your browser, with a backup download on the My data page
 
 It is a plain static site: HTML, CSS and JavaScript with no framework and no build step.

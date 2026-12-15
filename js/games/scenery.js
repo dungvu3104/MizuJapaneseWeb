@@ -83,7 +83,7 @@ const GQ=[
  {id:'stage3',t:'Reach stage 3 in Kotoba Fighter',f:()=>curG()==='fight'&&FG.stage>=2},
  {id:'crit5',t:'Land 5 critical hits in Kotoba Fighter',f:()=>GM.crits>=5},
  {id:'bull3',t:'Hit 3 bullseyes in one Castle Sniper run',f:()=>GM.bulls>=3},
- {id:'wave5',t:'Break an oni fortress in Kotoba Knights',f:()=>curG()==='td'&&TD.broke},
+ {id:'wave5',t:'Break an oni fortress in Kotoba Tower Defense',f:()=>curG()==='td'&&TD.broke},
  {id:'boss',t:'Defeat a boss in Fighter or Knights',f:()=>GM.bosses>0}
 ];
 function gQuests(){const d=dk(new Date());if(!S.gms||S.gms.d!==d)S.gms={d,ans:0,right:0,done:[]};let h=0;for(const c of d)h=(h*31+c.charCodeAt(0))>>>0;const p=GQ.slice(),out=[];while(out.length<3){h=(h*1103515245+12345)>>>0;out.push(p.splice(h%p.length,1)[0])}return out}

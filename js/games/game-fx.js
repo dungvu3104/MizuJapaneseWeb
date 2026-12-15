@@ -32,7 +32,7 @@ const GFX={
 function gfxSetup(){
  /* the stylesheet goes last so it sits on top of the game skins */
  if(!document.getElementById('gfxcss')){const l=document.createElement('link');l.rel='stylesheet';l.id='gfxcss';l.href='css/game-fx.css?v=1';document.head.appendChild(l)}
- /* answer cards (Sakura Run, Castle Sniper, Kotoba Knights) */
+ /* answer cards (Sakura Run, Castle Sniper, Kotoba Tower Defense) */
  GFX.wrap('gAnsShow',()=>{const el=$('#gans');if(el){el.classList.remove('gfx-done');el.classList.add('gfx-new');clearTimeout(el._gfxn);el._gfxn=setTimeout(()=>el.classList.remove('gfx-new'),600)}});
  GFX.wrap('gAnsMark',a=>{const el=$('#gans');if(!el)return;el.classList.add('gfx-done');
   const r=el.querySelector('.gcard.right'),w=el.querySelector('.gcard.wrong');if(w){GFX.burst(w,{bad:1});}else if(r)GFX.burst(r)});

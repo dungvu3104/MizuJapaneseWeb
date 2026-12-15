@@ -106,3 +106,14 @@ body.sayok .fdtap,html.nosay .fdtap,#feed.novo~.fdtap{display:none}
 .gstage[data-g=td] .gcard{min-height:62px}
 .gstage[data-g=td]{background:#bfe0f7}
 @media (prefers-reduced-motion:reduce){.gtdu button.cn.rdy{animation:none}}
+/* Kotoba Tower Defense: Listen and Auto switches, the replay button, and toasts kept off the battle */
+.gtdki em{min-width:44px}
+.gtdki .tdx{font:800 11px/1 "Nunito",sans-serif;display:inline-flex;align-items:center;gap:3px;height:22px;padding:0 8px;border-radius:11px;border:1.5px solid #8a7a66;background:#3a3f63;color:#c9c4d8;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.gtdki .tdx b{font-size:12px;color:inherit}
+.gtdki .tdx.on{background:#ffd86a;border-color:#ffd86a;color:#2b1d0e}
+.gtdki .tdx[data-tdx=au].on{background:#3fd07a;border-color:#3fd07a;color:#0e2a18}
+.gstage .gprompt .tdrep{pointer-events:auto;margin-top:6px;font:800 13px/1 "Nunito",sans-serif;padding:7px 14px;border-radius:14px;border:2px solid #5a3a1e;background:#ffd86a;color:#2b1d0e;cursor:pointer}
+.gstage .gprompt.ear #gpt{animation:tdear 1.2s ease-in-out infinite}
+@keyframes tdear{50%{transform:scale(1.12)}}
+.gstage[data-g=td] .gtoast{margin-bottom:166px!important}
+@media (prefers-reduced-motion:reduce){.gstage .gprompt.ear #gpt{animation:none}}
