@@ -48,7 +48,7 @@ function drawPuzzle(fresh){const el=$('#v-puzzle');if(!el)return;document.body.c
  el.innerHTML=`<div class="pz ${jp?'pzjp':''}"><div class="pzhead"><a class="pzback" href="#game">‹ Games</a><div class="pzttl"><b>${nm}</b><small class="jp">${jn}</small></div><span class="pzlv">Level ${PZ.lv}</span></div>
  <div class="pzseg"><a href="#puzzle" class="${jp?'':'on'}">Lantern Sort</a><a href="#kotobasort" class="${jp?'on':''}">Kotoba Sort <span class="jp">日本語</span></a></div>
  <p class="pztip">${esc(tip)}</p>
- <div class="pzboard" style="--per:${per};--cap:${PZ.cap}">${PZ.P.map((p,i)=>`<button type="button" class="pzp${i===PZ.lift?' up':''}${PZ.full.has(i)?' full':''}" data-pzp="${i}" aria-label="Pole ${i+1}, ${p.length} of ${PZ.cap}"><span class="pzt">${p.map(pzPiece).join('')}</span></button>`).join('')}</div>
+ <div class="pzboard" style="--per:${per};--cap:${PZ.cap}">${PZ.P.map((p,i)=>`<button type="button" class="pzp${i===PZ.lift?' up':''}${PZ.full.has(i)?' full':''}" style="--up:${PZ.cap-p.length}" data-pzp="${i}" aria-label="Pole ${i+1}, ${p.length} of ${PZ.cap}"><span class="pzt">${p.map(pzPiece).join('')}</span></button>`).join('')}</div>
  <div class="pztools"><button type="button" data-pz="undo" ${PZ.hist.length&&PZ.undo?'':'disabled'}>↶ Undo <em>${PZ.undo}</em></button><button type="button" data-pz="pole" ${PZ.extra?'disabled':''}>＋ Pole</button><button type="button" data-pz="hint">💡 Hint</button><button type="button" data-pz="restart">↻ Restart</button></div>
  <p class="pzmv">Moves: ${PZ.moves}</p>
  ${PZ.done?pzWin():''}<div class="pzfx" aria-hidden="true"></div></div>`;

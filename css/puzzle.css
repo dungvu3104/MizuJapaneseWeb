@@ -21,7 +21,7 @@
 .pzp.hintb{box-shadow:inset 0 0 0 3px #ff6fae,0 0 0 6px rgba(255,111,174,.3);animation:pzpulse .5s 3 alternate}
 .pzt{position:absolute;left:5px;right:5px;bottom:8px;display:flex;flex-direction:column-reverse;align-items:stretch}
 .pzk{height:var(--ph);display:grid;place-items:center;transition:transform .32s cubic-bezier(.2,.9,.3,1.15);position:relative}
-.pzk.lift{transform:translateY(calc(-1 * (var(--cap) * var(--ph) - 100%) - 28px))}
+.pzk.lift{transform:translateY(calc(-1 * var(--up) * var(--ph) - 24px))}
 .pzp:not(.up) .pzk.lift{transform:none}
 /* a paper lantern */
 .pzl i{width:86%;height:86%;border-radius:46% 46% 44% 44%/50% 50% 50% 50%;background:radial-gradient(60% 55% at 38% 34%,rgba(255,255,255,.75),transparent 60%),repeating-linear-gradient(0deg,transparent 0 7px,rgba(0,0,0,.13) 7px 8.5px),radial-gradient(circle at 50% 50%,var(--a),var(--b));box-shadow:0 3px 0 rgba(0,0,0,.18),inset 0 -4px 6px rgba(0,0,0,.18);position:relative}
