@@ -182,7 +182,7 @@ function fdVoiceFor(who){const c=fdCastOf(who||''),vs=fdJaVoices();if(!vs.length
  const fem=!!c.f||c.cat;const want=vs.filter(v=>(fem?FDFEM:FDMALE).test(v.name));const best=vs[0];
  if(want.length&&(want[0]===best||!/Natural|Neural|Online|Premium|Enhanced|Siri/i.test(best.name)||/Natural|Neural|Online|Premium|Enhanced|Siri/i.test(want[0].name)))return{v:want[0],pitch:c.cat?1.2:1};
  return{v:best,pitch:c.cat?1.2:fem?(FDMALE.test(best.name)?1.1:1):(FDFEM.test(best.name)?.92:1)}}
-function fdUtt(t,who){const u=new SpeechSynthesisUtterance(fdSayT(t));u.lang='ja-JP';const vv=fdVoiceFor(who);if(vv.v)u.voice=vv.v;u.pitch=vv.pitch;u.rate=S.jrate||.95;u.volume=1;return u}
+function fdUtt(t,who){const u=new SpeechSynthesisUtterance(fdSayT(t));u.lang='ja-JP';const vv=fdVoiceFor(who);if(vv.v)u.voice=vv.v;const chl=FD.pl&&FD.pl.cd.f==='chill';u.pitch=vv.pitch*(chl?.96:1);u.rate=(S.jrate||.95)*(chl?.82:1);u.volume=1;return u}
 function fdSpeak(t,cb,who){let fin=false;const len=[...t].length;let tm=0;const done=()=>{if(fin)return;fin=true;clearTimeout(tm);cb&&cb()};
  const on=fdVo()&&canSay;tm=setTimeout(done,on?2600+len*240:1600+len*120);
  if(on){try{const u=fdUtt(t,who);const oe=()=>{clearTimeout(tm);tm=setTimeout(done,200)};u.onend=oe;SAYLAST={t,who,at:Date.now(),onend:oe};sayNow(u)}catch(e){}}
@@ -211,7 +211,7 @@ function fdPlay(card,fresh){fdHalt();const cd=FDC.get(card.dataset.cid);if(!cd)r
  if(cd.f==='call')card.querySelectorAll('.fhalf .ch').forEach(c=>{c.dataset.pose='call';const h=c.querySelector('.chph');if(h)h.innerHTML=FDEAR});
  if(cd.f==='chat')card.querySelectorAll('.ch').forEach(c=>fdProp(c,'phone'));
  if(cd.f==='vlog'||cd.f==='call')p.iv=setInterval(()=>fdTick(p),1000);
- let wait=fresh===false?400:1700;
+ let wait=fresh===false?400:cd.f==='chill'?2900:1700;
  if(cd.enter&&fresh!==false){for(const c of card.querySelectorAll('.fsg.on .ch')){if(c.dataset.hide)continue;const x0=+c.dataset.x0;fdPlace(c,x0<180?-90:450,false);}fdT(p,()=>{for(const c of card.querySelectorAll('.fsg.on .ch'))if(!c.dataset.hide)fdPlace(c,+c.dataset.x0,true)},250)}
  fdT(p,()=>fdLine(p),wait)}
 function fdCut(p,s){const g=p.card.querySelectorAll('.fsg');if(!g[s]||g[s].classList.contains('on'))return false;const st=p.card.querySelector('.fstage');st.classList.remove('cutting');void st.offsetWidth;st.classList.add('cutting');
@@ -241,7 +241,7 @@ function fdLine2(p,L){const {card,cd}=p;const chs=fdChs(card);
  if(L.d&&L.d.fx)fdFx(p,L.d.fx);
  const sub=card.querySelector('.fsub');const go=()=>{if(sp)sp.classList.add('talk');if(sub)sub.innerHTML=fdSubHTML(L,cd.f==='chat');fdSb(card);
   if(L.q){fdAsk(p,L);return}
-  p.stop=fdSpeak(clean(L.jp),()=>{if(FD.pl!==p||p.paused)return;if(sp)sp.classList.remove('talk');fdT(p,()=>{p.i++;fdLine(p)},cd.f==='chat'?500:650)},L.who||L.name)};
+  p.stop=fdSpeak(clean(L.jp),()=>{if(FD.pl!==p||p.paused)return;if(sp)sp.classList.remove('talk');fdT(p,()=>{p.i++;fdLine(p)},cd.f==='chat'?500:cd.f==='chill'?2000:650)},L.who||L.name)};
  if(cd.f==='chat')fdChatMsg(p,L,go);else go()}
 function fdAsk(p,L){const {card}=p;const q=L.q;const sw=card.querySelector('.fsw2'),so=card.querySelector('.fso');
  if(sw)sw.innerHTML=q.w[1]&&q.w[1]!==q.w[0]?`<ruby>${esc(q.w[0])}<rt>${esc(q.w[1])}</rt></ruby>`:esc(q.w[0]);

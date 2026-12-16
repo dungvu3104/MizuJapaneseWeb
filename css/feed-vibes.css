@@ -1,0 +1,98 @@
+/* Mizu Japanese · Feed vibes: chill scenes and one look per clip */
+/* scene life for the chill backdrops */
+.fvtw circle{animation:fvtw 3.6s ease-in-out infinite}
+@keyframes fvtw{50%{opacity:.25}}
+.fvrain path{animation:fvrain 1.6s linear infinite}
+@keyframes fvrain{from{transform:translate(0,-40px);opacity:0}15%{opacity:1}to{transform:translate(-8px,380px);opacity:0}}
+.fvdrip path{animation:fvdrip 3s ease-in infinite}
+@keyframes fvdrip{0%{transform:translateY(0);opacity:0}10%{opacity:.8}100%{transform:translateY(150px);opacity:0}}
+.fvsnow circle{animation:fvsnow 7s linear infinite}
+@keyframes fvsnow{from{transform:translate(0,0)}50%{transform:translate(10px,340px)}to{transform:translate(-6px,690px)}}
+.fvshoot{opacity:0;animation:fvshoot 9s ease-out infinite 2s}
+@keyframes fvshoot{0%,82%{opacity:0;transform:translate(0,0)}85%{opacity:1}96%,100%{opacity:0;transform:translate(-120px,60px)}}
+.fvshim path{animation:fvshim 3.2s ease-in-out infinite}
+@keyframes fvshim{50%{opacity:.25;transform:translateX(6px)}}
+.fvglow{animation:fvglow 5s ease-in-out infinite}
+@keyframes fvglow{50%{opacity:.7}}
+.fvbeam{animation:fvglow 7s ease-in-out infinite}
+.fvnote text{animation:fvnote 4s ease-in-out infinite}
+@keyframes fvnote{0%{opacity:0;transform:translateY(8px)}30%{opacity:1}100%{opacity:0;transform:translateY(-26px)}}
+
+/* music name on the title card */
+.fttl .fvmus{display:inline-block;margin-top:6px;font-style:normal;font-size:11px;font-weight:800;color:#5a6170;background:#eef1f6;border-radius:999px;padding:2px 9px}
+
+/* every look draws an overlay above the scene and under the words */
+.fvlook,.fvmotes,.fvbars,.fvvhs,.fvtrack{position:absolute;inset:0;z-index:3;pointer-events:none}
+.fc-c[class*=look-] .fscene{transition:filter .4s}
+
+/* calm: blue twilight, grain, drifting lights, soft letterbox, slow camera */
+.look-calm .fscene{filter:saturate(.88) brightness(.96);animation:fvkb 26s ease-in-out infinite alternate}
+@keyframes fvkb{from{transform:scale(1)}to{transform:scale(1.07) translate(-1%,-1%)}}
+.look-calm .fvlook{background:radial-gradient(120% 80% at 50% 40%,transparent 48%,rgba(4,8,30,.6) 100%),linear-gradient(180deg,rgba(30,60,170,.3),rgba(20,40,110,.12) 50%,rgba(10,60,90,.32));opacity:.95;mix-blend-mode:normal}
+.look-calm .fvlook::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.07;animation:fvgrain .5s steps(3) infinite}
+@keyframes fvgrain{33%{background-position:37px 61px}66%{background-position:-50px 20px}}
+.fvmotes i{position:absolute;bottom:-12px;width:6px;height:6px;border-radius:50%;background:radial-gradient(circle,#e8f4ff 0,rgba(160,210,255,.6) 40%,transparent 70%);opacity:0;animation:fvmote 11s linear infinite}
+.fvmotes i:nth-child(3n){width:4px;height:4px}.fvmotes i:nth-child(4n){width:9px;height:9px;filter:blur(1px)}
+@keyframes fvmote{0%{opacity:0;transform:translate(0,0)}15%{opacity:.8}50%{transform:translate(14px,-45vh)}85%{opacity:.6}100%{opacity:0;transform:translate(-8px,-90vh)}}
+.fvbars::before,.fvbars::after{content:'';position:absolute;left:0;right:0;height:5.5%;background:#05070f;opacity:.85}
+.fvbars::before{top:0}.fvbars::after{bottom:0}
+.look-calm .fcbar{top:calc(5.5% + 6px);opacity:.55}
+.look-calm .fcbar i::after{background:#cfe6ff}
+.look-calm .fstage .fca{top:calc(5.5% + 18px)}
+.look-calm .fsub{bottom:calc(5.5% + 8px)}
+.look-calm .fsc{background:rgba(10,16,38,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#eaf2ff;border:1px solid rgba(190,220,255,.22);box-shadow:0 8px 30px rgba(0,0,0,.35);animation:fvsc .9s ease both}
+@keyframes fvsc{from{opacity:0;transform:translateY(6px)}}
+.look-calm .fsj{color:#f4f8ff;font-weight:600;letter-spacing:.02em;text-shadow:0 0 12px rgba(150,200,255,.35)}
+.look-calm .fsj rt{color:#b9cdf0}
+.look-calm .fse,.look-calm .fsv{color:#c7d6f2}
+.look-calm .fsw{background:rgba(140,190,255,.22)!important;color:#dcebff;font-weight:700}
+.look-calm .fttl{background:transparent;box-shadow:none;color:#f2f7ff;text-shadow:0 2px 18px rgba(80,140,255,.55)}
+.look-calm.fc.in .fttl{animation:fttl 3.4s ease both}
+.look-calm .fttl em{background:rgba(160,205,255,.22);color:#dcebff;letter-spacing:.08em}
+.look-calm .fttl span{color:#c7d6f2}
+.look-calm .fttl .fvmus{background:rgba(160,205,255,.18);color:#dcebff}
+.look-calm .ch .chb{animation-duration:4.2s}
+.look-calm .ch .hd{animation-duration:9s}
+.look-calm .fstage .fdb{background:rgba(10,16,38,.45);border-color:rgba(200,225,255,.6)}
+
+/* film: warm grade, grain, light leak, round vignette */
+.look-film .fscene{filter:sepia(.22) saturate(.92) contrast(1.05) brightness(1.02)}
+.look-film .fvlook{background:radial-gradient(110% 75% at 50% 45%,transparent 55%,rgba(40,20,5,.45) 100%),linear-gradient(115deg,rgba(255,150,60,.0) 60%,rgba(255,140,60,.28))}
+.look-film .fvlook::after{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");opacity:.09;animation:fvgrain .4s steps(3) infinite}
+.look-film .fsc{background:rgba(255,248,236,.96);border-radius:6px;font-family:Georgia,serif}
+.look-film .fsj{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif}
+
+/* comic: halftone dots, ink frame, boxed captions */
+.look-comic .fscene{filter:saturate(1.25) contrast(1.08)}
+.look-comic .fvlook{background:radial-gradient(circle,rgba(0,0,0,.16) 1.2px,transparent 1.6px) 0 0/7px 7px;box-shadow:inset 0 0 0 5px #111;mix-blend-mode:multiply}
+.look-comic .fsc{background:#fff;border:3px solid #111;border-radius:14px;box-shadow:4px 4px 0 #111;transform:rotate(-.6deg)}
+.look-comic .fsw{border:2px solid #111;color:#fff;text-transform:uppercase;letter-spacing:.04em}
+.look-comic .fttl{border:3px solid #111;border-radius:8px;box-shadow:5px 5px 0 #111;transform:rotate(-1deg)}
+.look-comic .fsj{font-weight:900}
+
+/* vhs: scanlines, colour fringe, tape label */
+.look-vhs .fscene{filter:saturate(1.3) contrast(1.06)}
+.look-vhs .fvlook{background:repeating-linear-gradient(0deg,rgba(0,0,0,.13) 0 1px,transparent 1px 3px),linear-gradient(90deg,rgba(255,0,80,.05),transparent 30%,transparent 70%,rgba(0,200,255,.06))}
+.fvtrack::after{content:'';position:absolute;left:0;right:0;height:14px;background:linear-gradient(180deg,transparent,rgba(255,255,255,.16),transparent);animation:fvtrk 6s linear infinite}
+@keyframes fvtrk{from{top:-20px}to{top:105%}}
+.fvvhs{inset:auto;left:14px;top:24px;color:#fff;font:800 15px/1 ui-monospace,Menlo,monospace;letter-spacing:.08em;text-shadow:2px 0 rgba(255,0,90,.7),-2px 0 rgba(0,220,255,.7)}
+.fvvhs span{margin-left:10px;font-size:12px;opacity:.85}
+.look-vhs .fsc{background:rgba(12,12,20,.78);color:#fff;border-radius:4px}
+.look-vhs .fsj{color:#fff;text-shadow:1.5px 0 rgba(255,0,90,.55),-1.5px 0 rgba(0,220,255,.55)}
+.look-vhs .fsj rt{color:#d6d6e6}.look-vhs .fse,.look-vhs .fsv{color:#e4e4f0}
+
+/* pastel: soft colours, paper, rounded white frame */
+.look-pastel .fscene{filter:saturate(.72) brightness(1.08) contrast(.95)}
+.look-pastel .fvlook{box-shadow:inset 0 0 0 7px rgba(255,255,255,.92);border-radius:inherit;background:linear-gradient(180deg,rgba(255,220,235,.18),rgba(220,235,255,.18))}
+.look-pastel .fsc{background:#fff6fa;border-radius:22px;border:2px solid #f6cfe0}
+.look-pastel .fsj{color:#3a2a40}
+.look-pastel .fttl{background:#fff6fa;border:2px solid #f6cfe0}
+
+/* neon: night glow */
+.look-neon .fscene{filter:saturate(1.45) contrast(1.12) brightness(.92) hue-rotate(-12deg)}
+.look-neon .fvlook{background:linear-gradient(0deg,rgba(255,60,200,.22),transparent 40%),linear-gradient(180deg,rgba(0,220,255,.16),transparent 35%)}
+.look-neon .fsc{background:rgba(14,10,30,.82);color:#fff;border:1.5px solid #46e3ff;box-shadow:0 0 16px rgba(70,227,255,.45)}
+.look-neon .fsj{color:#fff;text-shadow:0 0 8px rgba(255,90,220,.6)}
+.look-neon .fsj rt{color:#cfe}.look-neon .fse,.look-neon .fsv{color:#e6e0ff}
+
+@media(prefers-reduced-motion:reduce){.fvtw circle,.fvrain path,.fvdrip path,.fvsnow circle,.fvshoot,.fvshim path,.fvglow,.fvbeam,.fvnote text,.fvmotes i,.fvtrack::after,.look-calm .fscene,.look-calm .fvlook::after,.look-film .fvlook::after{animation:none!important}.fvshoot,.fvmotes{display:none}}
