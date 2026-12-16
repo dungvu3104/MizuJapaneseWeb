@@ -36,7 +36,7 @@ document.addEventListener('click',e=>{const t=e.target;
  const gby=t.closest('[data-gbuy]');if(gby){if(!gby.disabled)gBuy(gby.dataset.gbuy);return}
  if(t.closest('#gpause')){gPause();return}
  if(t.closest('#gsnd')){S.gsnd=!S.gsnd;save();drawGameUI();if(GM.state==='play')$('#gover').hidden=true;return}
- const sp=t.closest('[data-say]');if(sp){say(sp.dataset.say);return}
+ const sp=t.closest('[data-say]');if(sp){if(sp.dataset.vo)voPlay(sp.dataset.vo,null,()=>say(sp.dataset.say));else say(sp.dataset.say);return}
  const o=t.closest('[data-qz]');if(o){answer(o.dataset.qz,+o.dataset.o,o);return}
  const nx=t.closest('[data-qnext]');if(nx){const z=QZ[nx.dataset.qnext];z.i++;z.ans=false;drawQ(nx.dataset.qnext);return}
  const ag=t.closest('[data-qagain]');if(ag){const id=ag.dataset.qagain,z=QZ[id];startQuiz(id,z.build,z.done);return}

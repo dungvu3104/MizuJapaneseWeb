@@ -20,7 +20,7 @@ function storyView(o,id){
  const segH=segs=>segs.map(([t,r,nw])=>{const tt=esc(t);const inner=r?`<ruby>${tt}<rt>${esc(r)}</rt></ruby>`:tt;return nw?`<mark>${inner}</mark>`:inner}).join('');
  return `<div class="story" id="${id}"><div class="shead"><div><h3 class="jp stitle">${o.title?segH(align(o.title,o.titleRd||'')||[[o.title,'',0]]):''}</h3><p class="hint" style="margin:4px 0 0">${esc(o.sub[S.lang]||o.sub.en||o.sub.vi||'')}</p></div></div>
  <div class="sbar">${switches()}</div>
- <ol class="sent">${o.lines.map(x=>{const vi=x.tr.vi||'',en=x.tr.en||'';return `<li><div class="sj"><span class="jp">${x.segs?segH(x.segs):esc(x.jp)}</span>${spk(x.say||x.jp)}</div>${x.segs?'':`<div class="sr">${esc(x.rd||'')}</div>`}<div class="se">${en?`<span class="en">${esc(en)}</span>`:''}${vi?`<span class="vi" lang="vi">${esc(vi)}</span>`:''}</div></li>`}).join('')}</ol>
+ <ol class="sent">${o.lines.map(x=>{const vi=x.tr.vi||'',en=x.tr.en||'';return `<li><div class="sj"><span class="jp">${x.segs?segH(x.segs):esc(x.jp)}</span>${spkV(x.say||x.jp,x.jp)}</div>${x.segs?'':`<div class="sr">${esc(x.rd||'')}</div>`}<div class="se">${en?`<span class="en">${esc(en)}</span>`:''}${vi?`<span class="vi" lang="vi">${esc(vi)}</span>`:''}</div></li>`}).join('')}</ol>
  <p class="hint" style="margin-top:10px">Tap a line to see its furigana and translation.${o.note?' '+esc(o.note):''}</p>
  ${o.q&&o.q.length?`<div class="sq">${o.q.map((q,qi)=>{const opts=shuffle([q.a,...q.w]);return `<p>${esc(q.q)}</p><div class="opts">${opts.map(op=>`<button class="opt" data-sq="${op===q.a?1:0}" data-grp="${id}-${qi}">${esc(op)}</button>`).join('')}</div>`}).join('')}</div>`:''}</div>`}
 const storyHTML=(n,id)=>`<div class="card">${storyView(lessonStory(n),id)}</div>`;
