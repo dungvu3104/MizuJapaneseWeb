@@ -15,7 +15,7 @@ function voDuck(on){try{if(typeof FMU!=='undefined')FMU.vox=on}catch(e){}}
 function voStop(){VOT++;if(VOA){try{VOA.onended=VOA.onerror=null;VOA.pause()}catch(e){}}voDuck(false)}
 function voPlay(f,onend,onfail){voStop();const id=VOT;const fail=()=>{if(id!==VOT)return;voDuck(false);onfail&&onfail()};
  try{if(!VOA)VOA=new Audio();const a=VOA;try{canSay&&speechSynthesis.cancel()}catch(e){}
-  a.onended=()=>{if(id!==VOT)return;voDuck(false);onend&&onend()};a.onerror=fail;a.src='audio/voice/'+f+'.mp3';voDuck(true);const pr=a.play();if(pr&&pr.catch)pr.catch(fail)}catch(e){fail()}}
+  a.onended=()=>{if(id!==VOT)return;voDuck(false);onend&&onend()};a.onerror=fail;a.src='audio/voice/'+f+'.mp3'+(typeof VOICEV!=='undefined'?'?v='+VOICEV:'');voDuck(true);const pr=a.play();if(pr&&pr.catch)pr.catch(fail)}catch(e){fail()}}
 const canSay='speechSynthesis' in window;
 if(!canSay)document.documentElement.classList.add('nosay');
 let SAYU=null,SAYOK=false,SAYJUST=0,SAYLAST=null;
