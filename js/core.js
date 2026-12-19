@@ -10,12 +10,24 @@ const spk=t=>`<button class="ib spk" data-say="${esc(clean(t))}" aria-label="Lis
 const voKey=t=>{t=fdSayT(clean(t));let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)}return(h>>>0).toString(16).padStart(8,'0')};
 const voF=t=>{try{return(typeof VOICE!=='undefined'&&VOICE[voKey(t)])||''}catch(e){return''}};
 const spkV=(t,j)=>{const f=j?voF(j):'';return f?spk(t).replace('<button ',`<button data-vo="${esc(f)}" `):spk(t)};
-let VOA=null,VOT=0;
+let VOA=null,VOT=0,VOC=null,VOS=null;const VOB=new Map();
+/* Voices play through Web Audio from files loaded ahead of time, so a line starts the moment it is shown; leading silence in a file is skipped. */
+function voCtx(){if(VOC)return VOC;const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return null;try{VOC=new AC()}catch(e){VOC=null}return VOC}
+['touchend','click','keydown'].forEach(ev=>addEventListener(ev,()=>{const c=voCtx();if(c&&c.state!=='running')c.resume().catch(()=>{})},{capture:true,passive:true}));
+const voUrl=f=>'audio/voice/'+f+'.mp3'+(typeof VOICEV!=='undefined'?'?v='+VOICEV:'');
+function voLoad(f){let pr=VOB.get(f);if(pr)return pr;const c=voCtx();if(!c||!window.fetch)return Promise.reject(new Error('no audio'));
+ pr=fetch(voUrl(f)).then(r=>{if(!r.ok)throw new Error(r.status);return r.arrayBuffer()}).then(b=>new Promise((ok,no)=>c.decodeAudioData(b,ok,no))).then(buf=>{const d=buf.getChannelData(0),n=Math.min(d.length,buf.sampleRate*.6);let i=0;while(i<n&&Math.abs(d[i])<.015)i++;buf._lead=Math.max(0,i/buf.sampleRate-.03);return buf});
+ pr.catch(()=>VOB.delete(f));VOB.set(f,pr);if(VOB.size>80)VOB.delete(VOB.keys().next().value);return pr}
+const voPre=t=>{const f=t&&voF(t);if(f)voLoad(f).catch(()=>{})};
 function voDuck(on){try{if(typeof FMU!=='undefined')FMU.vox=on}catch(e){}}
-function voStop(){VOT++;if(VOA){try{VOA.onended=VOA.onerror=null;VOA.pause()}catch(e){}}voDuck(false)}
-function voPlay(f,onend,onfail){voStop();const id=VOT;const fail=()=>{if(id!==VOT)return;voDuck(false);onfail&&onfail()};
- try{if(!VOA)VOA=new Audio();const a=VOA;try{canSay&&speechSynthesis.cancel()}catch(e){}
-  a.onended=()=>{if(id!==VOT)return;voDuck(false);onend&&onend()};a.onerror=fail;a.src='audio/voice/'+f+'.mp3'+(typeof VOICEV!=='undefined'?'?v='+VOICEV:'');voDuck(true);const pr=a.play();if(pr&&pr.catch)pr.catch(fail)}catch(e){fail()}}
+function voStop(){VOT++;if(VOS){try{VOS.onended=null;VOS.stop()}catch(e){}VOS=null}if(VOA){try{VOA.onended=VOA.onerror=VOA.onplaying=null;VOA.pause()}catch(e){}}voDuck(false)}
+function voPlay(f,onend,onfail,onstart){voStop();const id=VOT;const fail=()=>{if(id!==VOT)return;voDuck(false);onfail&&onfail()};
+ try{canSay&&speechSynthesis.cancel()}catch(e){}voDuck(true);const c=voCtx();
+ if(c&&c.state==='running'){voLoad(f).then(buf=>{if(id!==VOT)return;const s=c.createBufferSource();s.buffer=buf;s.connect(c.destination);
+  s.onended=()=>{if(id!==VOT)return;VOS=null;voDuck(false);onend&&onend()};VOS=s;s.start(0,buf._lead||0);onstart&&onstart()}).catch(()=>{if(id===VOT)voEl(f,id,onend,fail,onstart)});return}
+ voEl(f,id,onend,fail,onstart)}
+function voEl(f,id,onend,fail,onstart){try{if(!VOA)VOA=new Audio();const a=VOA;
+  a.onended=()=>{if(id!==VOT)return;voDuck(false);onend&&onend()};a.onerror=fail;a.onplaying=()=>{if(id===VOT&&onstart)onstart()};a.src=voUrl(f);const pr=a.play();if(pr&&pr.catch)pr.catch(fail)}catch(e){fail()}}
 const canSay='speechSynthesis' in window;
 if(!canSay)document.documentElement.classList.add('nosay');
 let SAYU=null,SAYOK=false,SAYJUST=0,SAYLAST=null;

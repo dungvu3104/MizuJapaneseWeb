@@ -183,11 +183,13 @@ function fdVoiceFor(who){const c=fdCastOf(who||''),vs=fdJaVoices();if(!vs.length
  if(want.length&&(want[0]===best||!/Natural|Neural|Online|Premium|Enhanced|Siri/i.test(best.name)||/Natural|Neural|Online|Premium|Enhanced|Siri/i.test(want[0].name)))return{v:want[0],pitch:c.cat?1.2:1};
  return{v:best,pitch:c.cat?1.2:fem?(FDMALE.test(best.name)?1.1:1):(FDFEM.test(best.name)?.92:1)}}
 function fdUtt(t,who){const u=new SpeechSynthesisUtterance(fdSayT(t));u.lang='ja-JP';const vv=fdVoiceFor(who);if(vv.v)u.voice=vv.v;const chl=FD.pl&&FD.pl.cd.f==='chill';u.pitch=vv.pitch*(chl?.96:1);u.rate=(S.jrate||.95)*(chl?.82:1);u.volume=1;return u}
-function fdSpeak(t,cb,who){let fin=false;const len=[...t].length;let tm=0;const done=()=>{if(fin)return;fin=true;clearTimeout(tm);cb&&cb()};
+function fdSpeak(t,cb,who,st){let fin=false,shown=false;const len=[...t].length;let tm=0,sm=0;const done=()=>{if(fin)return;fin=true;clearTimeout(tm);cb&&cb()};
+ const show=()=>{clearTimeout(sm);if(shown||fin)return;shown=true;st&&st()};
  const on=fdVo()&&canSay;tm=setTimeout(done,on?2600+len*240:1600+len*120);
- const oe=()=>{clearTimeout(tm);tm=setTimeout(done,200)};const tts=()=>{try{const u=fdUtt(t,who);u.onend=oe;SAYLAST={t,who,at:Date.now(),onend:oe};sayNow(u)}catch(e){}};
- if(on){const f=voF(t);if(f){clearTimeout(tm);tm=setTimeout(done,9000+len*400);SAYLAST=null;voPlay(f,oe,()=>{if(fin)return;clearTimeout(tm);tm=setTimeout(done,2600+len*240);tts()})}else tts()}
- return ()=>{fin=true;clearTimeout(tm);voStop()}}
+ const oe=()=>{clearTimeout(tm);tm=setTimeout(done,200)};const tts=()=>{show();try{const u=fdUtt(t,who);u.onend=oe;SAYLAST={t,who,at:Date.now(),onend:oe};sayNow(u)}catch(e){}};
+ const f=fdVo()?voF(t):'';
+ if(f){clearTimeout(tm);tm=setTimeout(done,9000+len*400);sm=setTimeout(show,1500);SAYLAST=null;voPlay(f,oe,()=>{if(fin)return;clearTimeout(tm);tm=setTimeout(done,2600+len*240);on?tts():show()},show)}else if(on)tts();else show();
+ return ()=>{fin=true;clearTimeout(tm);clearTimeout(sm);voStop()}}
 function fdT(p,f,ms){p.tms.push(setTimeout(()=>{if(FD.pl===p&&!p.paused)f()},ms))}
 function fdAct3(p){return p.cd.f==='call'?[...p.card.querySelectorAll('.fsg')]:[...p.card.querySelectorAll('.fsg.on')]}
 function fdChs(card){return [...card.querySelectorAll('.fsg.on .ch, .fhalf .ch')]}
@@ -240,9 +242,10 @@ function fdLine2(p,L){const {card,cd}=p;const chs=fdChs(card);
   if(p.cam==='w'||(!L.who&&!p.cam))fdCamG(g,0,0);else if(p.cam&&!isNaN(+p.cam))fdCamG(g,+p.cam,1.32);else if(sp&&!big)fdCamG(g,+sp.dataset.x,L.e==='surprise'?1.3:1.12);else fdCamG(g,0,0)}
  if(L.e==='surprise'){const st=card.querySelector('.fstage');st.classList.remove('punch');void st.offsetWidth;st.classList.add('punch');if(fdVo()&&typeof beep==='function')try{beep(520,.12,'triangle',.04,1.8)}catch(e){}}
  if(L.d&&L.d.fx)fdFx(p,L.d.fx);
- const sub=card.querySelector('.fsub');const go=()=>{if(sp)sp.classList.add('talk');if(sub)sub.innerHTML=fdSubHTML(L,cd.f==='chat');fdSb(card);
-  if(L.q){fdAsk(p,L);return}
-  p.stop=fdSpeak(clean(L.jp),()=>{if(FD.pl!==p||p.paused)return;if(sp)sp.classList.remove('talk');fdT(p,()=>{p.i++;fdLine(p)},cd.f==='chat'?500:cd.f==='chill'?2000:650)},L.who||L.name)};
+ const sub=card.querySelector('.fsub');const go=()=>{const vis=()=>{if(sp)sp.classList.add('talk');if(sub)sub.innerHTML=fdSubHTML(L,cd.f==='chat');fdSb(card)};
+  if(L.q){vis();fdAsk(p,L);return}
+  if(!p.vpre){p.vpre=1;cd.lines.forEach(x=>{if(x.jp)voPre(clean(x.jp))})}
+  p.stop=fdSpeak(clean(L.jp),()=>{if(FD.pl!==p||p.paused)return;if(sp)sp.classList.remove('talk');fdT(p,()=>{p.i++;fdLine(p)},cd.f==='chat'?500:cd.f==='chill'?2000:650)},L.who||L.name,vis)};
  if(cd.f==='chat')fdChatMsg(p,L,go);else go()}
 function fdAsk(p,L){const {card}=p;const q=L.q;const sw=card.querySelector('.fsw2'),so=card.querySelector('.fso');
  if(sw)sw.innerHTML=q.w[1]&&q.w[1]!==q.w[0]?`<ruby>${esc(q.w[0])}<rt>${esc(q.w[1])}</rt></ruby>`:esc(q.w[0]);
