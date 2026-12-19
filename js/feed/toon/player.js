@@ -72,7 +72,7 @@ TOON.stageIn=function(cl,g,kd,mu){const segs=cl.ln.map(()=>'<i></i>').join('');
  let ov=cl.look!=='plain'?'<div class="fvlook" aria-hidden="true"></div>':'';if(cl.look==='calm')ov+=`<div class="fvmotes" aria-hidden="true">${Array.from({length:9},(_,i)=>`<i style="left:${(i*11+6)%96}%;animation-delay:${(i*1.7)%9}s;animation-duration:${9+(i%4)*2}s"></i>`).join('')}</div>`;if(cl.look==='vhs')ov+=`<div class="fvvhs" aria-hidden="true">▶ PLAY<span>SP</span></div><div class="fvtrack" aria-hidden="true"></div>`;
  const n=cl.l;const lb=n>90?'N1 '+(n-90):n>74?'N2 '+(n-74):n>50?'N3 · TC '+(n-50):(n>25?'N4 · ':'N5 · ')+'Bài '+n;
  return `<canvas class="tcv fscene" aria-hidden="true"></canvas>${ov}<div class="fcbar">${segs}</div>
- <div class="fttl"><em>${kd[1]} · ${kd[0]}</em><b class="jp">${esc(cl.t)}</b><span>${esc(cl.te)} · <i lang="vi">${esc(cl.tv)}</i></span>${mu?`<i class="fvmus">♪ ${esc(mu)}</i>`:''}</div>
+ <div class="fttl"><em>${kd[1]} · ${kd[0]}</em><b class="jp">${esc(cl.t)}</b><span>${esc(cl.te)}<i lang="vi"> · ${esc(cl.tv)}</i></span>${mu?`<i class="fvmus">♪ ${esc(mu)}</i>`:''}</div>
  <div class="tgram" aria-hidden="true"><small>${esc(lb)}</small><b class="jp">${esc(g.p)}</b></div>
  <div class="tword" hidden></div><div class="fsub" aria-live="polite"></div>
  <div class="fcpz" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></div>
