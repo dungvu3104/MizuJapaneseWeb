@@ -8,14 +8,14 @@
 .fc-t mark.thl{background:linear-gradient(180deg,transparent 55%,rgba(255,210,63,.75) 55%);color:inherit;border-radius:3px;padding:0 1px;animation:thl 1.2s ease-out both}
 .look-calm .fc-t mark.thl,.fc-t.look-calm mark.thl{background:linear-gradient(180deg,transparent 58%,rgba(140,200,255,.55) 58%)}
 @keyframes thl{0%{text-shadow:0 0 0 rgba(255,210,63,0)}35%{text-shadow:0 0 14px rgba(255,200,40,.95)}100%{text-shadow:0 0 0 rgba(255,210,63,0)}}
-.fc-t .tword{position:absolute;left:50%;top:38%;z-index:7;transform:translate(-50%,-50%);min-width:150px;max-width:78%;padding:10px 18px 12px;border-radius:20px;background:#fff;color:#1f2430;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.28),0 0 0 4px #ff8fab;pointer-events:none}
+.fc-t .tword{position:absolute;left:12px;bottom:150px;top:auto;z-index:7;transform:none;transform-origin:left bottom;min-width:120px;max-width:62%;padding:8px 14px 10px;text-align:left;border-radius:20px;background:#fff;color:#1f2430;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.28),0 0 0 4px #ff8fab;pointer-events:none}
 .fc-t .tword small{display:block;font-size:11px;font-weight:900;letter-spacing:.06em;color:#e0457a;text-transform:uppercase}
-.fc-t .tword b{display:block;font-size:30px;font-weight:900;line-height:1.35;margin:2px 0}
+.fc-t .tword b{display:block;font-size:24px;font-weight:900;line-height:1.35;margin:2px 0}
 .fc-t .tword b rt{font-size:12px;font-weight:700;color:#7a8090}
 .fc-t .tword span{display:block;font-size:14px;font-weight:700;color:#3a4050}
 .fc-t .tword span[lang=vi]{font-weight:600;color:#6a7080;font-size:13px}
 .fc-t .tword.pop{animation:twpop 2.8s cubic-bezier(.34,1.56,.64,1) both}
-@keyframes twpop{0%{opacity:0;transform:translate(-50%,-30%) scale(.5) rotate(-6deg)}12%{opacity:1;transform:translate(-50%,-50%) scale(1.08) rotate(2deg)}20%{transform:translate(-50%,-50%) scale(1) rotate(0)}85%{opacity:1;transform:translate(-50%,-50%) scale(1)}100%{opacity:0;transform:translate(-50%,-62%) scale(.9)}}
+@keyframes twpop{0%{opacity:0;transform:translateY(20px) scale(.6) rotate(-5deg)}12%{opacity:1;transform:translateY(0) scale(1.06) rotate(1.5deg)}20%{transform:none}85%{opacity:1;transform:none}100%{opacity:0;transform:translateY(-10px) scale(.94)}}
 #feed.nofu .fc-t .tword rt{display:ruby-text}
 .fc-t .tend{align-items:center;background:rgba(12,14,24,.55);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 .fc-t .trec{background:#fff;color:#1f2430;border-radius:20px;padding:16px 16px 14px;max-width:340px;width:calc(100% - 70px);box-shadow:0 16px 40px rgba(0,0,0,.35);animation:trec .5s cubic-bezier(.34,1.56,.64,1) both}

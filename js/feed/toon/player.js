@@ -33,15 +33,16 @@ TOON.Stage.prototype.shot=function(kind,who){const c=this.cam,cs=this.chars,sp=c
  const hp=sp&&sp.headPos();
  if(kind==='wide'||!cs.length){x=180;y=320;z=1}
  else if(kind==='two'){const a=Math.min(...cs.map(q=>q.tx)),b=Math.max(...cs.map(q=>q.tx));x=(a+b)/2;y=300;z=cs.length>1?Math.min(1.25,300/Math.max(150,b-a+130)):1.18}
- else if(kind==='close'&&hp){x=hp.x;y=hp.y+118;z=1.42}
- else if(kind==='zoom'&&hp){x=hp.x;y=hp.y+92;z=1.85;k=9}
+ else if(kind==='close'&&hp){x=hp.x;y=hp.y+96;z=1.32}
+ else if(kind==='zoom'&&hp){x=hp.x;y=hp.y+72;z=1.6;k=9}
  else if(kind==='push'){x=hp?TW.lerp(180,hp.x,.35):180;y=300;z=1.24;k=.7}
  else if(kind==='shake'){this.cam.shake=1;x=hp?TW.lerp(180,hp.x,.3):180;y=310;z=1.15;k=6}
  if(this.red){z=Math.min(z,1.3);k=Math.min(k,3)}
  c.tx=x;c.ty=y;c.tz=z;for(const s of [c.x,c.y,c.z])s.k=k};
 TOON.Stage.prototype.frame=function(now){const dt=Math.min(.05,this.last?(now-this.last)/1000:.016);this.last=now;this.t+=dt;const t=this.t,g=this.g,cam=this.cam;
  const lv=typeof voLevel==='function'?voLevel():-1;
- for(const c of this.chars){if(c.talk)c.mouthFn=()=>lv<0?-1:TW.clamp((lv-.012)*10,0,1);c.update(t,dt,{calm:this.cl.k==='c',listen:!c.talk&&this.anyTalk,lookX:this.lookFor(c)})}
+ if(lv>=0){this.pk=Math.max(lv,(this.pk||.08)*(1-dt*.25),.04)}const ml=lv<0?-1:TW.clamp((lv-this.pk*.12)/(this.pk*.75),0,1);
+ for(const c of this.chars){if(c.talk)c.mouthFn=()=>ml;c.update(t,dt,{calm:this.cl.k==='c',listen:!c.talk&&this.anyTalk,lookX:this.lookFor(c)})}
  this.fx.update(dt);
  /* camera follows its target softly; clamp to the scene */
  let z=cam.z.step(cam.tz,dt);const vw=360/z,vh=640/z;let cx=cam.x.step(TW.clamp(cam.tx,vw/2-TSC.PAD+10,360+TSC.PAD-10-vw/2),dt),cy=cam.y.step(TW.clamp(cam.ty,vh/2,640-vh/2),dt);
@@ -117,6 +118,7 @@ TOON.line=function(p){const {card,cl,st}=p;if(p.i>=cl.ln.length)return TOON.fin(
  p.stop=TOON.speak(cl,i,L,show,end)};
 TOON.wordPop=function(p,L){const {cl,card}=p;const w=cl.w.find(w=>L[1].includes(w)&&!p.seen.has(w));if(!w)return;p.seen.add(w);const x=TOON.word(cl,w),box=card.querySelector('.tword');if(!box)return;
  box.innerHTML=`<small>Từ mới · New word</small><b class="jp">${x.k&&x.k!==x.m?`<ruby>${esc(x.m)}<rt>${esc(x.k)}</rt></ruby>`:esc(x.m)}</b><span>${esc(x.e)}</span>${x.v?`<span lang="vi">${esc(x.v)}</span>`:''}`;
+ const sb=card.querySelector('.fsub .fsc'),stg=card.querySelector('.fstage');if(sb&&stg){const r=sb.getBoundingClientRect(),q=stg.getBoundingClientRect();box.style.bottom=Math.max(70,q.bottom-r.top+10)+'px'}
  box.hidden=false;box.classList.remove('pop');void box.offsetWidth;box.classList.add('pop');clearTimeout(p.wt);p.wt=setTimeout(()=>{box.classList.remove('pop');box.hidden=true},2800)};
 /* voice: recorded file first (subtitle and mouth start when the sound starts), browser voice next, else a timed line */
 TOON.speak=function(cl,i,L,show,end){const t=L[1],len=[...t].length;let fin=false,shown=false,tm=0,sm=0;
