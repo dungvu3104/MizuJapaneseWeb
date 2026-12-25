@@ -1,0 +1,24 @@
+neko.png
+size: 1024,256
+filter: Linear,Linear
+pma: false
+chead
+bounds: 0,0,194,158
+body
+bounds: 196,0,170,151
+tail_tip
+bounds: 368,0,97,51
+tail
+bounds: 467,0,100,50
+eyes_surprised
+bounds: 569,0,91,41
+eyes_open
+bounds: 662,0,85,35
+mouth_open
+bounds: 749,0,25,24
+mouth_closed
+bounds: 776,0,29,16
+eyes_happy
+bounds: 807,0,83,14
+eyes_closed
+bounds: 892,0,81,12

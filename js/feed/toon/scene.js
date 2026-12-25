@@ -135,4 +135,14 @@ TSC.ambient=function(g,P,t,cam,reduced){const pl=P.place,tm=P.tm,out=/street|par
  if(pl==='beach'&&!reduced){g.save();g.fillStyle='rgba(255,255,255,.65)';const w=Math.sin(t*1.3)*6;g.beginPath();g.moveTo(-TSC.PAD,396+w);g.quadraticCurveTo(180,376+w,440,396+w);g.lineTo(440,402+w);g.quadraticCurveTo(180,384+w,-TSC.PAD,402+w);g.closePath();g.fill();g.restore()}
  if(tm==='sunset'&&out&&!reduced){g.save();g.strokeStyle='rgba(50,30,60,.7)';g.lineWidth=1.8;for(let k=0;k<3;k++){const x=((t*18+k*40)%520)-80,y=120+k*14+Math.sin(t*2+k)*4,f=Math.sin(t*8+k)*4;g.beginPath();g.moveTo(x-7,y-f);g.quadraticCurveTo(x-3,y-3,x,y);g.quadraticCurveTo(x+3,y-3,x+7,y-f);g.stroke()}g.restore()}
 };
-TSC.build=function(place,tm,dpr){const P=TSC.P[place]||TSC.P.home;const L={};const W=360+TSC.PAD*2;for(const k of ['far','mid','near','fg']){const cv=document.createElement('canvas');cv.width=Math.ceil(W*dpr);cv.height=Math.ceil(640*dpr);const g=cv.getContext('2d');g.scale(dpr,dpr);g.translate(TSC.PAD,0);try{P[k]&&P[k](g,tm)}catch(e){console.warn(e)}L[k]=cv}return L};
+TSC.build=function(place,tm,dpr){const P=TSC.P[place]||TSC.P.home;const L={};const W=360+TSC.PAD*2;for(const k of ['far','mid','near','fg']){const cv=document.createElement('canvas');cv.width=Math.ceil(W*dpr);cv.height=Math.ceil(640*dpr);const g=cv.getContext('2d');g.scale(dpr,dpr);g.translate(TSC.PAD,0);try{P[k]&&P[k](g,tm)}catch(e){console.warn(e)}L[k]=k==='far'?TSC.grain(cv,dpr):TSC.paper(cv,dpr)}return L};
+
+/* Paper look: every scene layer in front of the sky becomes cut paper (white edge and a soft shadow); the back layer gets a fine paper grain. Done once per build. */
+TSC.paper=function(cv,dpr){const w=cv.width,h=cv.height,r=Math.max(2,2.6*dpr);
+ const sil=document.createElement('canvas');sil.width=w;sil.height=h;const s=sil.getContext('2d');s.drawImage(cv,0,0);s.globalCompositeOperation='source-in';s.fillStyle='#fffaf2';s.fillRect(0,0,w,h);
+ const out=document.createElement('canvas');out.width=w;out.height=h;const o=out.getContext('2d');
+ o.save();o.shadowColor='rgba(60,30,40,.30)';o.shadowBlur=7*dpr;o.shadowOffsetY=3*dpr;o.drawImage(sil,0,0);o.restore();
+ for(let i=0;i<8;i++){const a=i*Math.PI/4;o.drawImage(sil,Math.cos(a)*r,Math.sin(a)*r)}
+ o.drawImage(cv,0,0);return out};
+TSC.grain=function(cv,dpr){if(!TSC.gp){const n=document.createElement('canvas');n.width=n.height=96;const q=n.getContext('2d'),im=q.createImageData(96,96);for(let i=0;i<im.data.length;i+=4){const v=200+Math.random()*55|0;im.data[i]=v;im.data[i+1]=v*.97|0;im.data[i+2]=v*.92|0;im.data[i+3]=255}q.putImageData(im,0,0);TSC.gp=n}
+ const g=cv.getContext('2d');g.save();g.setTransform(1,0,0,1,0,0);g.globalAlpha=.10;g.globalCompositeOperation='multiply';g.fillStyle=g.createPattern(TSC.gp,'repeat');g.fillRect(0,0,cv.width,cv.height);g.restore();return cv};

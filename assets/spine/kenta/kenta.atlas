@@ -1,0 +1,74 @@
+kenta.png
+size: 1024,512
+filter: Linear,Linear
+pma: false
+hair_back
+bounds: 0,0,262,255
+head
+bounds: 264,0,277,235
+torso
+bounds: 543,0,177,234
+hair_front
+bounds: 722,0,260,154
+shin
+bounds: 0,257,170,85
+thigh
+bounds: 172,257,171,76
+upper_arm
+bounds: 345,257,156,70
+forearm
+bounds: 503,257,152,67
+eyes_surprised
+bounds: 657,257,122,53
+eyes_sad
+bounds: 781,257,124,50
+eyes_angry
+bounds: 0,344,124,50
+eyes_sleepy
+bounds: 126,344,119,48
+eyes_open
+bounds: 247,344,116,45
+eyes_think
+bounds: 365,344,118,45
+mouth_surprised
+bounds: 485,344,25,31
+mouth_happy
+bounds: 512,344,45,24
+blush_soft
+bounds: 559,344,165,23
+blush_strong
+bounds: 726,344,165,23
+brows_angry
+bounds: 893,344,115,22
+mouth_sleepy
+bounds: 0,396,18,20
+brows_sad
+bounds: 20,396,114,19
+brows_embarrassed
+bounds: 136,396,114,18
+brows_thinking
+bounds: 252,396,112,18
+mouth_open
+bounds: 366,396,35,18
+eyes_happy
+bounds: 403,396,114,17
+eyes_closed
+bounds: 519,396,113,16
+mouth_closed
+bounds: 634,396,29,14
+mouth_angry
+bounds: 665,396,33,14
+mouth_sad
+bounds: 700,396,27,13
+mouth_thinking
+bounds: 729,396,24,13
+mouth_embarrassed
+bounds: 755,396,33,11
+brows_neu
+bounds: 790,396,112,10
+brows_happy
+bounds: 904,396,112,10
+brows_surprised
+bounds: 0,418,112,10
+brows_sleepy
+bounds: 114,418,112,10

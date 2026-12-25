@@ -65,12 +65,12 @@ TOON.Stage.prototype.frame=function(now){const dt=Math.min(.05,this.last?(now-th
 TOON.Stage.prototype.lookFor=function(c){const sp=this.chars.find(q=>q.talk&&q!==c);if(!sp)return null;return TW.clamp((sp.p.x.v-c.p.x.v)/30,-5,5)};
 
 /* ---------- card markup ---------- */
-TOON.look=function(cl){if(cl.k==='c')return'calm';if(cl.k==='j')return FVB.pickW([['comic',5],['plain',3],['pastel',2]]);return FVB.pickW([['plain',45],['pastel',20],['film',15],[cl.tm==='night'?'neon':'pastel',10],['vhs',10]])};
+TOON.look=function(cl){if(cl.k==='c')return'calm';if(cl.k==='j')return FVB.pickW([['paper',6],['comic',3],['pastel',1]]);return FVB.pickW([['paper',70],['pastel',10],['film',8],[cl.tm==='night'?'neon':'pastel',7],['vhs',5]])};
 TOON.mus=function(cl){if(cl.k==='c')return'calm';if(cl.k==='j')return Math.random()<.6?'chip':'pop';if(/cafe|restaurant/.test(cl.sc))return Math.random()<.7?'jazz':'lofi';if(/shrine|park/.test(cl.sc))return Math.random()<.6?'wa':'lofi';return FVB.pickW([['lofi',4],['pop',2],['jazz',2],['wa',1]])};
 TOON.card=function(cl){if(!cl.look)cl.look=TOON.look(cl);if(!cl.mus)cl.mus=TOON.mus(cl);const g=TOON.gram(cl),kd=TKIND[cl.k]||TKIND.n,mu=(FMU.ST[cl.mus]||{}).name||'';
  return `<div class="fc fc-c fc-t tk-${cl.k} look-${cl.look}" data-k="t:${esc(cl.id)}" data-tid="${esc(cl.id)}"><div class="fstage">${TOON.stageIn(cl,g,kd,mu)}</div></div>`};
 TOON.stageIn=function(cl,g,kd,mu){const segs=cl.ln.map(()=>'<i></i>').join('');
- let ov=cl.look!=='plain'?'<div class="fvlook" aria-hidden="true"></div>':'';if(cl.look==='calm')ov+=`<div class="fvmotes" aria-hidden="true">${Array.from({length:9},(_,i)=>`<i style="left:${(i*11+6)%96}%;animation-delay:${(i*1.7)%9}s;animation-duration:${9+(i%4)*2}s"></i>`).join('')}</div>`;if(cl.look==='vhs')ov+=`<div class="fvvhs" aria-hidden="true">▶ PLAY<span>SP</span></div><div class="fvtrack" aria-hidden="true"></div>`;
+ let ov=!/plain|paper/.test(cl.look)?'<div class="fvlook" aria-hidden="true"></div>':'';if(cl.look==='calm')ov+=`<div class="fvmotes" aria-hidden="true">${Array.from({length:9},(_,i)=>`<i style="left:${(i*11+6)%96}%;animation-delay:${(i*1.7)%9}s;animation-duration:${9+(i%4)*2}s"></i>`).join('')}</div>`;if(cl.look==='vhs')ov+=`<div class="fvvhs" aria-hidden="true">▶ PLAY<span>SP</span></div><div class="fvtrack" aria-hidden="true"></div>`;
  const n=cl.l;const lb=n>90?'N1 '+(n-90):n>74?'N2 '+(n-74):n>50?'N3 · TC '+(n-50):(n>25?'N4 · ':'N5 · ')+'Bài '+n;
  return `<canvas class="tcv fscene" aria-hidden="true"></canvas>${ov}<div class="fcbar">${segs}</div>
  <div class="fttl"><em>${kd[1]} · ${kd[0]}</em><b class="jp">${esc(cl.t)}</b><span>${esc(cl.te)}<i lang="vi"> · ${esc(cl.tv)}</i></span>${mu?`<i class="fvmus">♪ ${esc(mu)}</i>`:''}</div>

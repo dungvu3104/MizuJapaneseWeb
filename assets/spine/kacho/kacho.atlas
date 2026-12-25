@@ -1,0 +1,76 @@
+kacho.png
+size: 1024,512
+filter: Linear,Linear
+pma: false
+hair_back
+bounds: 0,0,262,255
+head
+bounds: 264,0,277,235
+torso
+bounds: 543,0,177,234
+hair_front
+bounds: 722,0,260,154
+shin
+bounds: 0,257,170,85
+thigh
+bounds: 172,257,171,76
+upper_arm
+bounds: 345,257,156,70
+forearm
+bounds: 503,257,152,67
+eyes_surprised
+bounds: 657,257,122,53
+eyes_sad
+bounds: 781,257,124,50
+eyes_angry
+bounds: 0,344,124,50
+glasses
+bounds: 126,344,135,49
+eyes_sleepy
+bounds: 263,344,119,48
+eyes_open
+bounds: 384,344,116,45
+eyes_think
+bounds: 502,344,118,45
+mouth_surprised
+bounds: 622,344,25,31
+mouth_happy
+bounds: 649,344,45,24
+blush_soft
+bounds: 696,344,165,23
+blush_strong
+bounds: 0,396,165,23
+brows_angry
+bounds: 167,396,115,22
+mouth_sleepy
+bounds: 284,396,18,20
+brows_sad
+bounds: 304,396,114,19
+brows_embarrassed
+bounds: 420,396,114,18
+brows_thinking
+bounds: 536,396,112,18
+mouth_open
+bounds: 650,396,35,18
+eyes_happy
+bounds: 687,396,114,17
+eyes_closed
+bounds: 803,396,113,16
+mouth_closed
+bounds: 918,396,29,14
+mouth_angry
+bounds: 949,396,33,14
+mouth_sad
+bounds: 984,396,27,13
+mouth_thinking
+bounds: 0,421,24,13
+mouth_embarrassed
+bounds: 26,421,33,11
+brows_neu
+bounds: 61,421,112,10
+brows_happy
+bounds: 175,421,112,10
+brows_surprised
+bounds: 289,421,112,10
+brows_sleepy
+bounds: 403,421,112,10

@@ -1,0 +1,76 @@
+okasan.png
+size: 1024,512
+filter: Linear,Linear
+pma: false
+hair_back
+bounds: 0,0,262,304
+head
+bounds: 264,0,277,235
+torso
+bounds: 543,0,177,230
+hair_front
+bounds: 722,0,260,139
+skirt
+bounds: 0,306,205,102
+shin
+bounds: 207,306,170,85
+thigh
+bounds: 379,306,171,76
+upper_arm
+bounds: 552,306,156,70
+forearm
+bounds: 710,306,152,67
+eyes_surprised
+bounds: 864,306,140,57
+eyes_sad
+bounds: 0,410,132,52
+eyes_angry
+bounds: 134,410,132,52
+eyes_sleepy
+bounds: 268,410,122,51
+eyes_open
+bounds: 392,410,132,49
+eyes_think
+bounds: 526,410,132,49
+mouth_surprised
+bounds: 660,410,25,31
+mouth_happy
+bounds: 687,410,45,24
+blush_soft
+bounds: 734,410,165,23
+blush_strong
+bounds: 0,464,165,23
+brows_angry
+bounds: 167,464,115,22
+mouth_sleepy
+bounds: 284,464,18,20
+brows_sad
+bounds: 304,464,114,19
+brows_embarrassed
+bounds: 420,464,114,18
+brows_thinking
+bounds: 536,464,112,18
+mouth_open
+bounds: 650,464,35,18
+eyes_happy
+bounds: 687,464,114,17
+eyes_closed
+bounds: 803,464,113,16
+mouth_closed
+bounds: 918,464,29,14
+mouth_angry
+bounds: 949,464,33,14
+mouth_sad
+bounds: 984,464,27,13
+mouth_thinking
+bounds: 0,489,24,13
+mouth_embarrassed
+bounds: 26,489,33,11
+brows_neu
+bounds: 61,489,112,10
+brows_happy
+bounds: 175,489,112,10
+brows_surprised
+bounds: 289,489,112,10
+brows_sleepy
+bounds: 403,489,112,10

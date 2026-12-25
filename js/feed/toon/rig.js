@@ -97,7 +97,7 @@ TR.limb=function(g,x,y,a1,a2,l1,l2,w,col,hand,flip){/* upper arm + forearm from 
  if(hand){g.beginPath();g.arc(hx,hy,6.2,0,7);g.fillStyle=TR.SKIN;g.fill();g.lineWidth=2;g.strokeStyle=TR.out(TR.SKIN2);g.stroke()}
  return{hx,hy,ex,ey}};
 
-TR.Char.prototype.draw=function(g,t){if(this.cat)return this.drawCat(g,t);const p=this.p,S=this.sc;
+TR.Char.prototype.draw=function(g,t){if(typeof TSP!=="undefined"&&TSP.drawChar(this,g,t))return;if(this.cat)return this.drawCat(g,t);const p=this.p,S=this.sc;
  g.save();g.translate(p.x.v,this.y);g.scale(S,S);g.globalAlpha=this.alpha;
  /* soft contact shadow */
  g.save();g.globalAlpha=.22*this.alpha;g.fillStyle='#1a1030';g.beginPath();g.ellipse(0,2,40-p.hop.v*.25,8-p.hop.v*.05,0,0,7);g.fill();g.restore();

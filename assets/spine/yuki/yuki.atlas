@@ -1,0 +1,76 @@
+yuki.png
+size: 1024,1024
+filter: Linear,Linear
+pma: false
+hair_back
+bounds: 0,0,266,320
+head
+bounds: 268,0,277,235
+torso
+bounds: 547,0,177,230
+hair_front
+bounds: 726,0,264,194
+skirt
+bounds: 0,322,205,102
+shin
+bounds: 207,322,170,85
+thigh
+bounds: 379,322,171,76
+upper_arm
+bounds: 552,322,156,70
+forearm
+bounds: 710,322,152,67
+eyes_surprised
+bounds: 864,322,140,57
+eyes_sad
+bounds: 0,426,132,52
+eyes_angry
+bounds: 134,426,132,52
+eyes_sleepy
+bounds: 268,426,122,51
+eyes_open
+bounds: 392,426,132,49
+eyes_think
+bounds: 526,426,132,49
+mouth_surprised
+bounds: 660,426,25,31
+mouth_happy
+bounds: 687,426,45,24
+blush_soft
+bounds: 734,426,165,23
+blush_strong
+bounds: 0,480,165,23
+brows_angry
+bounds: 167,480,115,22
+mouth_sleepy
+bounds: 284,480,18,20
+brows_sad
+bounds: 304,480,114,19
+brows_embarrassed
+bounds: 420,480,114,18
+brows_thinking
+bounds: 536,480,112,18
+mouth_open
+bounds: 650,480,35,18
+eyes_happy
+bounds: 687,480,114,17
+eyes_closed
+bounds: 803,480,113,16
+mouth_closed
+bounds: 918,480,29,14
+mouth_angry
+bounds: 949,480,33,14
+mouth_sad
+bounds: 984,480,27,13
+mouth_thinking
+bounds: 0,505,24,13
+mouth_embarrassed
+bounds: 26,505,33,11
+brows_neu
+bounds: 61,505,112,10
+brows_happy
+bounds: 175,505,112,10
+brows_surprised
+bounds: 289,505,112,10
+brows_sleepy
+bounds: 403,505,112,10

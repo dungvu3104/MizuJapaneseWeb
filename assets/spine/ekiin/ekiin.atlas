@@ -1,0 +1,76 @@
+ekiin.png
+size: 1024,512
+filter: Linear,Linear
+pma: false
+hair_back
+bounds: 0,0,262,255
+head
+bounds: 264,0,277,235
+torso
+bounds: 543,0,177,234
+hair_front
+bounds: 722,0,260,154
+cap
+bounds: 0,257,290,132
+shin
+bounds: 292,257,170,85
+thigh
+bounds: 464,257,171,76
+upper_arm
+bounds: 637,257,156,70
+forearm
+bounds: 795,257,152,67
+eyes_surprised
+bounds: 0,391,122,53
+eyes_sad
+bounds: 124,391,124,50
+eyes_angry
+bounds: 250,391,124,50
+eyes_sleepy
+bounds: 376,391,119,48
+eyes_open
+bounds: 497,391,116,45
+eyes_think
+bounds: 615,391,118,45
+mouth_surprised
+bounds: 735,391,25,31
+mouth_happy
+bounds: 762,391,45,24
+blush_soft
+bounds: 809,391,165,23
+blush_strong
+bounds: 0,446,165,23
+brows_angry
+bounds: 167,446,115,22
+mouth_sleepy
+bounds: 284,446,18,20
+brows_sad
+bounds: 304,446,114,19
+brows_embarrassed
+bounds: 420,446,114,18
+brows_thinking
+bounds: 536,446,112,18
+mouth_open
+bounds: 650,446,35,18
+eyes_happy
+bounds: 687,446,114,17
+eyes_closed
+bounds: 803,446,113,16
+mouth_closed
+bounds: 918,446,29,14
+mouth_angry
+bounds: 949,446,33,14
+mouth_sad
+bounds: 984,446,27,13
+mouth_thinking
+bounds: 0,471,24,13
+mouth_embarrassed
+bounds: 26,471,33,11
+brows_neu
+bounds: 61,471,112,10
+brows_happy
+bounds: 175,471,112,10
+brows_surprised
+bounds: 289,471,112,10
+brows_sleepy
+bounds: 403,471,112,10

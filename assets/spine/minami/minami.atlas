@@ -1,0 +1,76 @@
+minami.png
+size: 1024,512
+filter: Linear,Linear
+pma: false
+hair_back
+bounds: 0,0,262,255
+head
+bounds: 264,0,277,235
+torso
+bounds: 543,0,177,234
+hair_front
+bounds: 722,0,260,139
+shin
+bounds: 0,257,170,85
+thigh
+bounds: 172,257,171,76
+pony
+bounds: 345,257,153,73
+upper_arm
+bounds: 500,257,156,70
+forearm
+bounds: 658,257,152,67
+eyes_surprised
+bounds: 812,257,140,57
+eyes_sad
+bounds: 0,344,132,52
+eyes_angry
+bounds: 134,344,132,52
+eyes_sleepy
+bounds: 268,344,122,51
+eyes_open
+bounds: 392,344,132,49
+eyes_think
+bounds: 526,344,132,49
+mouth_surprised
+bounds: 660,344,25,31
+mouth_happy
+bounds: 687,344,45,24
+blush_soft
+bounds: 734,344,165,23
+blush_strong
+bounds: 0,398,165,23
+brows_angry
+bounds: 167,398,115,22
+mouth_sleepy
+bounds: 284,398,18,20
+brows_sad
+bounds: 304,398,114,19
+brows_embarrassed
+bounds: 420,398,114,18
+brows_thinking
+bounds: 536,398,112,18
+mouth_open
+bounds: 650,398,35,18
+eyes_happy
+bounds: 687,398,114,17
+eyes_closed
+bounds: 803,398,113,16
+mouth_closed
+bounds: 918,398,29,14
+mouth_angry
+bounds: 949,398,33,14
+mouth_sad
+bounds: 984,398,27,13
+mouth_thinking
+bounds: 0,423,24,13
+mouth_embarrassed
+bounds: 26,423,33,11
+brows_neu
+bounds: 61,423,112,10
+brows_happy
+bounds: 175,423,112,10
+brows_surprised
+bounds: 289,423,112,10
+brows_sleepy
+bounds: 403,423,112,10
