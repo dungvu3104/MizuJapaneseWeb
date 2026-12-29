@@ -170,3 +170,10 @@ nav.tabs,.tabs{box-shadow:none!important;-webkit-backdrop-filter:none!important;
 .fttl em{background:#1c1b19!important;color:#fff!important;border:0!important;box-shadow:none!important}
 main button,main a.btn,main .btn,.pfav,.sxhead button{box-shadow:none!important}
 .tabs a.game:not(.on),nav.tabs a.game:not(.on){color:inherit!important}
+/* desktop top nav: the open tab is a quiet grey pill, not a blue one */
+@media(min-width:861px){
+ nav.tabs,.sxhead nav.tabs{background:transparent!important;border:0!important}
+ nav.tabs a.on,.tabs a.on{background:var(--cl-soft)!important;color:var(--cl-ink)!important;border-radius:var(--cl-r)!important}
+ nav.tabs a.on svg{color:var(--cl-ink)!important}
+ .sxind{display:none!important}
+}

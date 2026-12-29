@@ -5,7 +5,7 @@
       hidden chip, so the Feed keeps its own logic for each choice. */
 (function(){
  const ID='cleancss';
- function keepLast(){let l=document.getElementById(ID);if(!l){l=document.createElement('link');l.rel='stylesheet';l.id=ID;l.href='css/clean.css?v=3'}
+ function keepLast(){let l=document.getElementById(ID);if(!l){l=document.createElement('link');l.rel='stylesheet';l.id=ID;l.href='css/clean.css?v=4'}
   if(document.head.lastElementChild!==l)document.head.appendChild(l)}
  keepLast();
  new MutationObserver(()=>{const l=document.getElementById(ID);if(!l)return;let n=l.nextElementSibling;while(n&&!(n.tagName==='LINK'&&n.rel==='stylesheet')&&n.tagName!=='STYLE')n=n.nextElementSibling;if(n)keepLast()}).observe(document.head,{childList:true});
