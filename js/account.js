@@ -13,7 +13,8 @@
  const okEmail=s=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(String(s||'').trim());
  /* none: inside Claude (no sign-in there) · setup: Firebase settings not added yet
     wait: still connecting · in / out: signed in or not */
- function state(){if(inClaude())return 'none';if(typeof FB!=='object'||!FB.on)return 'setup';if(!FB.auth)return 'wait';return FB.user?'in':'out'}
+ const PREVIEW=/[?&]acpreview\b/.test(location.search);/* ?acpreview shows the sign-in screens before Firebase is set up, to check how they look */
+ function state(){if(inClaude())return 'none';if(PREVIEW&&!(typeof FB==='object'&&FB.auth))return 'out';if(typeof FB!=='object'||!FB.on)return 'setup';if(!FB.auth)return 'wait';return FB.user?'in':'out'}
  const hasPw=()=>typeof fbHasPw==='function'&&fbHasPw();
  const hasG=()=>typeof fbHasGoogle==='function'&&fbHasGoogle();
 
