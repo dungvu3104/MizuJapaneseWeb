@@ -144,7 +144,8 @@ current lesson. Set `level.lesson` to the last lesson they finished and write th
 grammar from lessons 1 to that lesson and mostly words from them (data/lessons.js lists each lesson's
 words). Keep sentences short and polite (です/ます). Each story may use one or two new words; put them in
 `learn.w` so they are taught. `learn.w` has 3-5 key words from the lines: `[word, reading, English,
-Vietnamese, Hán Việt in capitals or ""]`. `learn.g` is one grammar point used in the lines, with `l` = the
+Vietnamese, Hán Việt in capitals or "", lesson]`; the lesson number is only needed for grammar words
+that aren't in a lesson's word list (～まで 4, ～も 1, ～と 4, dates like 7日 5). `learn.g` is one grammar point used in the lines, with `l` = the
 Minna lesson that teaches it, preferring the newest lesson they've done; its `ex` is a sentence from the lines.
 Translations must say what the Japanese says (not the English article).
 

@@ -22,18 +22,20 @@ function nwRb(jp,rd){if(!jp)return '';const a=rd?nwAlign(jp,rd):null;if(!a)retur
 const nwJ=(p,cls)=>p&&p[0]?`<span class="jp ${cls||''}" lang="ja">${nwRb(p[0],p[1])}</span>`:'';
 /* fixed labels: [japanese, reading, english] */
 const NWT={today:['今日のニュース','きょうのニュース',"Today's news"],upd:['更新','こうしん','Updated'],swipe:['下のニュースを見ましょう','したのニュースをみましょう','Swipe up for the stories'],
- watch:['本物の映像','ほんもののえいぞう','Watch the real footage'],yt:['YouTubeで見ます','YouTubeでみます','Open on YouTube'],read:['記事を読みます','きじをよみます','Read the article'],job:['求人を見ます','きゅうじんをみます','See the job'],
+ watch:['ゲームの映像','ゲームのえいぞう','Watch the real footage'],yt:['YouTubeで見ます','YouTubeでみます','Open on YouTube'],read:['記事を読みます','きじをよみます','Read the article'],job:['求人を見ます','きゅうじんをみます','See the job'],
  tap:['絵をタップしてください','えをタップしてください','Tap the picture to hear Haru and Yuki'],end:['今日はここまでです','きょうはここまでです',"That's all for today"],top:['上に戻ります','うえにもどります','Back to the top'],
  words:['ことば','ことば','Words'],gram:['文法','ぶんぽう','Grammar'],feels:['体感','たいかん','Feels'],loading:['天気を読んでいます','てんきをよんでいます',"Loading today's weather"],
  role:['仕事','しごと','Role'],jpn:['日本語','にほんご','Japanese'],pay:['給料','きゅうりょう','Pay'],exp:['経験','けいけん','Experience'],
  visa:['ビザ','ビザ','Visa sponsor'],move:['日本へ','にほんへ','Move to Japan'],abroad:['海外からOK','かいがいからOK','Apply from abroad'],here:['今の場所','いまのばしょ','Use my location']};
 const nwL=(k,cls)=>{const t=NWT[k];return `<span class="nwlb ${cls||''}"><span class="jp" lang="ja">${nwRb(t[0],t[1])}</span><small>${esc(t[2])}</small></span>`};
 const NWWD=['日','月','火','水','木','金','土'],NWWR=['にち','げつ','か','すい','もく','きん','ど'];
+const NWMR=['','いちがつ','にがつ','さんがつ','しがつ','ごがつ','ろくがつ','しちがつ','はちがつ','くがつ','じゅうがつ','じゅういちがつ','じゅうにがつ'];
+const NWDR=['','ついたち','ふつか','みっか','よっか','いつか','むいか','なのか','ようか','ここのか','とおか','じゅういちにち','じゅうににち','じゅうさんにち','じゅうよっか','じゅうごにち','じゅうろくにち','じゅうしちにち','じゅうはちにち','じゅうくにち','はつか','にじゅういちにち','にじゅうににち','にじゅうさんにち','にじゅうよっか','にじゅうごにち','にじゅうろくにち','にじゅうしちにち','にじゅうはちにち','にじゅうくにち','さんじゅうにち','さんじゅういちにち'];
 /* the reader's level: their current Minna no Nihongo lesson (S.cur) and the lesson each word comes from (data/lessons.js) */
 let NWLX=null;function nwLx(){if(NWLX)return NWLX;NWLX=new Map();if(typeof F!=='object')return NWLX;const cl=w=>String(w||'').replace(/[～〜]/g,'').replace(/［.*?］|\[.*?\]/g,'').trim();
  for(const n of Object.keys(F).map(Number).sort((a,b)=>a-b)){const v=F[n]&&F[n].v;if(typeof v!=='string')continue;for(const ln of v.split('\n')){const [k,kj]=ln.split('|');for(const w of [cl(k),cl(kj)])if(w&&!NWLX.has(w))NWLX.set(w,n)}}return NWLX}
 const nwCur=()=>Math.max(1,(typeof S==='object'&&S.cur)||1);
-function nwWordLv(w){const lx=nwLx(),cl=x=>String(x||'').replace(/[～〜]/g,'').trim();const n=lx.get(cl(w[0]))||lx.get(cl(w[1]))||0,c=nwCur();
+function nwWordLv(w){const lx=nwLx(),cl=x=>String(x||'').replace(/[～〜]/g,'').trim();const n=lx.get(cl(w[0]))||lx.get(cl(w[1]))||+w[5]||0,c=nwCur();
  if(!n)return['new','NEW','Mới · ','New word'];if(n<c)return['ok','✓ '+n,'Đã học · ',LN(n)];if(n===c)return['now','★ '+n,'Đang học · ',LN(n)+', your lesson now'];return['soon','→ '+n,'Sắp học · ',LN(n)+', coming up']}
 function nwLearn(it){const L=it.learn;if(!L||!(L.w||[]).length&&!L.g)return'';const c=nwCur();
  const ws=(L.w||[]).map(w=>{const [cl,b,vi,en]=nwWordLv(w);return `<button class="nww ${cl}" data-nwsay="${esc(w[1]||w[0])}" title="${esc(en)}"><span class="nwwj jp" lang="ja">${nwRb(w[0],w[1])}</span><span class="nwwm">${esc(w[2]||'')}<span lang="vi"> · ${esc(w[3]||'')}</span>${w[4]?`<span class="rd-hv" lang="vi"> · ${esc(w[4])}</span>`:''}</span><i>${b}</i></button>`}).join('');
@@ -80,7 +82,7 @@ function nwVid(it,small){const yt=nwYtId(it.yt);if(!yt)return'';
  return `<div class="nwvid${small?' sm':''}" data-nwyt="${yt}" role="button" tabindex="0" aria-label="Play video: ${esc(it.vt||it.title)}"><img src="https://i.ytimg.com/vi/${yt}/hqdefault.jpg" alt="" loading="lazy"><span class="nwplay"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span></div>`}
 function nwTrailer(it){const yt=nwYtId(it.yt);if(!yt)return'';
  return `<div class="nwtr" data-nwtr>${nwVid(it,1)}<div class="nwtrt"><b>▶ ${nwL('watch','in')}</b><span>${esc(it.vt||'Official video')}</span><a href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener noreferrer">${nwL('yt','in')} ↗</a></div></div>`}
-function nwShow(it,c){return `<div class="nwshow" data-nwshow><canvas class="tcv" aria-hidden="true"></canvas><div class="nwlow"><b>MIZU NEWS</b><span style="background:${c[2]}">${esc(c[0])}</span></div><button class="nwpp" data-nwpp aria-label="Play the news"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div>`}
+function nwShow(it,c){return `<div class="nwshow" data-nwshow><canvas class="tcv" aria-hidden="true"></canvas><div class="nwlow"><b>MIZU NEWS</b><span style="background:${c[2]}">${esc(c[1])}</span></div><button class="nwpp" data-nwpp aria-label="Play the news"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div>`}
 function nwMedia(it,c){if(nwYtId(it.yt))return nwVid(it)+`<a class="nwyt" href="https://www.youtube.com/watch?v=${nwYtId(it.yt)}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>`;
  if(it.job){const j=it.job;return`<div class="nwjob" style="--nc:${c[2]}"><div class="nwjlogo">${esc((j.company||'?').slice(0,1))}</div><div><b>${esc(j.company||'')}</b><div>${esc(j.city||'')}</div></div><div class="nwjtags">${j.visa?`<span>${nwL('visa','in')}</span>`:''}${j.move?`<span>${nwL('move','in')}</span>`:''}${j.abroad?`<span>${nwL('abroad','in')}</span>`:''}</div></div>`}
  const img=nwUrl(it.img);if(img)return`<div class="nwimg"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('nwnoimg');this.remove()"><span>${esc(it.src||'')}</span></div>`;
@@ -95,7 +97,7 @@ function nwCard(it,i,n){const c=NWCAT[it.cat]||['News','ニュース','#888'];co
  ${talk?nwTrailer(it):''}
  <div class="nwfoot">${url?`<a class="nwread" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${nwL(j?'job':'read','in')} <small>· ${esc(it.src||'')}</small> ›</a>`:''}<span class="nwmut">${i+1} / ${n}</span></div></div></div>`}
 function nwTop(d){const its=d.items||[];const dd=new Date();const day=dd.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
- const jday=nwRb(`${dd.getMonth()+1}月${dd.getDate()}日（${NWWD[dd.getDay()]}）`,`${dd.getMonth()+1}がつ${dd.getDate()}にち（${NWWR[dd.getDay()]}）`);
+ const jday=nwRb(`${dd.getMonth()+1}月${dd.getDate()}日（${NWWD[dd.getDay()]}）`,`${NWMR[dd.getMonth()+1]}${NWDR[dd.getDate()]}（${NWWR[dd.getDay()]}）`);
  const counts=NWORD.map(k=>[k,its.filter(x=>x.cat===k).length]).filter(x=>x[1]);
  return `<div class="fc fc-n fc-nt" data-k=""><div class="nwin"><div class="nwday"><span class="jp" lang="ja"><ruby>今日<rt>きょう</rt></ruby></span> <span class="jp" lang="ja">${jday}</span><small class="nwdaye">${esc(day)}</small></div><div id="nwwx">${nwWxHtml(NW.wx)}</div>
  <div class="nwidx"><div class="nwidxh">${nwL('today')}<span class="nwmut">${d.level&&d.level.lesson?`${esc(LN(1))}–${d.level.lesson} · `:''}${d.date?`${nwDate(d.updated||d.date)}`:''}</span></div>${its.map((x,i)=>`<button class="nwir" data-nwgo="${i+1}" style="--nc:${(NWCAT[x.cat]||[0,0,'#888'])[2]}"><i></i><span>${x.ja&&x.ja.t?`${nwJ(x.ja.t)}<small>${esc(x.title)}</small>`:esc(x.title)}</span></button>`).join('')}
