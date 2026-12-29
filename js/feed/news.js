@@ -44,7 +44,7 @@ function nwVid(it,small){const yt=nwYtId(it.yt);if(!yt)return'';
  return `<div class="nwvid${small?' sm':''}" data-nwyt="${yt}" role="button" tabindex="0" aria-label="Play video: ${esc(it.vt||it.title)}"><img src="https://i.ytimg.com/vi/${yt}/hqdefault.jpg" alt="" loading="lazy"><span class="nwplay"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span></div>`}
 function nwTrailer(it){const yt=nwYtId(it.yt);if(!yt)return'';
  return `<div class="nwtr" data-nwtr>${nwVid(it,1)}<div class="nwtrt"><b>▶ Watch the real footage</b><span>${esc(it.vt||'Official video')}</span><a href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a></div></div>`}
-function nwShow(it,c){return `<div class="nwshow" data-nwshow><canvas class="tcv" aria-hidden="true"></canvas><div class="nwlow"><b>MIZU NEWS</b><span style="background:${c[2]}">${esc(c[0])}</span></div><div class="nwsub" aria-live="polite"></div><button class="nwpp" data-nwpp aria-label="Play the news"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div>`}
+function nwShow(it,c){return `<div class="nwshow" data-nwshow><canvas class="tcv" aria-hidden="true"></canvas><div class="nwlow"><b>MIZU NEWS</b><span style="background:${c[2]}">${esc(c[0])}</span></div><button class="nwpp" data-nwpp aria-label="Play the news"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button></div>`}
 function nwMedia(it,c){if(nwYtId(it.yt))return nwVid(it)+`<a class="nwyt" href="https://www.youtube.com/watch?v=${nwYtId(it.yt)}" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>`;
  if(it.job){const j=it.job;return`<div class="nwjob" style="--nc:${c[2]}"><div class="nwjlogo">${esc((j.company||'?').slice(0,1))}</div><div><b>${esc(j.company||'')}</b><div>${esc(j.city||'')}</div></div><div class="nwjtags">${j.visa?'<span>Visa sponsor</span>':''}${j.move?'<span>Move to Japan</span>':''}${j.abroad?'<span>Apply from abroad</span>':''}</div></div>`}
  const img=nwUrl(it.img);if(img)return`<div class="nwimg"><img src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('nwnoimg');this.remove()"><span>${esc(it.src||'')}</span></div>`;
@@ -53,7 +53,7 @@ function nwCard(it,i,n){const c=NWCAT[it.cat]||['News','ニュース','#888'];co
  const tags=j?`<div class="nwjtags in">${j.visa?'<span>Visa sponsor</span>':''}${j.move?'<span>Move to Japan</span>':''}${j.abroad?'<span>Apply from abroad</span>':''}</div>`:'';
  return `<div class="fc fc-n${talk?' fc-nv':''}" data-k="" data-nwi="${i}" style="--nc:${c[2]}"><div class="nwin">${talk?nwShow(it,c):nwMedia(it,c)}
  <div class="nwmeta"><span class="nwcat">${esc(c[0])} <i class="jp">${esc(c[1])}</i></span><span class="nwmut">${esc(it.src||'')} · ${nwDate(it.date)}</span></div>
- <h3 class="nwh">${esc(it.title)}</h3>${talk?'':`<p class="nwsum">${esc(it.sum)}</p>`}${talk&&j?`<div class="nwjco"><b>${esc(j.company||'')}</b> · ${esc(j.city||'')}${tags}</div>`:''}
+ ${talk?'<div class="nwsub" aria-live="polite"></div>':''}<h3 class="nwh">${esc(it.title)}</h3>${talk?'':`<p class="nwsum">${esc(it.sum)}</p>`}${talk&&j?`<div class="nwjco"><b>${esc(j.company||'')}</b> · ${esc(j.city||'')}${tags}</div>`:''}
  ${j?`<div class="nwjf">${j.role?`<div><b>Role</b>${esc(j.role)}</div>`:''}${j.jp?`<div><b>Japanese</b>${esc(j.jp)}</div>`:''}${j.pay?`<div><b>Pay</b>${esc(j.pay)}</div>`:''}${j.exp?`<div><b>Experience</b>${esc(j.exp)}</div>`:''}</div>`:''}
  ${talk?nwTrailer(it):''}
  <div class="nwfoot">${url?`<a class="nwread" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${j?'See the job on ':'Read on '}${esc(it.src||'the source')} ›</a>`:''}<span class="nwmut">${i+1} / ${n}</span></div></div></div>`}
@@ -94,7 +94,7 @@ const NWNAME={'ハル':'Haru','ユキ':'Yuki'};
 const NWPLACE={gacha:'cafe',steam:'bedroom',dev:'office',jobs:'station'};
 function nwTm(){const h=new Date().getHours();return h<6||h>=19?'night':h<10?'morning':h>=17?'sunset':'day'}
 function nwItem(card){const i=+card.dataset.nwi;return NW.data&&NW.data.items?NW.data.items[i]:null}
-function nwShot(st,who){const c=st.cam,sp=st.chars.find(x=>x.nm===who);if(!sp){c.tx=181;c.ty=262;c.tz=1.12;return}const hp=sp.headPos();c.tx=TW.lerp(181,hp.x,.55);c.ty=hp.y+18;c.tz=1.38}
+function nwShot(st,who){const c=st.cam,sp=st.chars.find(x=>x.nm===who);if(!sp){c.tx=181;c.ty=318;c.tz=1;return}const hp=sp.headPos();c.tx=TW.lerp(181,hp.x,.4);c.ty=hp.y+58;c.tz=1.16}
 function nwLoop(now){NWP.raf=0;if(!NWP.st||document.hidden)return;try{NWP.st.frame(now)}catch(e){console.error(e)}NWP.raf=requestAnimationFrame(nwLoop)}
 function nwRun(){if(!NWP.raf&&NWP.st&&!document.hidden)NWP.raf=requestAnimationFrame(nwLoop)}
 function nwT(f,ms){const c=NWP.card;NWP.tms.push(setTimeout(()=>{if(NWP.card===c&&!NWP.paused)f()},ms))}
@@ -102,7 +102,7 @@ function nwHalt(){if(!NWP.card)return;NWP.stop&&NWP.stop();NWP.stop=null;NWP.tms
  if(NWP.card){NWP.card.classList.remove('nwplaying','nwpaused');const sb=NWP.card.querySelector('.nwsub');if(sb)sb.innerHTML=''}NWP.card=null;NWP.st=null}
 function nwPlay(card,force){const it=nwItem(card);if(!it||!it.talk)return;nwHalt();if(typeof TOON!=='undefined')TOON.halt&&TOON.halt();if(typeof FMU!=='undefined')FMU.stop();
  const box=card.querySelector('[data-nwshow]');if(!box)return;const cl={sc:NWPLACE[it.cat]||'office',tm:nwTm(),c:['ハル','ユキ'],k:'n',ln:[]};
- let st;try{st=new TOON.Stage(box,cl)}catch(e){console.error(e);return}
+ let st;try{st=new TOON.Stage(box,cl)}catch(e){console.error(e);return}st.chars.forEach((c,k)=>{c.tx=k?232:130;c.facing=k?-.45:.45});
  Object.assign(NWP,{card,st,i:0,tms:[],paused:false,done:false});card.classList.add('nwplaying');card.classList.remove('nwdone');nwShot(st,null);nwRun();
  nwT(()=>nwLine(it),force?400:1100)}
 function nwLine(it){const {card,st}=NWP;if(!st)return;if(NWP.i>=it.talk.length)return nwFin(it);const i=NWP.i,[who,text]=it.talk[i];
@@ -120,7 +120,7 @@ function nwSpeak(it,i,who,text,show,end){let fin=false,tm=0,shown=false;const wo
  else{sh();tm=setTimeout(done,1200+words*330)}
  return()=>{fin=true;clearTimeout(tm);try{voStop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}}
 function nwFin(it){const {card,st}=NWP;for(const c of st.chars){c.talk=false;c.setEmo('happy');c.doAct('nod',st.t+Math.random()*.2)}nwShot(st,null);NWP.done=true;card.classList.add('nwdone');
- const sub=card.querySelector('.nwsub');nwT(()=>{if(sub)sub.innerHTML='';},1600);nwT(()=>{if(NWP.card===card){NWP.raf&&cancelAnimationFrame(NWP.raf);NWP.raf=0}},4000)}
+ const sub=card.querySelector('.nwsub');nwT(()=>{if(NWP.card===card){NWP.raf&&cancelAnimationFrame(NWP.raf);NWP.raf=0}},4000)}
 function nwPause(){if(!NWP.card||NWP.paused)return;NWP.paused=true;NWP.stop&&NWP.stop();NWP.tms.forEach(clearTimeout);NWP.tms=[];if(NWP.st)for(const c of NWP.st.chars)c.talk=false;NWP.card.classList.add('nwpaused')}
 function nwResume(){if(!NWP.card||!NWP.paused)return;NWP.paused=false;NWP.card.classList.remove('nwpaused');nwRun();const it=nwItem(NWP.card);if(it)nwLine(it)}
 addEventListener('resize',()=>{if(NWP.st)NWP.st.resize()});

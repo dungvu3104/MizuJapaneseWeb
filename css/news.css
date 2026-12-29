@@ -75,13 +75,13 @@
 .nwvid.sm .nwplay{width:38px;height:38px;margin:-19px 0 0 -19px}
 .nwvid.sm .nwplay svg{width:20px;height:20px;margin-left:3px}
 /* news hosts */
-.nwshow{aspect-ratio:16/11;background:#1b2030;cursor:pointer}
+.nwshow{aspect-ratio:4/3;background:#1b2030;cursor:pointer}
 .nwshow canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .nwlow{position:absolute;left:10px;top:10px;display:flex;gap:6px;align-items:center;z-index:2}
 .nwlow b{background:#e33b4c;color:#fff;font-size:11px;font-weight:900;letter-spacing:1px;padding:3px 8px;border-radius:6px;box-shadow:0 2px 6px rgba(0,0,0,.3)}
 .nwlow span{color:#fff;font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px}
-.nwsub{position:absolute;left:8px;right:8px;bottom:8px;z-index:2;font-size:14px;line-height:1.4;color:#fff;background:rgba(12,14,22,.78);border-radius:12px;padding:7px 10px;backdrop-filter:blur(4px)}
-.nwsub:empty{display:none}
+.nwsub{font-size:15px;line-height:1.45;color:#f2f4f8;background:#ffffff10;border:1px solid #ffffff1a;border-radius:12px;padding:8px 11px;min-height:3.2em}
+.nwsub:empty::before{content:'Tap the picture to hear Haru and Yuki';color:#a9b1c2;font-size:13px}
 .nwsub b{display:inline-block;background:var(--nc);border-radius:6px;padding:0 6px;margin-right:6px;font-size:12px}
 .nwpp{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(0,0,0,.5);border:2px solid #fff;color:#fff;display:flex;align-items:center;justify-content:center;z-index:3;cursor:pointer}
 .nwpp svg{width:30px;height:30px;margin-left:4px}
