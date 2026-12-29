@@ -69,3 +69,6 @@ body.nwv .fdtap{display:none}
 .nwjf b{display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.5px;color:#a9b1c2;margin-bottom:1px}
 .fc-nend .nwin{justify-content:center;min-height:100%}
 @media (min-height:760px){.nwh{font-size:23px}.nwsum{font-size:16px}}
+.nwyt{align-self:flex-end;margin-top:-4px;font-size:12px;font-weight:700;color:#cfd6e4;text-decoration:none;opacity:.85}
+.fc-n:not(.fc-nt) .nwin>:first-child{margin-top:auto}
+.fc-n:not(.fc-nt) .nwin>:last-child{margin-bottom:auto}
