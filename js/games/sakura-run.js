@@ -88,7 +88,8 @@ function gAnsPick(l){if(GM.state!=='play'||l<0||l>2)return;const g=curG();if(g==
 const GSTN=10;
 const GGOAL={run:k=>({n:8+2*k,u:'right answers',v:'câu đúng'}),fight:k=>({n:k<5?2:3,u:'opponents',v:'đối thủ',boss:1}),fps:k=>({n:6+2*k,u:'targets',v:'mục tiêu'}),td:k=>({n:100,u:'of the fortress broken',v:'thành quỷ bị phá',boss:1}),wiz:k=>({n:5+k,u:'yokai',v:'yêu quái',boss:1}),quiz:k=>({n:6+2*k,u:'right answers',v:'câu đúng'})};
 function gSt(g){S.gst=S.gst||{};const o=S.gst[g]=S.gst[g]||{u:1,s:{}};if(!o.s)o.s={};return o}
-function ownAll(){return !!(S.ownall&&typeof LANG!=='undefined'&&LANG.owner)}
+/* the signed-in owner gets every level and shop item, unless they switch it off in the owner panel */
+function ownAll(){return !!(typeof LANG!=='undefined'&&LANG.owner&&S.ownall!==false)}
 function gStgSel(g){const o=gSt(g),u=ownAll()?GSTN:o.u;return Math.max(1,Math.min(u,o.sel||o.u,GSTN))}
 function gLv0(){return 1+Math.floor(((GM.stg||1)-1)*.7)}
 function gProg(){const g=curG();if(!GM.goal)return 0;return g==='run'||g==='fps'?GM.correct:g==='fight'?GM.coinN:g==='td'?(TD.broke?100:TD.fmax?Math.min(99,Math.floor((1-TD.fHP/TD.fmax)*100)):0):g==='wiz'?WZ.kills:0}
