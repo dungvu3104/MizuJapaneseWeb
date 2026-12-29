@@ -1,0 +1,155 @@
+/* Mizu Japanese · Clean look (Dec 29)
+   Three rules, applied to the whole site:
+   1. A plain, document-like layout (think Notion or Stripe docs) with numbers that line up (tabular-nums).
+   2. 60-30-10 colour: about 90% neutral greys and paper whites, and exactly one accent colour.
+   3. No purple/pink gradients, no glows or soft coloured shadows, no decorative icons.
+   Loaded last (js/clean-ui.js keeps it at the end of <head>), so it sits on top of every older sheet.
+   Game scenes drawn on <canvas> and the Feed illustrations are artwork and are left alone. */
+
+/* ---------- 1. Tokens: neutrals + one accent ---------- */
+:root{
+ --cl-bg:light-dark(#fafaf9,#121212);
+ --cl-card:light-dark(#ffffff,#1a1a1a);
+ --cl-soft:light-dark(#f4f4f2,#222222);
+ --cl-line:light-dark(#e6e4e0,#2e2e2e);
+ --cl-line2:light-dark(#d4d1cb,#3c3c3c);
+ --cl-ink:light-dark(#1c1b19,#ecebe8);
+ --cl-mute:light-dark(#68645e,#a29f99);
+ --cl-acc:var(--sxacc,light-dark(#1f4e8c,#86acdf));
+ --cl-acc-ink:light-dark(#ffffff,#0f1115);
+ --cl-ok:light-dark(#2f6b3d,#7fbf8c);
+ --cl-bad:light-dark(#a33a2c,#e7907f);
+ --cl-r:8px;
+ /* map the older variables onto the new ones */
+ --bg:var(--cl-bg);--card:var(--cl-card);--panel:var(--cl-soft);--line:var(--cl-line);--ink:var(--cl-ink);--mute:var(--cl-mute);
+ --link:var(--cl-acc);--acc:var(--cl-acc);--accbg:var(--cl-acc);--sak:var(--cl-acc);--shu:var(--cl-ink);
+ --glass:var(--cl-card);--glass0:var(--cl-bg);--glassb:var(--cl-line);--grad:none;--sh:none;--olsh:transparent;
+ --sxcanvas:var(--cl-bg);--sxcard:var(--cl-card);--sxsoft:var(--cl-soft);--sxline:var(--cl-line);--sxink:var(--cl-ink);--sxmute:var(--cl-mute);
+ --sxsak:var(--cl-acc);--sxtint:color-mix(in srgb,var(--cl-acc) 8%,transparent);--sxsh:none;--sxshh:none;
+}
+html body{background:var(--cl-bg);color:var(--cl-ink);font-family:var(--uif);font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+html body *{text-shadow:none!important}
+input,select,textarea,button,time,td,th,.num,[class*=cnt],[class*=score],[class*=best],[class*=stat]{font-variant-numeric:tabular-nums}
+
+/* ---------- 3. No glows, blobs, gradients or shine on the page chrome ---------- */
+.sxbg i,.sxbg::before{display:none!important}
+.sxbg{background:var(--cl-bg)!important}
+.sxbar{background:var(--cl-acc)!important;box-shadow:none!important;height:2px;border-radius:0}
+.sxhead.sxs{background:color-mix(in srgb,var(--cl-bg) 94%,transparent)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important;border-bottom-color:var(--cl-line)!important}
+.sxbrand img{box-shadow:none!important;border-radius:8px}
+.sxeye::before,.sxeyeb::before{display:none!important}
+.sxeye,.sxeyeb{color:var(--cl-mute)!important;letter-spacing:.06em}
+.sxhero h1,.sxhero h1 span,h1,h1 small{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:var(--cl-ink)!important}
+h1{font-weight:700!important;letter-spacing:-.015em}
+h2,h3{background:none!important;-webkit-text-fill-color:currentColor!important;color:var(--cl-ink)!important;font-weight:700!important;letter-spacing:-.01em}
+.card::after,.paper,#wcard::before{display:none!important}
+.card,.li,.kc,.tasks li,main.wrap,#wcard,.sub,.hanko,.sxchip,.sxacct,.lwpick button,.spword,.tkcard{box-shadow:none!important;background-image:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.card,.li,.kc,.tasks li{border:1px solid var(--cl-line)!important;border-radius:var(--cl-r)!important;background:var(--cl-card)!important}
+.li:hover,.kc:hover,.card:hover{transform:none!important;box-shadow:none!important;border-color:var(--cl-line2)!important}
+.sxchip{border:1px solid var(--cl-line)!important;background:var(--cl-card)!important;border-radius:var(--cl-r)!important}
+
+/* buttons: neutral by default, the one accent only for the main action */
+.btn,.sxcta,.sxsign,select,.seg,.sxseg{box-shadow:none!important;background-image:none!important;border-radius:var(--cl-r)!important}
+.btn{background:var(--cl-card)!important;color:var(--cl-ink)!important;border:1px solid var(--cl-line2)!important}
+.btn:hover{background:var(--cl-soft)!important;transform:none!important;filter:none!important}
+.btn.pri,.btn.okb,.sxcta,.sxsign{background:var(--cl-acc)!important;color:var(--cl-acc-ink)!important;border:1px solid var(--cl-acc)!important}
+.btn.pri:hover,.btn.okb:hover,.sxcta:hover,.sxsign:hover{background:var(--cl-acc)!important;filter:brightness(1.08)!important;transform:none!important}
+.did{color:var(--cl-ok)!important}
+select{border:1px solid var(--cl-line2)!important;background-color:var(--cl-card)!important;color:var(--cl-ink)!important}
+.tabs a.on,.seg button.on,.sxseg button.on,.chip.on,.pill.red,.gn,.promo,.gplay{background:var(--cl-acc)!important;background-image:none!important;color:var(--cl-acc-ink)!important;box-shadow:none!important}
+.sxseg button.on{background:var(--cl-card)!important;color:var(--cl-ink)!important;border:1px solid var(--cl-line2)}
+nav.tabs,.tabs{box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--cl-card)!important;border-color:var(--cl-line)!important}
+.sxind{box-shadow:none!important;background:var(--cl-soft)!important}
+.sxav{background:var(--cl-soft)!important;color:var(--cl-ink)!important;box-shadow:none!important}
+:focus-visible{outline:2px solid var(--cl-acc)!important;outline-offset:2px;box-shadow:none}
+
+/* JLPT level tags: one quiet style instead of five colours */
+.tag.N5,.tag.N4,.tag.N3,.tag.N2,.tag.N1{background:var(--cl-soft)!important;color:var(--cl-ink)!important;border:1px solid var(--cl-line)}
+.N5g,.N4g,.N3g,.N2g,.N1g{--lg:var(--cl-ink)}
+.lvl::before,.li .num{color:var(--cl-mute)!important;background:none!important}
+.mean{color:var(--cl-ink)!important}
+
+/* motion: no bouncing, shining or popping */
+.sxpulse,.pop{animation:none!important}
+
+/* boot screen */
+#boot .bt i{background:var(--cl-acc)!important}
+
+/* ---------- Game library: a plain list, the same shape for every game ---------- */
+.glgrid{grid-template-columns:1fr!important;gap:0!important;border:1px solid var(--cl-line);border-radius:var(--cl-r);background:var(--cl-card);overflow:hidden}
+@media(min-width:861px){.glgrid{grid-template-columns:1fr 1fr!important}.glgrid .glc:nth-child(odd){border-right:1px solid var(--cl-line)!important}}
+.glgrid .glc{animation:none!important}
+.glc{display:grid!important;grid-template-columns:52px minmax(0,1fr);grid-template-areas:"art tx" "art d" "art ft";column-gap:14px;row-gap:4px;padding:16px!important;border:0!important;border-bottom:1px solid var(--cl-line)!important;border-radius:0!important;background:var(--cl-card)!important;box-shadow:none!important;transform:none!important;transition:background-color .15s}
+.glc:hover{background:var(--cl-soft)!important;box-shadow:none!important;transform:none!important}
+.glc:active{transform:none!important}
+.glc:focus-visible{outline:2px solid var(--cl-acc)!important;outline-offset:-2px}
+.glart{grid-area:art;width:52px!important;height:52px!important;border-radius:var(--cl-r)!important;background:var(--cl-soft)!important;border:1px solid var(--cl-line);color:var(--cl-ink)!important;font:400 26px/1 var(--jpf)!important;align-self:start}
+.glart::after{display:none!important}
+.glc:hover .glart .jp{transform:none!important}
+.gltx{grid-area:tx}
+.gltx b{font-size:16px!important;font-weight:650}
+.gltx small{font-size:13px!important}
+.gltag{background:none!important;border:0!important;padding:0!important;color:var(--cl-mute)!important;font-weight:600!important;font-size:11px!important;text-transform:uppercase;letter-spacing:.06em}
+.gld{grid-area:d;font-size:14px!important}
+.glft{grid-area:ft;margin-top:6px!important}
+.glbest{font-weight:500!important;font-size:13px!important}
+.glgo{background:none!important;color:var(--cl-acc)!important;padding:0!important;border-radius:0!important;font-weight:650!important}
+.glgo::after{content:" \2192"}
+.glc:hover .glgo{transform:none!important;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- Game screens: one plain panel style for menus, prompts and answer cards ---------- */
+.gstage{--jink:#1c1b19;--jpap:#ffffff;--jwood:#d4d1cb;--jgold:rgba(255,255,255,.18);--jnight:#151515;--jred:var(--cl-acc)}
+.gstage{background:#1d1d1b!important;box-shadow:none!important}
+.gstage[data-g]{background:#1d1d1b!important}
+/* menus and end screens: a dark sheet, content starts at the top so nothing is cut off */
+.gstage .gover,.gover{background:rgba(18,18,17,.93)!important;background-image:none!important;color:#f2f1ee!important;justify-content:flex-start!important}
+.gover>:first-child{margin-top:auto}
+.gover>:last-child{margin-bottom:auto}
+.gstage .gover h3,.gover h3{color:#fff!important;font-family:var(--uif)!important;font-weight:700!important;letter-spacing:-.01em}
+.gstage .gover h3 small,.gover h3 small{color:#bdbab4!important;font-family:var(--jpf)!important;font-weight:400!important}
+.gstage .gover>p,.gover p{color:#d6d3ce!important}
+.gstage .gpick button,.gstage .gmodes button,.gmodes button,.gpick button,.gstage .gpick .gpgd{background:#262624!important;color:#f2f1ee!important;border:1px solid #3d3d3a!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gpick button.on,.gstage .gmodes button.on,.gmodes button.on,.gpick button.on{background:#f2f1ee!important;color:#1c1b19!important;border-color:#f2f1ee!important;box-shadow:none!important}
+.gstage .gpick button.on::before,.gstage .gmodes button.on::before,.gstage .gcard.hot::before{display:none!important}
+.gstage .gpick button:disabled,.gpick button:disabled{background:#1f1f1d!important;color:#77746e!important;border-color:#2e2e2b!important}
+.gstage .gplay,.gplay{background:var(--cl-acc)!important;color:#fff!important;border:0!important;border-radius:var(--cl-r)!important;box-shadow:none!important;font-family:var(--uif)!important;font-weight:650!important;letter-spacing:0!important;animation:none!important}
+.gstage .gstat div,.gstat div{background:#262624!important;border:1px solid #3d3d3a!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gstat b,.gstat b{color:#fff!important}
+.gstage .gstat span{color:#bdbab4!important}
+.gstage .glink,.glink{background:transparent!important;color:#f2f1ee!important;border:1px solid #3d3d3a!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gload,.gload{background:#262624!important;border:1px solid #3d3d3a!important;box-shadow:none!important}
+/* top bar during play */
+.gstage .gtop>span,.gtop>span,.gstage .gbtn,.gbtn,.gstage .ghpn,.ghpn,.gstage .gtoast,.gtoast,.gring span{background:rgba(24,24,23,.86)!important;color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gsc small{color:#d6d3ce!important}
+.gstage #ghearts,#ghearts{color:#e5484d!important}
+.gstage .ghpb,.gstage .gsp{border-color:rgba(255,255,255,.25)!important;background:rgba(24,24,23,.8)!important}
+.gstage .ghpb i,.ghpb i,.gsp i{background:var(--cl-acc)!important;background-image:none!important;box-shadow:none!important}
+/* question and answers: white paper cards with a hairline border */
+.gstage .gprompt,.gprompt{background:#fff!important;color:#1c1b19!important;border:1px solid #d4d1cb!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gprompt small,.gstage .gprompt span{color:#68645e!important}
+.gstage .gprompt.good{background:#eef6ef!important;border-color:#2f6b3d!important}
+.gstage .gprompt.bad{background:#fbeeec!important;border-color:#a33a2c!important}
+.gstage .gcard,.gcard{background:#fff!important;color:#1c1b19!important;border:1px solid #d4d1cb!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gcard span{color:#68645e!important}
+.gstage .gcard.hot{background:#fff!important;border:2px solid var(--cl-acc)!important;box-shadow:none!important}
+.gstage .gcard.right{background:#eef6ef!important;border:2px solid #2f6b3d!important;box-shadow:none!important}
+.gstage .gcard.wrong{background:#fbeeec!important;border:2px solid #a33a2c!important;box-shadow:none!important}
+.gstage .greveal,.greveal{background:#fff!important;color:#1c1b19!important;border:1px solid #d4d1cb!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .greveal span{color:#68645e!important}
+.gstage .greveal em{color:var(--cl-acc)!important}
+.gstage .gmiss li{background:#fff!important;color:#1c1b19!important;border:1px solid #d4d1cb!important;border-radius:var(--cl-r)!important}
+/* the effects layer: keep the plain right/wrong feedback, drop the confetti, bursts, flares and shine */
+.gfx-burst,.gfx-flare,.gfx-ring,.gfx-confetti,.gfx-fall,[class^=gfx-spark],.gflash{display:none!important}
+.gx::before,.gx::after{background-image:none!important}
+
+/* ---------- Feed: neutral controls on top of the illustrations ---------- */
+#v-feed .fdchips,.fdchips{background:none!important;background-image:none!important}
+#v-feed .fdchip,.fdchip{background:rgba(24,24,23,.78)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22)!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+#v-feed .fdchip.on,.fdchip.on{background:#fff!important;color:#1c1b19!important;border-color:#fff!important}
+.fdsel{flex:none;appearance:none;-webkit-appearance:none;font:600 14px/1.2 var(--uif);height:34px;padding:0 30px 0 12px!important;border-radius:var(--cl-r)!important;border:1px solid rgba(255,255,255,.28)!important;background:rgba(24,24,23,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 10px center!important;color:#fff!important;cursor:pointer;max-width:60vw}
+.fdsel option{color:#1c1b19;background:#fff}
+#fdcnt{box-shadow:none!important;background:rgba(24,24,23,.78)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22);border-radius:var(--cl-r)!important}
+#fdcnt svg path{fill:currentColor!important}
+#fdcnt i{display:none!important}
+.fca .fdb,.fdb{box-shadow:none!important}
+.fdchip[hidden]{display:none!important}
