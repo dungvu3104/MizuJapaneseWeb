@@ -1,140 +1,384 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026-12-29T16:30:00+07:00",
-  "items": [
-    {
-      "cat": "gacha",
-      "title": "NIKKE starts the New Year with Dorothy: Goddess",
-      "sum": "A new SSR, Dorothy: Goddess, can be recruited from January 1 until January 22. The New Year story event \"Fairy Tale's End\" opens on December 31, and mail rewards from December 28 to January 3 add up to at least 35 free pulls.",
-      "date": "2026-12-28",
-      "src": "Inven Global",
-      "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-      "yt": "HtpVpGi-nxk",
-      "vt": "FAIRY TALE'S END PV · GODDESS OF VICTORY: NIKKE"
-    },
-    {
-      "cat": "gacha",
-      "title": "Kafka joins Zenless Zone Zero on January 1",
-      "sum": "Kafka arrives as a new S-Rank agent from January 1 to January 21, with an Alice rerun until January 12. Logging in on 7 days by January 12 gives 1,600 Polychromes.",
-      "date": "2026-12-28",
-      "src": "Inven Global",
-      "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-      "yt": "ZcnzP7AUke4",
-      "vt": "Kafka Character Demo · Zenless Zone Zero"
-    },
-    {
-      "cat": "gacha",
-      "title": "Wuthering Waves: Anna's banner runs until January 14",
-      "sum": "The new 5-star Anna shares the current convene with Aemeath and Mornye until January 14. The Cyberpunk: Edgerunners crossover reruns, Lucy and Rebecca, stay until February 1.",
-      "date": "2026-12-28",
-      "src": "Inven Global",
-      "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-      "yt": "Q5Liq-FO2JY",
-      "vt": "Resonator Showcase · Anna · Wuthering Waves"
-    },
-    {
-      "cat": "gacha",
-      "title": "Honkai: Star Rail 4.8 gives a free 5-star Astra Yao",
-      "sum": "Version 4.8 brings the Zenless Zone Zero crossover, with Ellen and Astra Yao playable. Players who log in during the event get the limited 5-star Astra Yao for free, and the crossover warps run until February 1.",
-      "date": "2026-12-28",
-      "src": "Inven Global",
-      "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-      "yt": "OzbfCoIYG-I",
-      "vt": "Version 4.8 Trailer · Honkai: Star Rail"
-    },
-    {
-      "cat": "steam",
-      "title": "StarRupture passes 1 million copies on Steam",
-      "sum": "Creepy Jar, the Polish studio behind Green Hell, says its base-building survival game has sold over 1 million copies in Early Access, with more than $16.7 million in gross Steam revenue. The full 1.0 release is now planned for the second half of 2027.",
-      "date": "2026-12-28",
-      "src": "Outsider Gaming",
-      "url": "https://outsidergaming.com/starrupture-1-million-sales/",
-      "yt": "ZQywin8d2U8",
-      "vt": "StarRupture · Early Access Launch Trailer"
-    },
-    {
-      "cat": "steam",
-      "title": "Elden Ring is back at No. 1 on Steam",
-      "sum": "Winter Sale discounts pushed Elden Ring to the top of Steam's weekly paid chart for the week ending December 22. Baldur's Gate 3, Cyberpunk 2077, Helldivers 2 and Red Dead Redemption 2 also came back into the top 10.",
-      "date": "2026-12-23",
-      "src": "OtakuKart",
-      "url": "https://otakukart.com/elden-ring-reclaims-no-1-spot-on-steam-weekly-top-sellers-chart-during-winter-sale/",
-      "yt": "qqiC88f9ogU",
-      "vt": "ELDEN RING · Official Launch Trailer"
-    },
-    {
-      "cat": "steam",
-      "title": "New strategy game Defilade debuts at No. 2",
-      "sum": "Defilade, a real-time strategy game that came out in Early Access on December 15, went straight to second place on Steam's weekly paid chart, behind only Elden Ring.",
-      "date": "2026-12-23",
-      "src": "OtakuKart",
-      "url": "https://otakukart.com/elden-ring-reclaims-no-1-spot-on-steam-weekly-top-sellers-chart-during-winter-sale/",
-      "yt": "6vlQUZA251I",
-      "vt": "Defilade · Early Access Launch"
-    },
-    {
-      "cat": "steam",
-      "title": "Steam Winter Sale ends on January 4",
-      "sum": "The sale started on December 17 and ends on January 4 at 10 AM Pacific time, which is January 5 at 1 AM in Vietnam.",
-      "date": "2026-12-18",
-      "src": "Tech Insider",
-      "url": "https://tech-insider.org/steam-winter-sale-2026-ends-jan-4-steam-awards-vote-jan-2/"
-    },
-    {
-      "cat": "dev",
-      "title": "GameMaker cuts staff after going free",
-      "sum": "Right after saying GameMaker will be free for commercial use, the company laid off several people and says it will go on with a smaller core team. It did not say how many people lost their jobs.",
-      "date": "2026-12-19",
-      "src": "GameFromScratch",
-      "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
-      "yt": "LFXWj0uFbac",
-      "vt": "Is GameMaker in Trouble? · Gamefromscratch"
-    },
-    {
-      "cat": "dev",
-      "title": "2026 in games: GTA 6, layoffs and BioWare's closure",
-      "sum": "GTA 6 launched and won Game of the Year at The Game Awards. Xbox cut 3,200 jobs, EA was bought in a $55 billion deal, and BioWare was shut down. Sony also plans to stop making discs for new PlayStation games from January 2028.",
-      "date": "2026-12-25",
-      "src": "80.lv",
-      "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift",
-      "yt": "_yl5ELcmugI",
-      "vt": "Grand Theft Auto VI: Out Now · Rockstar Games"
-    },
-    {
-      "cat": "jobs",
-      "title": "Wizcorp is hiring an Unreal Engine game programmer",
-      "sum": "The Tokyo game studio takes applications from abroad and lists relocation to Japan. Overseas applicants need about 7 years of software work, including 6 with Unreal Engine and console games.",
-      "date": "2026-12-23",
-      "src": "TokyoDev",
-      "url": "https://www.tokyodev.com/companies/wizcorp/jobs/unreal-engine-game-programmer",
-      "job": {"company": "Wizcorp", "city": "Tokyo", "role": "Unreal Engine Game Programmer", "jp": "Conversational, JLPT N3+", "pay": "¥4.8M to ¥7.92M a year", "exp": "7+ years from abroad", "abroad": true, "move": true}
-    },
-    {
-      "cat": "jobs",
-      "title": "Wizcorp also needs a game server programmer",
-      "sum": "A second Wizcorp role builds the servers behind its games. It is open to people abroad who will move to Japan, and asks for conversational Japanese and business English.",
-      "date": "2026-12-23",
-      "src": "TokyoDev",
-      "url": "https://www.tokyodev.com/companies/wizcorp/jobs/game-server-programmer",
-      "job": {"company": "Wizcorp", "city": "Tokyo", "role": "Game Server Programmer", "jp": "Conversational, JLPT N3+", "pay": "¥4.8M to ¥7.2M a year", "abroad": true, "move": true}
-    },
-    {
-      "cat": "jobs",
-      "title": "Money Forward hires senior engineers from abroad",
-      "sum": "The Tokyo fintech company sponsors visas and helps with the move to Japan for its Cloud Accounting team. No Japanese is needed, and the team works mostly in Ruby, with one office day a week.",
-      "date": "2026-12-10",
-      "src": "Japan Dev",
-      "url": "https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb",
-      "job": {"company": "Money Forward", "city": "Tokyo", "role": "Senior Software Engineer", "jp": "Not needed", "pay": "¥9M to ¥12M a year", "exp": "About 5+ years", "visa": true, "abroad": true, "move": true}
-    },
-    {
-      "cat": "jobs",
-      "title": "Rakuten: DevOps engineer with visa support",
-      "sum": "Rakuten's data platform team in Tokyo sponsors visas and supports relocation. The listing says Japanese isn't required, but the interview checks business Japanese at about JLPT N2.",
-      "date": "2026-11-20",
-      "src": "Japan Dev",
-      "url": "https://japan-dev.com/jobs/rakuten/rakuten-group-inc-rakuten-groupdevops-engineer--data-platform-department-dpd-6pdux9",
-      "job": {"company": "Rakuten", "city": "Tokyo", "role": "DevOps Engineer, Data Platform", "jp": "Interview checks about N2", "pay": "¥5.6M to ¥7.5M a year", "visa": true, "abroad": true, "move": true}
-    }
-  ]
+ "date": "2026-12-29",
+ "updated": "2026-12-29T16:30:00+07:00",
+ "items": [
+  {
+   "id": "2026-12-29-01",
+   "cat": "gacha",
+   "title": "NIKKE starts the New Year with Dorothy: Goddess",
+   "sum": "A new SSR, Dorothy: Goddess, can be recruited from January 1 until January 22. The New Year story event \"Fairy Tale's End\" opens on December 31, and mail rewards from December 28 to January 3 add up to at least 35 free pulls.",
+   "date": "2026-12-28",
+   "src": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
+   "yt": "HtpVpGi-nxk",
+   "vt": "FAIRY TALE'S END PV · GODDESS OF VICTORY: NIKKE",
+   "talk": [
+    [
+     "ユキ",
+     "Big New Year news for NIKKE players! A brand new SSR, Dorothy: Goddess, arrives on January first."
+    ],
+    [
+     "ハル",
+     "And you can pull for her until January twenty-second. The New Year story, Fairy Tale's End, opens on December thirty-first."
+    ],
+    [
+     "ユキ",
+     "Plus, mail rewards add up to at least thirty-five free pulls. Don't forget to log in!"
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-02",
+   "cat": "gacha",
+   "title": "Kafka joins Zenless Zone Zero on January 1",
+   "sum": "Kafka arrives as a new S-Rank agent from January 1 to January 21, with an Alice rerun until January 12. Logging in on 7 days by January 12 gives 1,600 Polychromes.",
+   "date": "2026-12-28",
+   "src": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
+   "yt": "ZcnzP7AUke4",
+   "vt": "Kafka Character Demo · Zenless Zone Zero",
+   "talk": [
+    [
+     "ハル",
+     "Kafka is coming to Zenless Zone Zero! She's a new S-Rank agent from January first to the twenty-first."
+    ],
+    [
+     "ユキ",
+     "Alice is back too, until January twelfth. And if you log in on seven days, you get sixteen hundred Polychromes."
+    ],
+    [
+     "ハル",
+     "Free currency for logging in? I'm in."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-03",
+   "cat": "gacha",
+   "title": "Wuthering Waves: Anna's banner runs until January 14",
+   "sum": "The new 5-star Anna shares the current convene with Aemeath and Mornye until January 14. The Cyberpunk: Edgerunners crossover reruns, Lucy and Rebecca, stay until February 1.",
+   "date": "2026-12-28",
+   "src": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
+   "yt": "Q5Liq-FO2JY",
+   "vt": "Resonator Showcase · Anna · Wuthering Waves",
+   "talk": [
+    [
+     "ユキ",
+     "In Wuthering Waves, the new five-star Anna has her banner until January fourteenth."
+    ],
+    [
+     "ハル",
+     "She shares it with Aemeath and Mornye. And the Cyberpunk Edgerunners reruns, Lucy and Rebecca, stay until February first."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-04",
+   "cat": "gacha",
+   "title": "Honkai: Star Rail 4.8 gives a free 5-star Astra Yao",
+   "sum": "Version 4.8 brings the Zenless Zone Zero crossover, with Ellen and Astra Yao playable. Players who log in during the event get the limited 5-star Astra Yao for free, and the crossover warps run until February 1.",
+   "date": "2026-12-28",
+   "src": "Inven Global",
+   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
+   "yt": "OzbfCoIYG-I",
+   "vt": "Version 4.8 Trailer · Honkai: Star Rail",
+   "talk": [
+    [
+     "ハル",
+     "Honkai Star Rail version four point eight brings the Zenless Zone Zero crossover!"
+    ],
+    [
+     "ユキ",
+     "Ellen and Astra Yao are playable, and here's the best part: if you log in during the event, Astra Yao is free."
+    ],
+    [
+     "ハル",
+     "A free limited five-star. The crossover warps run until February first."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-05",
+   "cat": "steam",
+   "title": "StarRupture passes 1 million copies on Steam",
+   "sum": "Creepy Jar, the Polish studio behind Green Hell, says its base-building survival game has sold over 1 million copies in Early Access, with more than $16.7 million in gross Steam revenue. The full 1.0 release is now planned for the second half of 2027.",
+   "date": "2026-12-28",
+   "src": "Outsider Gaming",
+   "url": "https://outsidergaming.com/starrupture-1-million-sales/",
+   "yt": "ZQywin8d2U8",
+   "vt": "StarRupture · Early Access Launch Trailer",
+   "talk": [
+    [
+     "ユキ",
+     "StarRupture just passed one million copies on Steam, and it's still in Early Access."
+    ],
+    [
+     "ハル",
+     "Creepy Jar, the studio behind Green Hell, says that's more than sixteen point seven million dollars in gross sales."
+    ],
+    [
+     "ユキ",
+     "The full one point oh release is now planned for the second half of twenty twenty-seven."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-06",
+   "cat": "steam",
+   "title": "Elden Ring is back at No. 1 on Steam",
+   "sum": "Winter Sale discounts pushed Elden Ring to the top of Steam's weekly paid chart for the week ending December 22. Baldur's Gate 3, Cyberpunk 2077, Helldivers 2 and Red Dead Redemption 2 also came back into the top 10.",
+   "date": "2026-12-23",
+   "src": "OtakuKart",
+   "url": "https://otakukart.com/elden-ring-reclaims-no-1-spot-on-steam-weekly-top-sellers-chart-during-winter-sale/",
+   "yt": "qqiC88f9ogU",
+   "vt": "ELDEN RING · Official Launch Trailer",
+   "talk": [
+    [
+     "ハル",
+     "Elden Ring is number one on Steam again! Winter Sale discounts pushed it back to the top of the weekly chart."
+    ],
+    [
+     "ユキ",
+     "Baldur's Gate 3, Cyberpunk 2077, Helldivers 2 and Red Dead Redemption 2 are back in the top ten too."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-07",
+   "cat": "steam",
+   "title": "New strategy game Defilade debuts at No. 2",
+   "sum": "Defilade, a real-time strategy game that came out in Early Access on December 15, went straight to second place on Steam's weekly paid chart, behind only Elden Ring.",
+   "date": "2026-12-23",
+   "src": "OtakuKart",
+   "url": "https://otakukart.com/elden-ring-reclaims-no-1-spot-on-steam-weekly-top-sellers-chart-during-winter-sale/",
+   "yt": "6vlQUZA251I",
+   "vt": "Defilade · Early Access Launch",
+   "talk": [
+    [
+     "ユキ",
+     "A brand new game went straight to number two on Steam. It's Defilade, a real-time strategy game."
+    ],
+    [
+     "ハル",
+     "It came out in Early Access on December fifteenth, and only Elden Ring sold more that week."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-08",
+   "cat": "steam",
+   "title": "Steam Winter Sale ends on January 4",
+   "sum": "The sale started on December 17 and ends on January 4 at 10 AM Pacific time, which is January 5 at 1 AM in Vietnam.",
+   "date": "2026-12-18",
+   "src": "Tech Insider",
+   "url": "https://tech-insider.org/steam-winter-sale-2026-ends-jan-4-steam-awards-vote-jan-2/",
+   "talk": [
+    [
+     "ハル",
+     "Quick reminder: the Steam Winter Sale is ending soon."
+    ],
+    [
+     "ユキ",
+     "It ends on January fourth at ten AM Pacific time. In Vietnam, that's January fifth at one in the morning."
+    ],
+    [
+     "ハル",
+     "So check your wishlist before then!"
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-09",
+   "cat": "dev",
+   "title": "GameMaker cuts staff after going free",
+   "sum": "Right after saying GameMaker will be free for commercial use, the company laid off several people and says it will go on with a smaller core team. It did not say how many people lost their jobs.",
+   "date": "2026-12-19",
+   "src": "GameFromScratch",
+   "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
+   "yt": "LFXWj0uFbac",
+   "vt": "Is GameMaker in Trouble? · Gamefromscratch",
+   "talk": [
+    [
+     "ユキ",
+     "Sad news from the game engine world. GameMaker has laid off several people."
+    ],
+    [
+     "ハル",
+     "It happened right after they said GameMaker will be free for commercial use. The company will go on with a smaller core team."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-10",
+   "cat": "dev",
+   "title": "2026 in games: GTA 6, layoffs and BioWare's closure",
+   "sum": "GTA 6 launched and won Game of the Year at The Game Awards. Xbox cut 3,200 jobs, EA was bought in a $55 billion deal, and BioWare was shut down. Sony also plans to stop making discs for new PlayStation games from January 2028.",
+   "date": "2026-12-25",
+   "src": "80.lv",
+   "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift",
+   "yt": "_yl5ELcmugI",
+   "vt": "Grand Theft Auto VI: Out Now · Rockstar Games",
+   "talk": [
+    [
+     "ハル",
+     "Let's look back at twenty twenty-six. GTA 6 finally launched and won Game of the Year."
+    ],
+    [
+     "ユキ",
+     "But it was a hard year too. Xbox cut thirty-two hundred jobs, EA was sold in a fifty-five billion dollar deal, and BioWare was shut down."
+    ],
+    [
+     "ハル",
+     "And Sony plans to stop making discs for new PlayStation games from January twenty twenty-eight."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-11",
+   "cat": "jobs",
+   "title": "Wizcorp is hiring an Unreal Engine game programmer",
+   "sum": "The Tokyo game studio takes applications from abroad and lists relocation to Japan. Overseas applicants need about 7 years of software work, including 6 with Unreal Engine and console games.",
+   "date": "2026-12-23",
+   "src": "TokyoDev",
+   "url": "https://www.tokyodev.com/companies/wizcorp/jobs/unreal-engine-game-programmer",
+   "job": {
+    "company": "Wizcorp",
+    "city": "Tokyo",
+    "role": "Unreal Engine Game Programmer",
+    "jp": "Conversational, JLPT N3+",
+    "pay": "¥4.8M to ¥7.92M a year",
+    "exp": "7+ years from abroad",
+    "abroad": true,
+    "move": true
+   },
+   "talk": [
+    [
+     "ユキ",
+     "Jobs in Japan! Wizcorp, a game studio in Tokyo, is looking for an Unreal Engine game programmer."
+    ],
+    [
+     "ハル",
+     "They take applications from abroad and help you move to Japan. You'll need conversational Japanese, about N3."
+    ],
+    [
+     "ユキ",
+     "Pay is four point eight to about eight million yen a year. From abroad, they ask for around seven years of experience."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-12",
+   "cat": "jobs",
+   "title": "Wizcorp also needs a game server programmer",
+   "sum": "A second Wizcorp role builds the servers behind its games. It is open to people abroad who will move to Japan, and asks for conversational Japanese and business English.",
+   "date": "2026-12-23",
+   "src": "TokyoDev",
+   "url": "https://www.tokyodev.com/companies/wizcorp/jobs/game-server-programmer",
+   "job": {
+    "company": "Wizcorp",
+    "city": "Tokyo",
+    "role": "Game Server Programmer",
+    "jp": "Conversational, JLPT N3+",
+    "pay": "¥4.8M to ¥7.2M a year",
+    "abroad": true,
+    "move": true
+   },
+   "talk": [
+    [
+     "ハル",
+     "Wizcorp has a second job open: game server programmer."
+    ],
+    [
+     "ユキ",
+     "It's also open to people abroad who will move to Japan, with conversational Japanese and business English."
+    ],
+    [
+     "ハル",
+     "The pay is four point eight to seven point two million yen a year."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-13",
+   "cat": "jobs",
+   "title": "Money Forward hires senior engineers from abroad",
+   "sum": "The Tokyo fintech company sponsors visas and helps with the move to Japan for its Cloud Accounting team. No Japanese is needed, and the team works mostly in Ruby, with one office day a week.",
+   "date": "2026-12-10",
+   "src": "Japan Dev",
+   "url": "https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb",
+   "job": {
+    "company": "Money Forward",
+    "city": "Tokyo",
+    "role": "Senior Software Engineer",
+    "jp": "Not needed",
+    "pay": "¥9M to ¥12M a year",
+    "exp": "About 5+ years",
+    "visa": true,
+    "abroad": true,
+    "move": true
+   },
+   "talk": [
+    [
+     "ユキ",
+     "Money Forward, a fintech company in Tokyo, is hiring senior engineers from abroad."
+    ],
+    [
+     "ハル",
+     "They sponsor visas and help you move. No Japanese needed! The team works mostly in Ruby."
+    ],
+    [
+     "ユキ",
+     "Pay is nine to twelve million yen a year, for about five years of experience."
+    ]
+   ],
+   "vo": 1
+  },
+  {
+   "id": "2026-12-29-14",
+   "cat": "jobs",
+   "title": "Rakuten: DevOps engineer with visa support",
+   "sum": "Rakuten's data platform team in Tokyo sponsors visas and supports relocation. The listing says Japanese isn't required, but the interview checks business Japanese at about JLPT N2.",
+   "date": "2026-11-20",
+   "src": "Japan Dev",
+   "url": "https://japan-dev.com/jobs/rakuten/rakuten-group-inc-rakuten-groupdevops-engineer--data-platform-department-dpd-6pdux9",
+   "job": {
+    "company": "Rakuten",
+    "city": "Tokyo",
+    "role": "DevOps Engineer, Data Platform",
+    "jp": "Interview checks about N2",
+    "pay": "¥5.6M to ¥7.5M a year",
+    "visa": true,
+    "abroad": true,
+    "move": true
+   },
+   "talk": [
+    [
+     "ハル",
+     "Rakuten's data team in Tokyo needs a DevOps engineer, with visa and moving support."
+    ],
+    [
+     "ユキ",
+     "The listing says Japanese isn't required, but the interview checks business Japanese, about N2."
+    ],
+    [
+     "ハル",
+     "So keep studying, everyone! Pay is five point six to seven point five million yen."
+    ]
+   ],
+   "vo": 1
+  }
+ ]
 }
