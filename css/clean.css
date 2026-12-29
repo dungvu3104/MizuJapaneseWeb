@@ -168,3 +168,5 @@ nav.tabs,.tabs{box-shadow:none!important;-webkit-backdrop-filter:none!important;
 .sxseg button,.sxseg button.on{box-shadow:none!important}
 #boot .bl{box-shadow:none!important;border-radius:12px!important;background:var(--cl-acc)!important}
 .fttl em{background:#1c1b19!important;color:#fff!important;border:0!important;box-shadow:none!important}
+main button,main a.btn,main .btn,.pfav,.sxhead button{box-shadow:none!important}
+.tabs a.game:not(.on),nav.tabs a.game:not(.on){color:inherit!important}
