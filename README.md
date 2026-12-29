@@ -109,7 +109,7 @@ Stories come from `data/news.json`, so a daily job only needs to replace that on
     {"id": "YYYY-MM-DD-NN", "cat": "gacha|steam|dev|jobs", "title": "...",
      "sum": "2-3 sentences in your own words",
      "date": "YYYY-MM-DD", "src": "Site name", "url": "https://article",
-     "talk": [["ユキ", "English line"], ["ハル", "English line"]],
+     "talk": [["ユキ", "日本語の文", "にほんごのぶん", "English translation"], ["ハル", "...", "...", "..."]],
      "yt": "11-char YouTube id from the publisher's own channel (optional)",
      "vt": "short video label (optional)",
      "img": "https://official image (optional, used when there is no yt)",
@@ -123,14 +123,24 @@ Cards are sorted gacha → steam → dev → jobs; `job` is only for `cat: "jobs
 standard youtube.com embeds, nothing is re-hosted.
 
 **Hosts and voices.** Each story with `talk` gets a stage where Haru (ハル) and Yuki (ユキ) talk
-through it: 2-3 short spoken lines in plain English, numbers written as words. After writing
-news.json, generate the voices (needs ffmpeg; the first run downloads about 350 MB of model files):
+through it in Japanese: 2-3 short lines each, polite and easy (about JLPT N4-N3), with game names
+in katakana. Every line is `[speaker, japanese, reading, english]`. The reading is the same line
+with every kanji and number part written in hiragana and everything else copied exactly (it
+becomes the furigana and is what gets spoken), e.g. `"1月1日に登場します。"` →
+`"いちがつついたちにとうじょうします。"`. Avoid a number or kanji run followed by a particle that also
+starts its reading (write `12月31日から`, not `12月31日に`), or the furigana splits in the wrong place.
+
+Voices come from Kokoro's Japanese voices (needs ffmpeg; Debian's system pip can't build unidic-lite,
+so use a venv; the first run downloads about 350 MB of model files):
 
 ```
-python3 -m pip install kokoro-onnx soundfile
-python3 tools/news-voice.py
+python3 -m venv ~/.cache/mizu-voice
+~/.cache/mizu-voice/bin/pip install -U pip setuptools wheel
+~/.cache/mizu-voice/bin/pip install "misaki[ja]" kokoro-onnx soundfile
+~/.cache/mizu-voice/bin/python tools/news-voice.py
 ```
 
-It writes `audio/news/<id>/NN.mp3`, deletes folders for stories no longer in the file and sets
-`"vo": 1` on voiced stories. Commit `data/news.json` and `audio/news` together. A story without
-`vo` falls back to the browser's own voice.
+It stops if a reading doesn't fit its line (fix the line and run it again; `--check` only checks),
+writes `audio/news/<id>/jNN.mp3`, deletes folders for stories no longer in the file and sets
+`"vo": "j"` on voiced stories. Commit `data/news.json` and `audio/news` together. A story without
+`vo` falls back to the browser's own Japanese voice.

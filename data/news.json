@@ -15,18 +15,24 @@
    "talk": [
     [
      "ユキ",
-     "Big New Year news for NIKKE players! A brand new SSR, Dorothy: Goddess, arrives on January first."
+     "ニケのお正月ニュースです！新しいSSR「ドロシー・ゴッデス」が、1月1日に登場します。",
+     "ニケのおしょうがつニュースです！あたらしいSSR「ドロシー・ゴッデス」が、いちがつついたちにとうじょうします。",
+     "New Year news from NIKKE! The new SSR, Dorothy: Goddess, arrives on January 1."
     ],
     [
      "ハル",
-     "And you can pull for her until January twenty-second. The New Year story, Fairy Tale's End, opens on December thirty-first."
+     "1月22日まで引けますよ。お正月のストーリー「フェアリーテイルズ・エンド」は、12月31日から始まります。",
+     "いちがつにじゅうににちまでひけますよ。おしょうがつのストーリー「フェアリーテイルズ・エンド」は、じゅうにがつさんじゅういちにちからはじまります。",
+     "You can pull for her until January 22. The New Year story, Fairy Tale's End, starts on December 31."
     ],
     [
      "ユキ",
-     "Plus, mail rewards add up to at least thirty-five free pulls. Don't forget to log in!"
+     "メールのプレゼントで、無料ガチャが35回分以上もらえます。ログインを忘れないでね！",
+     "メールのプレゼントで、むりょうガチャがさんじゅうごかいぶんいじょうもらえます。ログインをわすれないでね！",
+     "Mail gifts add up to at least 35 free pulls. Don't forget to log in!"
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-02",
@@ -41,18 +47,24 @@
    "talk": [
     [
      "ハル",
-     "Kafka is coming to Zenless Zone Zero! She's a new S-Rank agent from January first to the twenty-first."
+     "ゼンレスゾーンゼロに、カフカが来ます！1月1日から21日まで、新しいSランクのエージェントです。",
+     "ゼンレスゾーンゼロに、カフカがきます！いちがつついたちからにじゅういちにちまで、あたらしいSランクのエージェントです。",
+     "Kafka is coming to Zenless Zone Zero! She's a new S-Rank agent from January 1 to 21."
     ],
     [
      "ユキ",
-     "Alice is back too, until January twelfth. And if you log in on seven days, you get sixteen hundred Polychromes."
+     "アリスの復刻も1月12日までです。それまでに7日間ログインすると、ポリクロームが1600個もらえます。",
+     "アリスのふっこくもいちがつじゅうににちまでです。それまでになのかかんログインすると、ポリクロームがせんろっぴゃっこもらえます。",
+     "Alice's rerun also lasts until January 12. Log in on 7 days by then and you get 1,600 Polychromes."
     ],
     [
      "ハル",
-     "Free currency for logging in? I'm in."
+     "ログインだけで無料？それはうれしいですね。",
+     "ログインだけでむりょう？それはうれしいですね。",
+     "Free just for logging in? That's great."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-03",
@@ -67,14 +79,18 @@
    "talk": [
     [
      "ユキ",
-     "In Wuthering Waves, the new five-star Anna has her banner until January fourteenth."
+     "鳴潮では、新しい星5のアンナのガチャが、1月14日まで開催中です。",
+     "めいちょうでは、あたらしいほしごのアンナのガチャが、いちがつじゅうよっかまでかいさいちゅうです。",
+     "In Wuthering Waves, the new 5-star Anna's banner runs until January 14."
     ],
     [
      "ハル",
-     "She shares it with Aemeath and Mornye. And the Cyberpunk Edgerunners reruns, Lucy and Rebecca, stay until February first."
+     "エイメスとモーニエと一緒のガチャです。サイバーパンクのコラボ、ルーシーとレベッカの復刻は、2月1日までですよ。",
+     "エイメスとモーニエといっしょのガチャです。サイバーパンクのコラボ、ルーシーとレベッカのふっこくは、にがつついたちまでですよ。",
+     "It's shared with Aemeath and Mornye. The Cyberpunk collab reruns, Lucy and Rebecca, last until February 1."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-04",
@@ -89,18 +105,24 @@
    "talk": [
     [
      "ハル",
-     "Honkai Star Rail version four point eight brings the Zenless Zone Zero crossover!"
+     "崩壊：スターレイルのバージョン4.8では、ゼンレスゾーンゼロとのコラボが始まります！",
+     "ほうかい：スターレイルのバージョンよん.はちでは、ゼンレスゾーンゼロとのコラボがはじまります！",
+     "Honkai: Star Rail version 4.8 starts a crossover with Zenless Zone Zero!"
     ],
     [
      "ユキ",
-     "Ellen and Astra Yao are playable, and here's the best part: if you log in during the event, Astra Yao is free."
+     "エレンとアストラ・ヤオが使えます。しかも、イベント中にログインすると、アストラ・ヤオが無料でもらえます！",
+     "エレンとアストラ・ヤオがつかえます。しかも、イベントちゅうにログインすると、アストラ・ヤオがむりょうでもらえます！",
+     "You can play as Ellen and Astra Yao. And if you log in during the event, you get Astra Yao for free!"
     ],
     [
      "ハル",
-     "A free limited five-star. The crossover warps run until February first."
+     "限定の星5が無料なんて、すごいですね。コラボのガチャは2月1日までです。",
+     "げんていのほしごがむりょうなんて、すごいですね。コラボのガチャはにがつついたちまでです。",
+     "A free limited 5-star, amazing. The crossover banners run until February 1."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-05",
@@ -115,18 +137,24 @@
    "talk": [
     [
      "ユキ",
-     "StarRupture just passed one million copies on Steam, and it's still in Early Access."
+     "スターラプチャーが、スチームで100万本を突破しました。まだ早期アクセス中なんですよ。",
+     "スターラプチャーが、スチームでひゃくまんぼんをとっぱしました。まだそうきアクセスちゅうなんですよ。",
+     "StarRupture has passed 1 million copies on Steam. And it's still in Early Access."
     ],
     [
      "ハル",
-     "Creepy Jar, the studio behind Green Hell, says that's more than sixteen point seven million dollars in gross sales."
+     "作ったのは「グリーンヘル」のクリーピージャーです。売り上げは1670万ドル以上だそうです。",
+     "つくったのは「グリーンヘル」のクリーピージャーです。うりあげはせんろっぴゃくななじゅうまんドルいじょうだそうです。",
+     "It's made by Creepy Jar, the studio behind Green Hell. They say sales are over 16.7 million dollars."
     ],
     [
      "ユキ",
-     "The full one point oh release is now planned for the second half of twenty twenty-seven."
+     "正式版の1.0は、2027年の後半に出る予定です。",
+     "せいしきばんのいち.ぜろは、にせんにじゅうななねんのこうはんにでるよていです。",
+     "The full 1.0 release is planned for the second half of 2027."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-06",
@@ -141,14 +169,18 @@
    "talk": [
     [
      "ハル",
-     "Elden Ring is number one on Steam again! Winter Sale discounts pushed it back to the top of the weekly chart."
+     "エルデンリングが、またスチームで1位になりました！ウィンターセールの割引のおかげです。",
+     "エルデンリングが、またスチームでいちいになりました！ウィンターセールのわりびきのおかげです。",
+     "Elden Ring is No. 1 on Steam again! It's thanks to the Winter Sale discounts."
     ],
     [
      "ユキ",
-     "Baldur's Gate 3, Cyberpunk 2077, Helldivers 2 and Red Dead Redemption 2 are back in the top ten too."
+     "バルダーズ・ゲート3やサイバーパンク2077も、またトップ10に入りました。",
+     "バルダーズ・ゲートすりーやサイバーパンクにーぜろななななも、またトップてんにはいりました。",
+     "Baldur's Gate 3 and Cyberpunk 2077 are back in the top 10 too."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-07",
@@ -163,14 +195,18 @@
    "talk": [
     [
      "ユキ",
-     "A brand new game went straight to number two on Steam. It's Defilade, a real-time strategy game."
+     "新作がいきなりスチームで2位に入りました！リアルタイムストラテジーの「ディファイレード」です。",
+     "しんさくがいきなりスチームでにいにはいりました！リアルタイムストラテジーの「ディファイレード」です。",
+     "A brand-new game went straight to No. 2 on Steam! It's Defilade, a real-time strategy game."
     ],
     [
      "ハル",
-     "It came out in Early Access on December fifteenth, and only Elden Ring sold more that week."
+     "12月15日から早期アクセスで出たばかりです。その週、これより売れたのはエルデンリングだけでした。",
+     "じゅうにがつじゅうごにちからそうきアクセスででたばかりです。そのしゅう、これよりうれたのはエルデンリングだけでした。",
+     "It only came out in Early Access on December 15. That week, only Elden Ring sold more."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-08",
@@ -183,18 +219,24 @@
    "talk": [
     [
      "ハル",
-     "Quick reminder: the Steam Winter Sale is ending soon."
+     "お知らせです。スチームのウィンターセールが、もうすぐ終わります。",
+     "おしらせです。スチームのウィンターセールが、もうすぐおわります。",
+     "A quick reminder: the Steam Winter Sale ends soon."
     ],
     [
      "ユキ",
-     "It ends on January fourth at ten AM Pacific time. In Vietnam, that's January fifth at one in the morning."
+     "アメリカ西部の時間で1月4日の午前10時、ベトナムでは1月5日の午前1時に終わります。",
+     "アメリカせいぶのじかんでいちがつよっかのごぜんじゅうじ、ベトナムではいちがついつかのごぜんいちじにおわります。",
+     "It ends on January 4 at 10 AM Pacific time. In Vietnam, that's January 5 at 1 AM."
     ],
     [
      "ハル",
-     "So check your wishlist before then!"
+     "ほしいものリストを、今のうちにチェックしてくださいね！",
+     "ほしいものリストを、いまのうちにチェックしてくださいね！",
+     "Check your wishlist while you still can!"
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-09",
@@ -209,14 +251,18 @@
    "talk": [
     [
      "ユキ",
+     "ゲームエンジンの悲しいニュースです。ゲームメーカーで、何人かがレイオフされました。",
+     "ゲームエンジンのかなしいニュースです。ゲームメーカーで、なんにんかがレイオフされました。",
      "Sad news from the game engine world. GameMaker has laid off several people."
     ],
     [
      "ハル",
-     "It happened right after they said GameMaker will be free for commercial use. The company will go on with a smaller core team."
+     "商用でも無料で使えると発表した、すぐ後のことです。これからは小さいチームで続けるそうです。",
+     "しょうようでもむりょうでつかえるとはっぴょうした、すぐあとのことです。これからはちいさいチームでつづけるそうです。",
+     "It came right after they said GameMaker is free even for commercial use. They'll go on with a smaller team."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-10",
@@ -231,18 +277,24 @@
    "talk": [
     [
      "ハル",
-     "Let's look back at twenty twenty-six. GTA 6 finally launched and won Game of the Year."
+     "2026年をふり返りましょう。GTA6がついに発売されて、ゲーム・オブ・ザ・イヤーを取りました。",
+     "にせんにじゅうろくねんをふりかえりましょう。GTAシックスがついにはつばいされて、ゲーム・オブ・ザ・イヤーをとりました。",
+     "Let's look back at 2026. GTA 6 finally came out and won Game of the Year."
     ],
     [
      "ユキ",
-     "But it was a hard year too. Xbox cut thirty-two hundred jobs, EA was sold in a fifty-five billion dollar deal, and BioWare was shut down."
+     "でも、大変な年でもありました。エックスボックスは3200人の仕事をなくして、EAは550億ドルで買われ、バイオウェアは閉鎖されました。",
+     "でも、たいへんなとしでもありました。エックスボックスはさんぜんにひゃくにんのしごとをなくして、EAはごひゃくごじゅうおくドルでかわれ、バイオウェアはへいさされました。",
+     "But it was a hard year too. Xbox cut 3,200 jobs, EA was bought for 55 billion dollars, and BioWare was shut down."
     ],
     [
      "ハル",
-     "And Sony plans to stop making discs for new PlayStation games from January twenty twenty-eight."
+     "それから、ソニーは2028年1月から、新しいプレイステーションのゲームのディスクを作らない予定です。",
+     "それから、ソニーはにせんにじゅうはちねんいちがつから、あたらしいプレイステーションのゲームのディスクをつくらないよていです。",
+     "And Sony plans to stop making discs for new PlayStation games from January 2028."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-11",
@@ -265,18 +317,24 @@
    "talk": [
     [
      "ユキ",
-     "Jobs in Japan! Wizcorp, a game studio in Tokyo, is looking for an Unreal Engine game programmer."
+     "日本の仕事です！東京のゲーム会社ウィズコープが、アンリアルエンジンのプログラマーを探しています。",
+     "にほんのしごとです！とうきょうのゲームがいしゃウィズコープが、アンリアルエンジンのプログラマーをさがしています。",
+     "Jobs in Japan! Wizcorp, a game studio in Tokyo, is looking for an Unreal Engine programmer."
     ],
     [
      "ハル",
-     "They take applications from abroad and help you move to Japan. You'll need conversational Japanese, about N3."
+     "海外からも応募できて、日本への引っ越しも手伝ってくれます。日本語は日常会話くらい、N3レベルです。",
+     "かいがいからもおうぼできて、にほんへのひっこしもてつだってくれます。にほんごはにちじょうかいわくらい、Nさんレベルです。",
+     "You can apply from abroad, and they help you move to Japan. You need everyday Japanese, about N3."
     ],
     [
      "ユキ",
-     "Pay is four point eight to about eight million yen a year. From abroad, they ask for around seven years of experience."
+     "給料は年480万円から792万円です。海外からの人は、7年くらいの経験が必要です。",
+     "きゅうりょうはねんよんひゃくはちじゅうまんえんからななひゃくきゅうじゅうにまんえんです。かいがいからのひとは、ななねんくらいのけいけんがひつようです。",
+     "Pay is 4.8 to 7.92 million yen a year. From abroad, they want about 7 years of experience."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-12",
@@ -298,18 +356,24 @@
    "talk": [
     [
      "ハル",
-     "Wizcorp has a second job open: game server programmer."
+     "ウィズコープは、ゲームサーバーのプログラマーも募集しています。",
+     "ウィズコープは、ゲームサーバーのプログラマーもぼしゅうしています。",
+     "Wizcorp is also hiring a game server programmer."
     ],
     [
      "ユキ",
-     "It's also open to people abroad who will move to Japan, with conversational Japanese and business English."
+     "こちらも海外から日本に来られる人がOKです。日常会話の日本語と、ビジネス英語が必要です。",
+     "こちらもかいがいからにほんにこられるひとがOKです。にちじょうかいわのにほんごと、ビジネスえいごがひつようです。",
+     "This one is also open to people abroad who can move to Japan. You need everyday Japanese and business English."
     ],
     [
      "ハル",
-     "The pay is four point eight to seven point two million yen a year."
+     "給料は年480万円から720万円です。",
+     "きゅうりょうはねんよんひゃくはちじゅうまんえんからななひゃくにじゅうまんえんです。",
+     "Pay is 4.8 to 7.2 million yen a year."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-13",
@@ -333,18 +397,24 @@
    "talk": [
     [
      "ユキ",
+     "東京のフィンテック企業マネーフォワードが、海外からシニアエンジニアを募集しています。",
+     "とうきょうのフィンテックきぎょうマネーフォワードが、かいがいからシニアエンジニアをぼしゅうしています。",
      "Money Forward, a fintech company in Tokyo, is hiring senior engineers from abroad."
     ],
     [
      "ハル",
-     "They sponsor visas and help you move. No Japanese needed! The team works mostly in Ruby."
+     "ビザも引っ越しもサポートしてくれます。日本語は必要ありません！チームは主にルビーを使っています。",
+     "ビザもひっこしもサポートしてくれます。にほんごはひつようありません！チームはおもにルビーをつかっています。",
+     "They support visas and the move. No Japanese needed! The team mostly uses Ruby."
     ],
     [
      "ユキ",
-     "Pay is nine to twelve million yen a year, for about five years of experience."
+     "給料は年900万円から1200万円で、5年くらいの経験が必要です。",
+     "きゅうりょうはねんきゅうひゃくまんえんからせんにひゃくまんえんで、ごねんくらいのけいけんがひつようです。",
+     "Pay is 9 to 12 million yen a year, for about 5 years of experience."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   },
   {
    "id": "2026-12-29-14",
@@ -367,18 +437,24 @@
    "talk": [
     [
      "ハル",
-     "Rakuten's data team in Tokyo needs a DevOps engineer, with visa and moving support."
+     "楽天の東京のデータチームが、デブオプスエンジニアを探しています。ビザと引っ越しのサポートもあります。",
+     "らくてんのとうきょうのデータチームが、デブオプスエンジニアをさがしています。ビザとひっこしのサポートもあります。",
+     "Rakuten's data team in Tokyo is looking for a DevOps engineer, with visa and moving support."
     ],
     [
      "ユキ",
-     "The listing says Japanese isn't required, but the interview checks business Japanese, about N2."
+     "日本語は必要ないと書いてありますが、面接ではN2くらいのビジネス日本語をチェックします。",
+     "にほんごはひつようないとかいてありますが、めんせつではNにくらいのビジネスにほんごをチェックします。",
+     "The listing says Japanese isn't required, but the interview checks business Japanese at about N2."
     ],
     [
      "ハル",
-     "So keep studying, everyone! Pay is five point six to seven point five million yen."
+     "だから、日本語の勉強をがんばりましょう！給料は年560万円から750万円です。",
+     "だから、にほんごのべんきょうをがんばりましょう！きゅうりょうはねんごひゃくろくじゅうまんえんからななひゃくごじゅうまんえんです。",
+     "So keep studying Japanese, everyone! Pay is 5.6 to 7.5 million yen a year."
     ]
    ],
-   "vo": 1
+   "vo": "j"
   }
  ]
 }

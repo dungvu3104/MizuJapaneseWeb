@@ -105,17 +105,19 @@ function nwPlay(card,force){const it=nwItem(card);if(!it||!it.talk)return;nwHalt
  let st;try{st=new TOON.Stage(box,cl)}catch(e){console.error(e);return}st.chars.forEach((c,k)=>{c.tx=k?232:130;c.facing=k?-.45:.45});
  Object.assign(NWP,{card,st,i:0,tms:[],paused:false,done:false});card.classList.add('nwplaying');card.classList.remove('nwdone');nwShot(st,null);nwRun();
  nwT(()=>nwLine(it),force?400:1100)}
-function nwLine(it){const {card,st}=NWP;if(!st)return;if(NWP.i>=it.talk.length)return nwFin(it);const i=NWP.i,[who,text]=it.talk[i];
- const sp=st.chars.find(c=>c.nm===who);for(const c of st.chars){c.talk=false;c.setEmo(c===sp?(/!|\?/.test(text)?'happy':'neu'):'neu')}
+function nwTl(l){const ja=l.length>=4;return{who:l[0],jp:ja?l[1]:'',rd:ja?l[2]:'',en:ja?l[3]:l[1],say:ja?l[1]:l[1],ja}}
+function nwRb(jp,rd){try{if(rd&&typeof tkRuby==='function')return tkRuby(jp,rd)}catch(e){}return esc(jp)}
+function nwLine(it){const {card,st}=NWP;if(!st)return;if(NWP.i>=it.talk.length)return nwFin(it);const i=NWP.i,L=nwTl(it.talk[i]),who=L.who;
+ const sp=st.chars.find(c=>c.nm===who);for(const c of st.chars){c.talk=false;c.setEmo(c===sp?(/[!?！？]/.test(L.say)?'happy':'neu'):'neu')}
  if(sp&&i===0)sp.doAct('wave',st.t);nwShot(st,i%3===2?null:who);
- const sub=card.querySelector('.nwsub');const show=()=>{if(sp)sp.talk=true;st.anyTalk=true;if(sub)sub.innerHTML=`<b>${esc(NWNAME[who]||who)}</b>${esc(text)}`};
+ const sub=card.querySelector('.nwsub');const show=()=>{if(sp)sp.talk=true;st.anyTalk=true;if(sub)sub.innerHTML=`<b>${esc(NWNAME[who]||who)}</b>${L.ja?`<span class="nwj jp" lang="ja">${nwRb(L.jp,L.rd)}</span><span class="nwe">${esc(L.en)}</span>`:esc(L.en)}`};
  const end=()=>{if(sp)sp.talk=false;st.anyTalk=false;nwT(()=>{NWP.i++;nwLine(it)},450)};
- NWP.stop=nwSpeak(it,i,who,text,show,end)}
-function nwSpeak(it,i,who,text,show,end){let fin=false,tm=0,shown=false;const words=text.split(/\s+/).length;
+ NWP.stop=nwSpeak(it,i,who,L,show,end)}
+function nwSpeak(it,i,who,L,show,end){let fin=false,tm=0,shown=false;const text=L.say,words=L.ja?Math.ceil(text.length/4):text.split(/\s+/).length;
  const done=()=>{if(fin)return;fin=true;clearTimeout(tm);end()};const sh=()=>{if(!shown){shown=true;show()}};
- const tts=()=>{sh();try{if(!window.speechSynthesis)throw 0;const u=new SpeechSynthesisUtterance(text);u.lang='en-US';const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang));const want=who==='ハル'?/male|daniel|alex|fred|david|guy/i:/female|samantha|karen|victoria|zira|aria|jenny/i;u.voice=vs.find(v=>want.test(v.name))||vs[0]||null;u.rate=1.02;u.onend=()=>{clearTimeout(tm);tm=setTimeout(done,150)};speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
- const on=typeof fdVo!=='function'||fdVo();
- if(on&&it.vo&&typeof voPlay==='function'){tm=setTimeout(done,15000+words*500);voPlay(`../news/${it.id}/${String(i+1).padStart(2,'0')}`,()=>{clearTimeout(tm);tm=setTimeout(done,150)},()=>{if(fin)return;clearTimeout(tm);tm=setTimeout(done,1500+words*380);tts()},sh)}
+ const tts=()=>{sh();try{if(!window.speechSynthesis)throw 0;const u=new SpeechSynthesisUtterance(text);const lg=L.ja?'ja':'en';u.lang=L.ja?'ja-JP':'en-US';const vs=speechSynthesis.getVoices().filter(v=>v.lang.toLowerCase().startsWith(lg));const want=who==='ハル'?/male|otoya|ichiro|keita|daniel|alex|fred|david|guy/i:/female|kyoko|haruka|nanami|ayumi|samantha|karen|victoria|zira|aria|jenny/i;u.voice=vs.find(v=>want.test(v.name))||vs[0]||null;u.rate=1;u.onend=()=>{clearTimeout(tm);tm=setTimeout(done,150)};speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+ const on=typeof fdVo!=='function'||fdVo();const pre=it.vo==='j'?'j':'';const vo=it.vo&&(L.ja?pre==='j':pre==='');
+ if(on&&vo&&typeof voPlay==='function'){tm=setTimeout(done,15000+words*500);voPlay(`../news/${it.id}/${pre}${String(i+1).padStart(2,'0')}`,()=>{clearTimeout(tm);tm=setTimeout(done,150)},()=>{if(fin)return;clearTimeout(tm);tm=setTimeout(done,1500+words*380);tts()},sh)}
  else if(on&&window.speechSynthesis){tm=setTimeout(done,1500+words*380);tts()}
  else{sh();tm=setTimeout(done,1200+words*330)}
  return()=>{fin=true;clearTimeout(tm);try{voStop()}catch(e){}try{window.speechSynthesis&&speechSynthesis.cancel()}catch(e){}}}
