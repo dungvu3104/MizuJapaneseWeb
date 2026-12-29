@@ -5,6 +5,7 @@ html.nohv .rd-hv,html.noko .rd-ko,html.nozh .rd-zh{display:none!important}
 .rd-ko [lang=ko]{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
 .kjc .rdx{line-height:1.2}
 .kjc .rd-ko,.kjc .rd-zh{font-size:11px}
+.kjc .rdx span{color:var(--mute)}
 .vc .hv a .rdx{margin-left:4px;gap:0 4px}
 .vc .hv a .rd-ko,.vc .hv a .rd-zh{font-size:11px;font-weight:700;color:var(--mute)}
 .lk .rdx{margin-left:6px}
