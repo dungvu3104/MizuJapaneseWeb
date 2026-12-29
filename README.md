@@ -70,7 +70,16 @@ When it runs outside Claude, the daily story uses each lesson's own story and cl
 
 ## Accounts and cloud save (Firebase)
 
-Outside Claude, people can sign in with Google on the Me page, and their progress saves to Firestore at `users/{uid}`, one document each. The code is in `js/cloud-firebase.js`. It switches on only when `js/firebase-config.js` holds your Firebase web app's settings; with it empty, progress stays in each browser as before.
+Outside Claude, people can make a free account and sign in. The code is in `js/cloud-firebase.js` (Firebase calls and syncing) and `js/account.js` with `css/account.css` (the sign-in window and the Account card in Profile).
+
+- **Ways in:** Google, or email and password. Sign up, sign in, forgot password (reset link by email), email confirmation link, change name, change email, change or add a password, sign out, delete account.
+- **Where to find it:** the **Sign in** button in the site header while signed out, and the **Account** card at the top of Profile (Me).
+- **Progress:** each person's progress saves to Firestore at `users/{uid}` and syncs live between their devices, newest change first. Progress made while signed out is added to the account the first time they sign in (lists are joined, scores keep the higher one). A device that held one account's copy never mixes it into another account. Signing out can keep a copy on the device or clear it.
+- **Switching it on** (Firebase console, project settings stay out of this repo except the public web config):
+  1. Authentication > Sign-in method: turn on **Google** and **Email/Password**.
+  2. Authentication > Settings > Authorized domains: add `dungvu3104.github.io`.
+  3. Project settings > Your apps > Web app > Config: paste `apiKey`, `authDomain`, `projectId` and `appId` into `js/firebase-config.js`.
+  With `js/firebase-config.js` empty, progress stays in each browser as before and the sign-in window says accounts are coming soon.
 
 Firestore security rules (Firebase console > Firestore Database > Rules) so each person can only read and write their own progress:
 
