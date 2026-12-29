@@ -6,7 +6,10 @@ const NW={data:null,wx:null,obs:null,busy:false};
 const NWCAT={gacha:['Gacha','ガチャ','#ff5c8a'],steam:['Steam best sellers','売れ筋','#4aa3ff'],dev:['Game dev','ゲーム開発','#9b7bff'],jobs:['Jobs in Japan','日本で働く','#2fbf8f']};
 const NWORD=['gacha','steam','dev','jobs'];
 const NWHOME={name:'Ho Chi Minh City',lat:10.8231,lon:106.6297};
-FDCH.unshift(['today','今日 Today']);
+/* Today is for the site owner only (LANG.owner comes from the Firestore owner check in js/owner.js, so no email is in this code).
+   This hides the chip; data/news.json and audio/news stay public files on GitHub Pages. */
+const NWON=typeof LANG==='object'&&!!LANG.owner;
+if(NWON)FDCH.unshift(['today','今日 Today']);else if(typeof S==='object'&&S.fdf==='today')S.fdf='mine';
 const NWV=10;/* bump with "js" in data/news.json when the data needs newer code; open pages reload once */
 
 /* ---------- Japanese with furigana, at the reader's level ---------- */
@@ -104,7 +107,7 @@ function nwTop(d){const its=d.items||[];const dd=new Date();const day=dd.toLocal
  <div class="nwcnt">${counts.map(([k,n])=>`<span style="--nc:${NWCAT[k][2]}"><span class="jp">${esc(NWCAT[k][1])}</span> ${n}</span>`).join('')}</div></div>
  <div class="nwswipe">${nwL('swipe','in')} ⌃</div></div></div>`}
 function nwSort(its){return its.map((x,i)=>[x,i]).sort((a,b)=>(NWORD.indexOf(a[0].cat)-NWORD.indexOf(b[0].cat))||a[1]-b[1]).map(x=>x[0])}
-async function nwFill(){const el=$('#feed');if(!el||NW.busy||el.querySelector('.fc-n'))return;NW.busy=true;el.classList.add('nwmode');
+async function nwFill(){if(!NWON)return;const el=$('#feed');if(!el||NW.busy||el.querySelector('.fc-n'))return;NW.busy=true;el.classList.add('nwmode');
  el.innerHTML=`<div class="fc fc-n fc-nt" data-k=""><div class="nwin"><div class="nwday">Loading today…</div></div></div>`;
  try{const d=await nwLoad();if((S.fdf||'mine')!=='today')return;const its=nwSort(d.items||[]);d.items=its;
   el.innerHTML=nwTop(d)+its.map((x,i)=>nwCard(x,i,its.length)).join('')+`<div class="fc fc-n fc-nend" data-k=""><div class="nwin"><div class="nwday">${nwL('end')} ✨</div><p class="nwsum">New stories come in every evening, written for the lesson you're on (${esc(LN(nwCur()))}). Want more study clips? Tap "My lessons" at the top.</p><button class="nwbtn" data-nwgo="0">${nwL('top','in')}</button></div></div>`;

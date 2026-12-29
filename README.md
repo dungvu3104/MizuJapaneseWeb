@@ -106,7 +106,7 @@ service cloud.firestore {
 
 ## Feed › Today (daily news)
 
-The Feed's **今日 Today** chip (js/feed/news.js, css/news.css) is a Japanese-first daily news feed: today's
+The Feed's **今日 Today** chip (js/feed/news.js, css/news.css) shows only for the signed-in owner (the same Firestore `owner/check` test as the owner panel; everyone else sees the Feed without it). It hides the chip only: `data/news.json` and `audio/news` are still public files. It is a Japanese-first daily news feed: today's
 weather, a list of stories, then one card per story where Haru (ハル) and Yuki (ユキ) talk it through in
 easy Japanese, with furigana, English and Vietnamese under each line, and a mini lesson (key words with
 Hán Việt plus one grammar point). Everything comes from `data/news.json`, so a daily job only replaces
