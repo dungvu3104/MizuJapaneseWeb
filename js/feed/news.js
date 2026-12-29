@@ -67,7 +67,7 @@ if('IntersectionObserver' in window)NW.obs=new IntersectionObserver(es=>{for(con
 
 /* hook into the Feed */
 (function(){const of=fdFill;fdFill=function(m){const el=$('#feed');if((S.fdf||'mine')==='today'){nwFill();return}if(el&&el.classList.contains('nwmode')){el.classList.remove('nwmode');document.body.classList.remove('nwv')}return of.apply(this,arguments)};
- const od=drawFeed;drawFeed=function(){document.body.classList.toggle('nwv',(S.fdf||'mine')==='today');return od.apply(this,arguments)};
+ const od=drawFeed;drawFeed=function(){const on=(S.fdf||'mine')==='today';document.body.classList.toggle('nwv',on);if(on)nwFill();return od.apply(this,arguments)};
  const ost=fdStop;fdStop=function(){nwStopVids();document.body.classList.remove('nwv');return ost.apply(this,arguments)};
  if(typeof FMU!=='undefined'){const ms=FMU.start;FMU.start=function(){if((S.fdf||'mine')==='today'&&document.body.classList.contains('fdv'))return;return ms.apply(this,arguments)}}})();
 document.addEventListener('click',e=>{const t=e.target;if(!t||!t.closest)return;
