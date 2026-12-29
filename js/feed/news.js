@@ -14,7 +14,10 @@ function nwPlace(){return S.nwloc&&S.nwloc.lat!=null?S.nwloc:NWHOME}
 async function nwWeather(force){const p=nwPlace(),key=`${p.lat.toFixed(2)},${p.lon.toFixed(2)}`;
  const c=NW.wx;if(!force&&c&&c.key===key&&Date.now()-c.t<15*60e3)return c;
  const u=`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,wind_speed_10m,is_day&hourly=temperature_2m,weather_code,precipitation_probability&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,uv_index_max,sunrise,sunset&timezone=auto&forecast_days=2`;
- const r=await fetch(u);if(!r.ok)throw new Error('weather '+r.status);const d=await r.json();NW.wx={key,t:Date.now(),d,place:p.name};return NW.wx}
+ let d=null;for(let a=0;a<2&&!d;a++){try{const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),9000);const r=await fetch(u,{signal:ac.signal});clearTimeout(tm);if(r.ok)d=await r.json()}catch(e){}}
+ if(d){NW.wx={key,t:Date.now(),d,place:p.name};try{localStorage.setItem('mizu_nwwx',JSON.stringify(NW.wx))}catch(e){}return NW.wx}
+ try{const o=JSON.parse(localStorage.getItem('mizu_nwwx')||'null');if(o&&o.key===key&&Date.now()-o.t<12*3600e3){o.old=1;return o}}catch(e){}
+ throw new Error('weather')}
 function nwHours(d){const now=d.current.time.slice(0,13),h=d.hourly,out=[];let i=h.time.findIndex(t=>t.slice(0,13)>=now);if(i<0)i=0;
  for(let k=i;k<h.time.length&&out.length<6;k+=2)out.push({t:h.time[k].slice(11,16),c:h.weather_code[k],tp:Math.round(h.temperature_2m[k]),p:h.precipitation_probability[k]});return out}
 function nwWxHtml(w){if(!w)return`<div class="nwwx nwload"><div class="nwwxtop"><span class="nwic">⛅</span><div><b>Loading today's weather…</b></div></div></div>`;
@@ -23,7 +26,7 @@ function nwWxHtml(w){if(!w)return`<div class="nwwx nwload"><div class="nwwxtop">
  return `<div class="nwwx${night?' night':''}"><div class="nwwxtop"><span class="nwic">${night?'🌙':ic}</span><div class="nwtmp"><b>${Math.round(cu.temperature_2m)}°</b><span>Feels ${Math.round(cu.apparent_temperature)}°</span></div><div class="nwcond"><div class="jp nwjp"><ruby>${esc(jp)}<rt>${esc(kana)}</rt></ruby></div><div>${esc(en)}</div><div class="nwmut">${Math.round(dy.temperature_2m_max[0])}° / ${Math.round(dy.temperature_2m_min[0])}°</div></div></div>
  <div class="nwstats"><span>☔ ${dy.precipitation_probability_max[0]??0}%</span><span>💧 ${cu.relative_humidity_2m}%</span><span>🌬️ ${Math.round(cu.wind_speed_10m)} km/h</span><span>UV ${Math.round(dy.uv_index_max[0]??0)}</span></div>
  <div class="nwhrs">${nwHours(d).map(x=>`<div><small>${x.t}</small><span>${NWWMO(x.c)[0]}</span><b>${x.tp}°</b><small class="nwrp">${x.p??0}%</small></div>`).join('')}</div>
- <div class="nwloc"><span>📍 ${esc(w.place)}</span>${S.nwloc?`<button class="nwlnk" data-nwwx="home">Use ${esc(NWHOME.name)}</button>`:`<button class="nwlnk" data-nwwx="geo">Use my location</button>`}</div></div>`}
+ <div class="nwloc"><span>📍 ${esc(w.place)}${w.old?` · as of ${new Date(w.t).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})}`:''}</span>${S.nwloc?`<button class="nwlnk" data-nwwx="home">Use ${esc(NWHOME.name)}</button>`:`<button class="nwlnk" data-nwwx="geo">Use my location</button>`}</div></div>`}
 async function nwDrawWx(force){const el=document.getElementById('nwwx');if(!el)return;try{const w=await nwWeather(force);el.innerHTML=nwWxHtml(w)}catch(e){el.innerHTML=nwWxHtml({err:1})}}
 function nwGeo(){if(!navigator.geolocation){alert('Your browser cannot share its location.');return}
  const el=document.getElementById('nwwx');if(el)el.innerHTML=nwWxHtml(null);
@@ -51,7 +54,7 @@ function nwCard(it,i,n){const c=NWCAT[it.cat]||['News','ニュース','#888'];co
 function nwTop(d){const its=d.items||[];const dd=new Date();const day=dd.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'});
  const counts=NWORD.map(k=>[k,its.filter(x=>x.cat===k).length]).filter(x=>x[1]);
  return `<div class="fc fc-n fc-nt" data-k=""><div class="nwin"><div class="nwday"><span class="jp">今日</span> ${esc(day)}</div><div id="nwwx">${nwWxHtml(NW.wx)}</div>
- <div class="nwidx"><div class="nwidxh">Today's news<span class="nwmut">${d.date?`Updated ${nwDate(d.updated||d.date)}`:''}</span></div>${its.slice(0,12).map((x,i)=>`<button class="nwir" data-nwgo="${i+1}" style="--nc:${(NWCAT[x.cat]||[0,0,'#888'])[2]}"><i></i><span>${esc(x.title)}</span></button>`).join('')}
+ <div class="nwidx"><div class="nwidxh">Today's news<span class="nwmut">${d.date?`Updated ${nwDate(d.updated||d.date)}`:''}</span></div>${its.map((x,i)=>`<button class="nwir" data-nwgo="${i+1}" style="--nc:${(NWCAT[x.cat]||[0,0,'#888'])[2]}"><i></i><span>${esc(x.title)}</span></button>`).join('')}
  <div class="nwcnt">${counts.map(([k,n])=>`<span style="--nc:${NWCAT[k][2]}">${esc(NWCAT[k][0])} ${n}</span>`).join('')}</div></div>
  <div class="nwswipe">Swipe up for the stories ⌃</div></div></div>`}
 function nwSort(its){return its.map((x,i)=>[x,i]).sort((a,b)=>(NWORD.indexOf(a[0].cat)-NWORD.indexOf(b[0].cat))||a[1]-b[1]).map(x=>x[0])}
