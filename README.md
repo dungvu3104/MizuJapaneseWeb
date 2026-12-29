@@ -106,8 +106,10 @@ Stories come from `data/news.json`, so a daily job only needs to replace that on
   "date": "YYYY-MM-DD",
   "updated": "YYYY-MM-DDTHH:MM:SS+07:00",
   "items": [
-    {"cat": "gacha|steam|dev|jobs", "title": "...", "sum": "2-3 sentences in your own words",
+    {"id": "YYYY-MM-DD-NN", "cat": "gacha|steam|dev|jobs", "title": "...",
+     "sum": "2-3 sentences in your own words",
      "date": "YYYY-MM-DD", "src": "Site name", "url": "https://article",
+     "talk": [["ユキ", "English line"], ["ハル", "English line"]],
      "yt": "11-char YouTube id from the publisher's own channel (optional)",
      "vt": "short video label (optional)",
      "img": "https://official image (optional, used when there is no yt)",
@@ -118,4 +120,17 @@ Stories come from `data/news.json`, so a daily job only needs to replace that on
 ```
 
 Cards are sorted gacha → steam → dev → jobs; `job` is only for `cat: "jobs"`. Videos play through
-youtube-nocookie.com embeds, nothing is re-hosted.
+standard youtube.com embeds, nothing is re-hosted.
+
+**Hosts and voices.** Each story with `talk` gets a stage where Haru (ハル) and Yuki (ユキ) talk
+through it: 2-3 short spoken lines in plain English, numbers written as words. After writing
+news.json, generate the voices (needs ffmpeg; the first run downloads about 350 MB of model files):
+
+```
+python3 -m pip install kokoro-onnx soundfile
+python3 tools/news-voice.py
+```
+
+It writes `audio/news/<id>/NN.mp3`, deletes folders for stories no longer in the file and sets
+`"vo": 1` on voiced stories. Commit `data/news.json` and `audio/news` together. A story without
+`vo` falls back to the browser's own voice.
