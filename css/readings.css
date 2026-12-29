@@ -1,0 +1,17 @@
+/* Korean and Chinese readings beside Hán Việt (js/readings.js) */
+html.nohv .rd-hv,html.noko .rd-ko,html.nozh .rd-zh{display:none!important}
+.rdx{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:2px 6px}
+.rd-ko,.rd-zh{font-size:12px;font-weight:700;color:var(--mute);white-space:nowrap}
+.rd-ko [lang=ko]{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+.kjc .rdx{line-height:1.2}
+.kjc .rd-ko,.kjc .rd-zh{font-size:11px}
+.vc .hv a .rdx{margin-left:4px;gap:0 4px}
+.vc .hv a .rd-ko,.vc .hv a .rd-zh{font-size:11px;font-weight:700;color:var(--mute)}
+.lk .rdx{margin-left:6px}
+.krx{display:block;margin:6px 0 2px}
+.krx .rdx{justify-content:flex-start;gap:6px 10px}
+.krx .rd-ko,.krx .rd-zh{display:inline-flex;align-items:baseline;gap:6px;padding:3px 10px;border-radius:999px;background:var(--panel);font-size:18px;color:var(--ink)}
+.krx i{font-style:normal;font-size:11px;font-weight:800;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.krx .rdf{font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;color:var(--mute)}
+.fkrx{text-align:center;margin-top:4px}
+.fkrx .rd-ko,.fkrx .rd-zh{font-size:15px}
