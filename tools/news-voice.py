@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Mizu Japanese · Japanese voices for the Feed "Today" news hosts (Haru and Yuki).
 
-Each item in data/news.json has "talk": a list of [speaker, japanese, reading, english]
+Each item in data/news.json has "talk": a list of [speaker, japanese, reading, english, vietnamese]
   speaker  "ハル" (Haru, male) or "ユキ" (Yuki, female)
   japanese the line as shown, e.g. "1月1日に登場します。"
   reading  the same line with every kanji/number part written in hiragana and everything else
            copied as it is, e.g. "いちがつついたちにとうじょうします。" (this becomes the furigana)
-  english  translation shown under the line
+  english, vietnamese  translations shown under the line
 
-The script checks every reading, makes audio/news/<item id>/jNN.mp3 with Kokoro's Japanese
+The script checks every reading (talk lines, ja.t, ja.job, learn words and the grammar example), makes audio/news/<item id>/jNN.mp3 with Kokoro's Japanese
 voices, sets "vo": "j" on items that got all their lines, and deletes audio/news folders that
 today's file no longer uses.
 
@@ -40,8 +40,13 @@ def to_h(s):
     return "".join(chr(ord(c) - 0x60) if "ァ" <= c <= "ヶ" else c for c in s)
 
 
+# A kanji/number run that ends in a counter must have a reading that ends like that counter, so that
+# "12月15日に" splits as 12月15日 = じゅうにがつじゅうごにち and not じゅう + に. Same rule as nwAlign in js/feed/news.js.
+END = {"日": "(?:にち|か|たち)", "月": "(?:がつ|げつ|つき)", "年": "(?:ねん|とし)", "時": "じ", "円": "えん", "回": "かい", "位": "い", "人": "(?:にん|り|ひと|じん)"}
+
+
 def align(jp, rd):
-    """Port of align() in js/reading.js: [(text, reading or '')] or None if rd doesn't fit."""
+    """Like align() in js/reading.js, with the counter rule above: [(text, reading or '')] or None."""
     r = to_h(re.sub(r"[\s　]", "", rd))
     runs = []
     for ch in jp:
@@ -52,7 +57,10 @@ def align(jp, rd):
             runs.append([k, ch])
     if not any(k for k, _ in runs):
         return [(jp, "")]
-    pat = "^" + "".join("(.+?)" if k else "(" + re.escape(to_h(re.sub(r"[\s　]", "", t))) + ")" for k, t in runs) + "$"
+    def grp(t):
+        e = END.get(t[-1])
+        return f"(.+?{e})" if e and len(t) > 1 else "(.+?)"
+    pat = "^" + "".join(grp(t) if k else "(" + re.escape(to_h(re.sub(r"[\s　]", "", t))) + ")" for k, t in runs) + "$"
     m = re.match(pat, r)
     if not m:
         return None
@@ -80,12 +88,28 @@ def main():
     d = json.loads(NEWS.read_text(encoding="utf-8"))
     items = [it for it in d.get("items", []) if it.get("id") and it.get("talk")]
     bad = 0
+
+    def chk(where, pair):
+        nonlocal bad
+        if not (isinstance(pair, list) and len(pair) >= 2 and align(pair[0], pair[1]) is not None):
+            print(f"{where}: reading doesn't fit the Japanese: {pair}", file=sys.stderr); bad += 1
+
     for it in items:
         for i, line in enumerate(it["talk"]):
             if len(line) < 4 or line[0] not in VOICE:
-                print(f"{it['id']} line {i+1}: needs [speaker, japanese, reading, english]", file=sys.stderr); bad += 1
-            elif align(line[1], line[2]) is None:
-                print(f"{it['id']} line {i+1}: reading doesn't fit the Japanese\n  {line[1]}\n  {line[2]}", file=sys.stderr); bad += 1
+                print(f"{it['id']} line {i+1}: needs [speaker, japanese, reading, english, vietnamese]", file=sys.stderr); bad += 1
+            else:
+                chk(f"{it['id']} line {i+1}", line[1:3])
+        ja = it.get("ja") or {}
+        if ja.get("t"):
+            chk(f"{it['id']} ja.t", ja["t"])
+        for k, v in (ja.get("job") or {}).items():
+            chk(f"{it['id']} ja.job.{k}", v)
+        lr = it.get("learn") or {}
+        for w in lr.get("w", []):
+            chk(f"{it['id']} learn word {w[0]}", w[:2])
+        if lr.get("g", {}).get("ex"):
+            chk(f"{it['id']} learn grammar example", lr["g"]["ex"])
     if bad:
         sys.exit(f"{bad} line(s) to fix in data/news.json")
     print("readings ok")

@@ -15,23 +15,83 @@
    "talk": [
     [
      "ユキ",
-     "ニケのお正月ニュースです！新しいSSR「ドロシー・ゴッデス」が、1月1日に登場します。",
-     "ニケのおしょうがつニュースです！あたらしいSSR「ドロシー・ゴッデス」が、いちがつついたちにとうじょうします。",
-     "New Year news from NIKKE! The new SSR, Dorothy: Goddess, arrives on January 1."
+     "ニケのニュースです。ドロシー・ゴッデスは1月1日に来ます。",
+     "ニケのニュースです。ドロシー・ゴッデスはいちがつついたちにきます。",
+     "News from NIKKE. Dorothy: Goddess comes on January 1.",
+     "Tin NIKKE đây. Dorothy: Goddess sẽ đến vào ngày 1 tháng 1."
     ],
     [
      "ハル",
-     "1月22日まで引けますよ。お正月のストーリー「フェアリーテイルズ・エンド」は、12月31日から始まります。",
-     "いちがつにじゅうににちまでひけますよ。おしょうがつのストーリー「フェアリーテイルズ・エンド」は、じゅうにがつさんじゅういちにちからはじまります。",
-     "You can pull for her until January 22. The New Year story, Fairy Tale's End, starts on December 31."
+     "ガチャは1月22日までです。",
+     "ガチャはいちがつにじゅうににちまでです。",
+     "Her banner runs until January 22.",
+     "Gacha của cô ấy kéo dài đến ngày 22 tháng 1."
     ],
     [
      "ユキ",
-     "メールのプレゼントで、無料ガチャが35回分以上もらえます。ログインを忘れないでね！",
-     "メールのプレゼントで、むりょうガチャがさんじゅうごかいぶんいじょうもらえます。ログインをわすれないでね！",
-     "Mail gifts add up to at least 35 free pulls. Don't forget to log in!"
+     "メールで、無料のガチャを35回もらいます！",
+     "メールで、むりょうのガチャをさんじゅうごかいもらいます！",
+     "You get 35 free pulls by mail!",
+     "Bạn nhận 35 lượt gacha miễn phí qua thư!"
     ]
    ],
+   "ja": {
+    "t": [
+     "ニケ：1月1日にドロシー・ゴッデス",
+     "ニケ：いちがつついたちにドロシー・ゴッデス"
+    ],
+    "vi": "NIKKE: Dorothy: Goddess sắp ra mắt ngày 1/1"
+   },
+   "learn": {
+    "w": [
+     [
+      "来ます",
+      "きます",
+      "come",
+      "đến",
+      "LAI"
+     ],
+     [
+      "メール",
+      "メール",
+      "mail, email",
+      "thư, email",
+      ""
+     ],
+     [
+      "もらいます",
+      "もらいます",
+      "receive, get",
+      "nhận",
+      ""
+     ],
+     [
+      "無料",
+      "むりょう",
+      "free (no cost)",
+      "miễn phí",
+      "VÔ LIỆU"
+     ],
+     [
+      "～回",
+      "～かい",
+      "… times",
+      "… lần",
+      "HỒI"
+     ]
+    ],
+    "g": {
+     "p": "～で (by means of)",
+     "l": 7,
+     "en": "で marks the means or tool: メールで = by mail, バスで = by bus, はしで = with chopsticks.",
+     "vi": "で chỉ phương tiện, công cụ: メールで = bằng thư, バスで = bằng xe buýt, はしで = bằng đũa.",
+     "ex": [
+      "メールで、ガチャをもらいます。",
+      "メールで、ガチャをもらいます。",
+      "I get pulls by mail."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -47,23 +107,76 @@
    "talk": [
     [
      "ハル",
-     "ゼンレスゾーンゼロに、カフカが来ます！1月1日から21日まで、新しいSランクのエージェントです。",
-     "ゼンレスゾーンゼロに、カフカがきます！いちがつついたちからにじゅういちにちまで、あたらしいSランクのエージェントです。",
-     "Kafka is coming to Zenless Zone Zero! She's a new S-Rank agent from January 1 to 21."
+     "ゼンレスゾーンゼロのニュースです。カフカは1月1日に来ます。",
+     "ゼンレスゾーンゼロのニュースです。カフカはいちがつついたちにきます。",
+     "Zenless Zone Zero news. Kafka comes on January 1.",
+     "Tin Zenless Zone Zero. Kafka sẽ đến vào ngày 1 tháng 1."
     ],
     [
      "ユキ",
-     "アリスの復刻も1月12日までです。それまでに7日間ログインすると、ポリクロームが1600個もらえます。",
-     "アリスのふっこくもいちがつじゅうににちまでです。それまでになのかかんログインすると、ポリクロームがせんろっぴゃっこもらえます。",
-     "Alice's rerun also lasts until January 12. Log in on 7 days by then and you get 1,600 Polychromes."
+     "カフカのガチャは1月21日までです。アリスのガチャも1月12日までです。",
+     "カフカのガチャはいちがつにじゅういちにちまでです。アリスのガチャもいちがつじゅうににちまでです。",
+     "Kafka's banner runs until January 21. Alice's banner is also back, until January 12.",
+     "Gacha của Kafka đến ngày 21/1. Gacha của Alice cũng có đến ngày 12/1."
     ],
     [
      "ハル",
-     "ログインだけで無料？それはうれしいですね。",
-     "ログインだけでむりょう？それはうれしいですね。",
-     "Free just for logging in? That's great."
+     "7日ログインしましょう！ポリクロームを1600もらいます。",
+     "なのかログインしましょう！ポリクロームをせんろっぴゃくもらいます。",
+     "Let's log in on 7 days! You get 1,600 Polychromes.",
+     "Hãy đăng nhập đủ 7 ngày nhé! Bạn nhận 1600 Polychrome."
     ]
    ],
+   "ja": {
+    "t": [
+     "ゼンゼロ：1月1日にカフカ",
+     "ゼンゼロ：いちがつついたちにカフカ"
+    ],
+    "vi": "Zenless Zone Zero: Kafka ra mắt ngày 1/1"
+   },
+   "learn": {
+    "w": [
+     [
+      "～まで",
+      "～まで",
+      "until …",
+      "đến …",
+      ""
+     ],
+     [
+      "～も",
+      "～も",
+      "too, also",
+      "cũng",
+      ""
+     ],
+     [
+      "7日",
+      "なのか",
+      "7 days; the 7th",
+      "7 ngày; ngày 7",
+      "THẤT NHẬT"
+     ],
+     [
+      "ログインします",
+      "ログインします",
+      "log in",
+      "đăng nhập",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "～ましょう (let's …)",
+     "l": 6,
+     "en": "Change ～ます to ～ましょう to say \"let's do it\": 行きましょう = let's go.",
+     "vi": "Đổi ～ます thành ～ましょう để rủ \"cùng làm nhé\": 行きましょう = đi thôi.",
+     "ex": [
+      "ログインしましょう！",
+      "ログインしましょう！",
+      "Let's log in!"
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -79,17 +192,69 @@
    "talk": [
     [
      "ユキ",
-     "鳴潮では、新しい星5のアンナのガチャが、1月14日まで開催中です。",
-     "めいちょうでは、あたらしいほしごのアンナのガチャが、いちがつじゅうよっかまでかいさいちゅうです。",
-     "In Wuthering Waves, the new 5-star Anna's banner runs until January 14."
+     "鳴潮のニュースです。アンナのガチャは1月14日までです。",
+     "めいちょうのニュースです。アンナのガチャはいちがつじゅうよっかまでです。",
+     "Wuthering Waves news. Anna's banner runs until January 14.",
+     "Tin Wuthering Waves. Gacha của Anna đến ngày 14 tháng 1."
     ],
     [
      "ハル",
-     "エイメスとモーニエと一緒のガチャです。サイバーパンクのコラボ、ルーシーとレベッカの復刻は、2月1日までですよ。",
-     "エイメスとモーニエといっしょのガチャです。サイバーパンクのコラボ、ルーシーとレベッカのふっこくは、にがつついたちまでですよ。",
-     "It's shared with Aemeath and Mornye. The Cyberpunk collab reruns, Lucy and Rebecca, last until February 1."
+     "サイバーパンクのルーシーとレベッカも来ます。2月1日までです。",
+     "サイバーパンクのルーシーとレベッカもきます。にがつついたちまでです。",
+     "Lucy and Rebecca from Cyberpunk are back too, until February 1.",
+     "Lucy và Rebecca của Cyberpunk cũng quay lại, đến ngày 1 tháng 2."
     ]
    ],
+   "ja": {
+    "t": [
+     "鳴潮：アンナのガチャは1月14日まで",
+     "めいちょう：アンナのガチャはいちがつじゅうよっかまで"
+    ],
+    "vi": "Wuthering Waves: gacha Anna đến ngày 14/1"
+   },
+   "learn": {
+    "w": [
+     [
+      "鳴潮",
+      "めいちょう",
+      "Wuthering Waves (game name)",
+      "Wuthering Waves (Minh Triều)",
+      "MINH TRIỀU"
+     ],
+     [
+      "14日",
+      "じゅうよっか",
+      "the 14th",
+      "ngày 14",
+      "THẬP TỨ NHẬT"
+     ],
+     [
+      "1日",
+      "ついたち",
+      "the 1st (of a month)",
+      "ngày mùng 1",
+      "NHẤT NHẬT"
+     ],
+     [
+      "～と～",
+      "～と～",
+      "… and …",
+      "… và …",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "N1 と N2 (and)",
+     "l": 4,
+     "en": "と joins two nouns: ルーシーとレベッカ = Lucy and Rebecca. Use it for nouns only, not sentences.",
+     "vi": "と nối hai danh từ: ルーシーとレベッカ = Lucy và Rebecca. Chỉ dùng cho danh từ, không nối câu.",
+     "ex": [
+      "ルーシーとレベッカも来ます。",
+      "ルーシーとレベッカもきます。",
+      "Lucy and Rebecca come too."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -105,23 +270,76 @@
    "talk": [
     [
      "ハル",
-     "崩壊：スターレイルのバージョン4.8では、ゼンレスゾーンゼロとのコラボが始まります！",
-     "ほうかい：スターレイルのバージョンよん.はちでは、ゼンレスゾーンゼロとのコラボがはじまります！",
-     "Honkai: Star Rail version 4.8 starts a crossover with Zenless Zone Zero!"
+     "スターレイルのバージョン4.8は、ゼンゼロとのコラボです！",
+     "スターレイルのバージョンよん.はちは、ゼンゼロとのコラボです！",
+     "Star Rail version 4.8 is a collab with Zenless Zone Zero!",
+     "Phiên bản 4.8 của Star Rail hợp tác với Zenless Zone Zero!"
     ],
     [
      "ユキ",
-     "エレンとアストラ・ヤオが使えます。しかも、イベント中にログインすると、アストラ・ヤオが無料でもらえます！",
-     "エレンとアストラ・ヤオがつかえます。しかも、イベントちゅうにログインすると、アストラ・ヤオがむりょうでもらえます！",
-     "You can play as Ellen and Astra Yao. And if you log in during the event, you get Astra Yao for free!"
+     "ログインしましょう！星5のアストラ・ヤオを無料でもらいます！",
+     "ログインしましょう！ほしごのアストラ・ヤオをむりょうでもらいます！",
+     "Let's log in! You get the 5-star Astra Yao for free!",
+     "Đăng nhập thôi! Bạn nhận Astra Yao 5 sao miễn phí!"
     ],
     [
      "ハル",
-     "限定の星5が無料なんて、すごいですね。コラボのガチャは2月1日までです。",
-     "げんていのほしごがむりょうなんて、すごいですね。コラボのガチャはにがつついたちまでです。",
-     "A free limited 5-star, amazing. The crossover banners run until February 1."
+     "コラボのガチャは2月1日までです。",
+     "コラボのガチャはにがつついたちまでです。",
+     "The collab banners run until February 1.",
+     "Gacha hợp tác kéo dài đến ngày 1 tháng 2."
     ]
    ],
+   "ja": {
+    "t": [
+     "スターレイル4.8：アストラ・ヤオは無料",
+     "スターレイルよん.はち：アストラ・ヤオはむりょう"
+    ],
+    "vi": "Star Rail 4.8: Astra Yao miễn phí"
+   },
+   "learn": {
+    "w": [
+     [
+      "星5",
+      "ほしご",
+      "5-star",
+      "5 sao",
+      "TINH"
+     ],
+     [
+      "無料で",
+      "むりょうで",
+      "for free",
+      "miễn phí",
+      "VÔ LIỆU"
+     ],
+     [
+      "もらいます",
+      "もらいます",
+      "receive, get",
+      "nhận",
+      ""
+     ],
+     [
+      "コラボ",
+      "コラボ",
+      "collab, crossover",
+      "hợp tác (collab)",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "N を もらいます (receive N)",
+     "l": 7,
+     "en": "を marks what you receive: アストラ・ヤオをもらいます = I get Astra Yao. From someone: 友達にもらいます.",
+     "vi": "を đánh dấu vật nhận được: アストラ・ヤオをもらいます = nhận Astra Yao. Nhận từ ai: 友達にもらいます.",
+     "ex": [
+      "アストラ・ヤオを無料でもらいます。",
+      "アストラ・ヤオをむりょうでもらいます。",
+      "I get Astra Yao for free."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -137,23 +355,69 @@
    "talk": [
     [
      "ユキ",
-     "スターラプチャーが、スチームで100万本を突破しました。まだ早期アクセス中なんですよ。",
-     "スターラプチャーが、スチームでひゃくまんぼんをとっぱしました。まだそうきアクセスちゅうなんですよ。",
-     "StarRupture has passed 1 million copies on Steam. And it's still in Early Access."
+     "スターラプチャーは、もう100万本、売れました！",
+     "スターラプチャーは、もうひゃくまんぼん、うれました！",
+     "StarRupture has already sold 1 million copies!",
+     "StarRupture đã bán được 1 triệu bản rồi!"
     ],
     [
      "ハル",
-     "作ったのは「グリーンヘル」のクリーピージャーです。売り上げは1670万ドル以上だそうです。",
-     "つくったのは「グリーンヘル」のクリーピージャーです。うりあげはせんろっぴゃくななじゅうまんドルいじょうだそうです。",
-     "It's made by Creepy Jar, the studio behind Green Hell. They say sales are over 16.7 million dollars."
-    ],
-    [
-     "ユキ",
-     "正式版の1.0は、2027年の後半に出る予定です。",
-     "せいしきばんのいち.ぜろは、にせんにじゅうななねんのこうはんにでるよていです。",
-     "The full 1.0 release is planned for the second half of 2027."
+     "ポーランドの会社のゲームです。バージョン1.0は2027年の後半です。",
+     "ポーランドのかいしゃのゲームです。バージョンいち.ぜろはにせんにじゅうななねんのこうはんです。",
+     "It's a game by a Polish company. Version 1.0 comes in the second half of 2027.",
+     "Đây là game của một công ty Ba Lan. Bản 1.0 sẽ ra vào nửa sau năm 2027."
     ]
    ],
+   "ja": {
+    "t": [
+     "スターラプチャー、100万本！",
+     "スターラプチャー、ひゃくまんぼん！"
+    ],
+    "vi": "StarRupture bán được 1 triệu bản!"
+   },
+   "learn": {
+    "w": [
+     [
+      "もう",
+      "もう",
+      "already",
+      "đã … rồi",
+      ""
+     ],
+     [
+      "売れました",
+      "うれました",
+      "sold (was sold)",
+      "đã bán được",
+      "MẠI"
+     ],
+     [
+      "会社",
+      "かいしゃ",
+      "company",
+      "công ty",
+      "HỘI XÃ"
+     ],
+     [
+      "後半",
+      "こうはん",
+      "second half",
+      "nửa sau",
+      "HẬU BÁN"
+     ]
+    ],
+    "g": {
+     "p": "もう ～ました (already)",
+     "l": 7,
+     "en": "もう + ～ました means it has already happened: もう売れました = it has already sold. Answer \"not yet\" with まだです.",
+     "vi": "もう + ～ました: việc đã xảy ra rồi. もう売れました = đã bán được rồi. Trả lời \"chưa\" bằng まだです.",
+     "ex": [
+      "もう100万本、売れました。",
+      "もうひゃくまんぼん、うれました。",
+      "It has already sold 1 million copies."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -169,17 +433,62 @@
    "talk": [
     [
      "ハル",
-     "エルデンリングが、またスチームで1位になりました！ウィンターセールの割引のおかげです。",
-     "エルデンリングが、またスチームでいちいになりました！ウィンターセールのわりびきのおかげです。",
-     "Elden Ring is No. 1 on Steam again! It's thanks to the Winter Sale discounts."
+     "エルデンリングは、またスチームで1位です！",
+     "エルデンリングは、またスチームでいちいです！",
+     "Elden Ring is No. 1 on Steam again!",
+     "Elden Ring lại đứng hạng 1 trên Steam!"
     ],
     [
      "ユキ",
-     "バルダーズ・ゲート3やサイバーパンク2077も、またトップ10に入りました。",
-     "バルダーズ・ゲートすりーやサイバーパンクにーぜろななななも、またトップてんにはいりました。",
-     "Baldur's Gate 3 and Cyberpunk 2077 are back in the top 10 too."
+     "ウィンターセールです。バルダーズ・ゲート3もトップ10です。",
+     "ウィンターセールです。バルダーズ・ゲートすりーもトップてんです。",
+     "It's the Winter Sale. Baldur's Gate 3 is in the top 10 too.",
+     "Đang mùa Winter Sale. Baldur's Gate 3 cũng nằm trong top 10."
     ]
    ],
+   "ja": {
+    "t": [
+     "エルデンリング、また1位",
+     "エルデンリング、またいちい"
+    ],
+    "vi": "Elden Ring lại đứng hạng 1"
+   },
+   "learn": {
+    "w": [
+     [
+      "また",
+      "また",
+      "again",
+      "lại",
+      ""
+     ],
+     [
+      "1位",
+      "いちい",
+      "first place, No. 1",
+      "hạng 1",
+      "NHẤT VỊ"
+     ],
+     [
+      "～も",
+      "～も",
+      "too, also",
+      "cũng",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "N も (too, also)",
+     "l": 1,
+     "en": "も replaces は to say \"too\": バルダーズ・ゲート3もトップ10です = Baldur's Gate 3 is in the top 10 too.",
+     "vi": "も thay cho は để nói \"cũng\": バルダーズ・ゲート3もトップ10です = Baldur's Gate 3 cũng ở top 10.",
+     "ex": [
+      "バルダーズ・ゲート3もトップ10です。",
+      "バルダーズ・ゲートすりーもトップてんです。",
+      "Baldur's Gate 3 is in the top 10 too."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -195,17 +504,62 @@
    "talk": [
     [
      "ユキ",
-     "新作がいきなりスチームで2位に入りました！リアルタイムストラテジーの「ディファイレード」です。",
-     "しんさくがいきなりスチームでにいにはいりました！リアルタイムストラテジーの「ディファイレード」です。",
-     "A brand-new game went straight to No. 2 on Steam! It's Defilade, a real-time strategy game."
+     "ディファイレードは新しいゲームです。スチームで2位です！",
+     "ディファイレードはあたらしいゲームです。スチームでにいです！",
+     "Defilade is a new game. It's No. 2 on Steam!",
+     "Defilade là một game mới. Đang đứng hạng 2 trên Steam!"
     ],
     [
      "ハル",
-     "12月15日から早期アクセスで出たばかりです。その週、これより売れたのはエルデンリングだけでした。",
-     "じゅうにがつじゅうごにちからそうきアクセスででたばかりです。そのしゅう、これよりうれたのはエルデンリングだけでした。",
-     "It only came out in Early Access on December 15. That week, only Elden Ring sold more."
+     "12月15日に出ました。リアルタイムストラテジーのゲームです。",
+     "じゅうにがつじゅうごにちにでました。リアルタイムストラテジーのゲームです。",
+     "It came out on December 15. It's a real-time strategy game.",
+     "Game ra mắt ngày 15 tháng 12. Là game chiến thuật thời gian thực."
     ]
    ],
+   "ja": {
+    "t": [
+     "新しいゲーム、ディファイレードは2位",
+     "あたらしいゲーム、ディファイレードはにい"
+    ],
+    "vi": "Game mới Defilade đứng hạng 2"
+   },
+   "learn": {
+    "w": [
+     [
+      "新しい",
+      "あたらしい",
+      "new",
+      "mới",
+      "TÂN"
+     ],
+     [
+      "2位",
+      "にい",
+      "second place",
+      "hạng 2",
+      "NHỊ VỊ"
+     ],
+     [
+      "出ました",
+      "でました",
+      "came out, was released",
+      "đã ra mắt",
+      "XUẤT"
+     ]
+    ],
+    "g": {
+     "p": "time + に",
+     "l": 4,
+     "en": "Put に after a date or clock time to say when something happens: 12月15日に出ました = it came out on December 15.",
+     "vi": "Thêm に sau ngày giờ để nói khi nào: 12月15日に出ました = ra mắt vào ngày 15/12.",
+     "ex": [
+      "12月15日に出ました。",
+      "じゅうにがつじゅうごにちにでました。",
+      "It came out on December 15."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -219,23 +573,76 @@
    "talk": [
     [
      "ハル",
-     "お知らせです。スチームのウィンターセールが、もうすぐ終わります。",
-     "おしらせです。スチームのウィンターセールが、もうすぐおわります。",
-     "A quick reminder: the Steam Winter Sale ends soon."
+     "スチームのウィンターセールは、1月4日までです。",
+     "スチームのウィンターセールは、いちがつよっかまでです。",
+     "The Steam Winter Sale runs until January 4.",
+     "Đợt Winter Sale của Steam kéo dài đến ngày 4 tháng 1."
     ],
     [
      "ユキ",
-     "アメリカ西部の時間で1月4日の午前10時、ベトナムでは1月5日の午前1時に終わります。",
-     "アメリカせいぶのじかんでいちがつよっかのごぜんじゅうじ、ベトナムではいちがついつかのごぜんいちじにおわります。",
-     "It ends on January 4 at 10 AM Pacific time. In Vietnam, that's January 5 at 1 AM."
+     "ベトナムの時間で、1月5日の午前1時に終わります。",
+     "ベトナムのじかんで、いちがついつかのごぜんいちじにおわります。",
+     "In Vietnam time, it ends at 1 AM on January 5.",
+     "Theo giờ Việt Nam, sale kết thúc lúc 1 giờ sáng ngày 5 tháng 1."
     ],
     [
      "ハル",
-     "ほしいものリストを、今のうちにチェックしてくださいね！",
-     "ほしいものリストを、いまのうちにチェックしてくださいね！",
-     "Check your wishlist while you still can!"
+     "ゲームを買いましょう！",
+     "ゲームをかいましょう！",
+     "Let's buy some games!",
+     "Mua game thôi nào!"
     ]
    ],
+   "ja": {
+    "t": [
+     "スチームのセールは1月4日まで",
+     "スチームのセールはいちがつよっかまで"
+    ],
+    "vi": "Sale của Steam kéo dài đến 4/1"
+   },
+   "learn": {
+    "w": [
+     [
+      "4日",
+      "よっか",
+      "the 4th",
+      "ngày 4",
+      "TỨ NHẬT"
+     ],
+     [
+      "午前",
+      "ごぜん",
+      "a.m., morning",
+      "buổi sáng (a.m.)",
+      "NGỌ TIỀN"
+     ],
+     [
+      "終わります",
+      "おわります",
+      "end, finish",
+      "kết thúc",
+      "CHUNG"
+     ],
+     [
+      "買います",
+      "かいます",
+      "buy",
+      "mua",
+      "MÃI"
+     ]
+    ],
+    "g": {
+     "p": "N を V ます (object)",
+     "l": 6,
+     "en": "を marks the thing you act on: ゲームを買います = I buy games.",
+     "vi": "を đánh dấu tân ngữ: ゲームを買います = mua game.",
+     "ex": [
+      "ゲームを買いましょう！",
+      "ゲームをかいましょう！",
+      "Let's buy games!"
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -251,17 +658,69 @@
    "talk": [
     [
      "ユキ",
-     "ゲームエンジンの悲しいニュースです。ゲームメーカーで、何人かがレイオフされました。",
-     "ゲームエンジンのかなしいニュースです。ゲームメーカーで、なんにんかがレイオフされました。",
-     "Sad news from the game engine world. GameMaker has laid off several people."
+     "ゲームメーカーの会社は、社員をレイオフしました。",
+     "ゲームメーカーのかいしゃは、しゃいんをレイオフしました。",
+     "The company behind GameMaker laid off some employees.",
+     "Công ty làm GameMaker đã cho một số nhân viên nghỉ việc."
     ],
     [
      "ハル",
-     "商用でも無料で使えると発表した、すぐ後のことです。これからは小さいチームで続けるそうです。",
-     "しょうようでもむりょうでつかえるとはっぴょうした、すぐあとのことです。これからはちいさいチームでつづけるそうです。",
-     "It came right after they said GameMaker is free even for commercial use. They'll go on with a smaller team."
+     "ゲームメーカーは、今は無料です。でも、チームは小さいです。",
+     "ゲームメーカーは、いまはむりょうです。でも、チームはちいさいです。",
+     "GameMaker is free now, even for commercial games. But the team is smaller.",
+     "GameMaker giờ miễn phí. Nhưng đội ngũ đã nhỏ lại."
     ]
    ],
+   "ja": {
+    "t": [
+     "ゲームメーカーの会社がレイオフ",
+     "ゲームメーカーのかいしゃがレイオフ"
+    ],
+    "vi": "Công ty GameMaker cắt giảm nhân sự"
+   },
+   "learn": {
+    "w": [
+     [
+      "会社",
+      "かいしゃ",
+      "company",
+      "công ty",
+      "HỘI XÃ"
+     ],
+     [
+      "社員",
+      "しゃいん",
+      "employee",
+      "nhân viên",
+      "XÃ VIÊN"
+     ],
+     [
+      "今",
+      "いま",
+      "now",
+      "bây giờ",
+      "KIM"
+     ],
+     [
+      "小さい",
+      "ちいさい",
+      "small",
+      "nhỏ",
+      "TIỂU"
+     ]
+    ],
+    "g": {
+     "p": "～ました (past)",
+     "l": 4,
+     "en": "～ます becomes ～ました for the past: レイオフしました = (they) laid off.",
+     "vi": "～ます đổi thành ～ました để nói quá khứ: レイオフしました = đã cắt giảm.",
+     "ex": [
+      "社員をレイオフしました。",
+      "しゃいんをレイオフしました。",
+      "They laid off employees."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -277,23 +736,76 @@
    "talk": [
     [
      "ハル",
-     "2026年をふり返りましょう。GTA6がついに発売されて、ゲーム・オブ・ザ・イヤーを取りました。",
-     "にせんにじゅうろくねんをふりかえりましょう。GTAシックスがついにはつばいされて、ゲーム・オブ・ザ・イヤーをとりました。",
-     "Let's look back at 2026. GTA 6 finally came out and won Game of the Year."
+     "GTA6は、2026年に出ました！",
+     "GTAシックスは、にせんにじゅうろくねんにでました！",
+     "GTA 6 came out in 2026!",
+     "GTA 6 đã ra mắt năm 2026!"
     ],
     [
      "ユキ",
-     "でも、大変な年でもありました。エックスボックスは3200人の仕事をなくして、EAは550億ドルで買われ、バイオウェアは閉鎖されました。",
-     "でも、たいへんなとしでもありました。エックスボックスはさんぜんにひゃくにんのしごとをなくして、EAはごひゃくごじゅうおくドルでかわれ、バイオウェアはへいさされました。",
-     "But it was a hard year too. Xbox cut 3,200 jobs, EA was bought for 55 billion dollars, and BioWare was shut down."
+     "ゲーム・オブ・ザ・イヤーも取りました。",
+     "ゲーム・オブ・ザ・イヤーもとりました。",
+     "It also won Game of the Year.",
+     "Nó cũng giành giải Game of the Year."
     ],
     [
      "ハル",
-     "それから、ソニーは2028年1月から、新しいプレイステーションのゲームのディスクを作らない予定です。",
-     "それから、ソニーはにせんにじゅうはちねんいちがつから、あたらしいプレイステーションのゲームのディスクをつくらないよていです。",
-     "And Sony plans to stop making discs for new PlayStation games from January 2028."
+     "でも、大変な年でした。バイオウェアは終わりました。",
+     "でも、たいへんなとしでした。バイオウェアはおわりました。",
+     "But it was a hard year. The studio BioWare closed.",
+     "Nhưng đó là một năm khó khăn. Studio BioWare đã đóng cửa."
     ]
    ],
+   "ja": {
+    "t": [
+     "2026年のゲーム：GTA6など",
+     "にせんにじゅうろくねんのゲーム：GTAシックスなど"
+    ],
+    "vi": "Game năm 2026: GTA 6 và hơn thế"
+   },
+   "learn": {
+    "w": [
+     [
+      "年",
+      "とし",
+      "year (after a number it is read ねん)",
+      "năm (sau số đọc là ねん)",
+      "NIÊN"
+     ],
+     [
+      "取りました",
+      "とりました",
+      "took, won",
+      "đã giành",
+      "THỦ"
+     ],
+     [
+      "大変",
+      "たいへん",
+      "hard, tough",
+      "vất vả, khó khăn",
+      "ĐẠI BIẾN"
+     ],
+     [
+      "終わりました",
+      "おわりました",
+      "ended",
+      "đã kết thúc",
+      "CHUNG"
+     ]
+    ],
+    "g": {
+     "p": "year + に",
+     "l": 5,
+     "en": "Years take に too: 2026年に出ました = it came out in 2026. (今日, 毎日 and 来年 take no に.)",
+     "vi": "Năm cũng dùng に: 2026年に出ました = ra mắt năm 2026. (今日, 毎日, 来年 thì không có に.)",
+     "ex": [
+      "2026年に出ました。",
+      "にせんにじゅうろくねんにでました。",
+      "It came out in 2026."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -317,23 +829,101 @@
    "talk": [
     [
      "ユキ",
-     "日本の仕事です！東京のゲーム会社ウィズコープが、アンリアルエンジンのプログラマーを探しています。",
-     "にほんのしごとです！とうきょうのゲームがいしゃウィズコープが、アンリアルエンジンのプログラマーをさがしています。",
-     "Jobs in Japan! Wizcorp, a game studio in Tokyo, is looking for an Unreal Engine programmer."
+     "日本の仕事のニュースです。東京の会社、ウィズコープです。",
+     "にほんのしごとのニュースです。とうきょうのかいしゃ、ウィズコープです。",
+     "Jobs in Japan. This one is Wizcorp, a company in Tokyo.",
+     "Tin việc làm ở Nhật. Lần này là Wizcorp, một công ty ở Tokyo."
     ],
     [
      "ハル",
-     "海外からも応募できて、日本への引っ越しも手伝ってくれます。日本語は日常会話くらい、N3レベルです。",
-     "かいがいからもおうぼできて、にほんへのひっこしもてつだってくれます。にほんごはにちじょうかいわくらい、Nさんレベルです。",
-     "You can apply from abroad, and they help you move to Japan. You need everyday Japanese, about N3."
+     "アンリアルエンジンのエンジニアです。海外からも大丈夫です。",
+     "アンリアルエンジンのエンジニアです。かいがいからもだいじょうぶです。",
+     "They want an Unreal Engine engineer. Applying from abroad is fine.",
+     "Họ tìm kỹ sư Unreal Engine. Ứng tuyển từ nước ngoài cũng được."
     ],
     [
      "ユキ",
-     "給料は年480万円から792万円です。海外からの人は、7年くらいの経験が必要です。",
-     "きゅうりょうはねんよんひゃくはちじゅうまんえんからななひゃくきゅうじゅうにまんえんです。かいがいからのひとは、ななねんくらいのけいけんがひつようです。",
-     "Pay is 4.8 to 7.92 million yen a year. From abroad, they want about 7 years of experience."
+     "日本語はN3です。給料は1年480万円から792万円までです。",
+     "にほんごはNさんです。きゅうりょうはいちねんよんひゃくはちじゅうまんえんからななひゃくきゅうじゅうにまんえんまでです。",
+     "Japanese at about N3. Pay is 4.8 to 7.92 million yen a year.",
+     "Tiếng Nhật khoảng N3. Lương từ 4,8 đến 7,92 triệu yên một năm."
     ]
    ],
+   "ja": {
+    "t": [
+     "日本の仕事：ウィズコープ（アンリアル）",
+     "にほんのしごと：ウィズコープ（アンリアル）"
+    ],
+    "vi": "Việc ở Nhật: Wizcorp (Unreal)",
+    "job": {
+     "role": [
+      "ゲームプログラマー（アンリアルエンジン）",
+      "ゲームプログラマー（アンリアルエンジン）"
+     ],
+     "jp": [
+      "N3ぐらい",
+      "Nさんぐらい"
+     ],
+     "pay": [
+      "1年480万〜792万円",
+      "いちねんよんひゃくはちじゅうまん〜ななひゃくきゅうじゅうにまんえん"
+     ],
+     "exp": [
+      "海外から：7年ぐらい",
+      "かいがいから：ななねんぐらい"
+     ]
+    }
+   },
+   "learn": {
+    "w": [
+     [
+      "仕事",
+      "しごと",
+      "job, work",
+      "công việc",
+      "SĨ SỰ"
+     ],
+     [
+      "エンジニア",
+      "エンジニア",
+      "engineer",
+      "kỹ sư",
+      ""
+     ],
+     [
+      "海外",
+      "かいがい",
+      "abroad, overseas",
+      "nước ngoài",
+      "HẢI NGOẠI"
+     ],
+     [
+      "給料",
+      "きゅうりょう",
+      "pay, salary",
+      "lương",
+      "CẤP LIỆU"
+     ],
+     [
+      "～円",
+      "～えん",
+      "… yen",
+      "… yên",
+      "VIÊN"
+     ]
+    ],
+    "g": {
+     "p": "～から ～まで (from … to …)",
+     "l": 4,
+     "en": "から is the start and まで the end, for times, places and prices: 480万円から792万円まで = from 4.8 to 7.92 million yen.",
+     "vi": "から là điểm bắt đầu, まで là điểm kết thúc (thời gian, nơi chốn, giá): 480万円から792万円まで = từ 4,8 đến 7,92 triệu yên.",
+     "ex": [
+      "480万円から792万円までです。",
+      "よんひゃくはちじゅうまんえんからななひゃくきゅうじゅうにまんえんまでです。",
+      "From 4.8 to 7.92 million yen."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -356,23 +946,90 @@
    "talk": [
     [
      "ハル",
-     "ウィズコープは、ゲームサーバーのプログラマーも募集しています。",
-     "ウィズコープは、ゲームサーバーのプログラマーもぼしゅうしています。",
-     "Wizcorp is also hiring a game server programmer."
+     "ウィズコープのもう一つの仕事は、サーバーのエンジニアです。",
+     "ウィズコープのもうひとつのしごとは、サーバーのエンジニアです。",
+     "Wizcorp's other job is a game server engineer.",
+     "Công việc còn lại của Wizcorp là kỹ sư server."
     ],
     [
      "ユキ",
-     "こちらも海外から日本に来られる人がOKです。日常会話の日本語と、ビジネス英語が必要です。",
-     "こちらもかいがいからにほんにこられるひとがOKです。にちじょうかいわのにほんごと、ビジネスえいごがひつようです。",
-     "This one is also open to people abroad who can move to Japan. You need everyday Japanese and business English."
+     "日本語と英語を使います。",
+     "にほんごとえいごをつかいます。",
+     "You use Japanese and English at work.",
+     "Dùng tiếng Nhật và tiếng Anh khi làm việc."
     ],
     [
      "ハル",
-     "給料は年480万円から720万円です。",
-     "きゅうりょうはねんよんひゃくはちじゅうまんえんからななひゃくにじゅうまんえんです。",
-     "Pay is 4.8 to 7.2 million yen a year."
+     "給料は1年480万円から720万円までです。",
+     "きゅうりょうはいちねんよんひゃくはちじゅうまんえんからななひゃくにじゅうまんえんまでです。",
+     "Pay is 4.8 to 7.2 million yen a year.",
+     "Lương từ 4,8 đến 7,2 triệu yên một năm."
     ]
    ],
+   "ja": {
+    "t": [
+     "日本の仕事：ウィズコープ（サーバー）",
+     "にほんのしごと：ウィズコープ（サーバー）"
+    ],
+    "vi": "Việc ở Nhật: Wizcorp (server)",
+    "job": {
+     "role": [
+      "ゲームサーバーのプログラマー",
+      "ゲームサーバーのプログラマー"
+     ],
+     "jp": [
+      "N3ぐらい",
+      "Nさんぐらい"
+     ],
+     "pay": [
+      "1年480万〜720万円",
+      "いちねんよんひゃくはちじゅうまん〜ななひゃくにじゅうまんえん"
+     ]
+    }
+   },
+   "learn": {
+    "w": [
+     [
+      "日本語",
+      "にほんご",
+      "Japanese (language)",
+      "tiếng Nhật",
+      "NHẬT BẢN NGỮ"
+     ],
+     [
+      "英語",
+      "えいご",
+      "English (language)",
+      "tiếng Anh",
+      "ANH NGỮ"
+     ],
+     [
+      "使います",
+      "つかいます",
+      "use",
+      "dùng, sử dụng",
+      "SỬ"
+     ],
+     [
+      "もう一つ",
+      "もうひとつ",
+      "one more, the other",
+      "một cái nữa",
+      "NHẤT"
+     ]
+    ],
+    "g": {
+     "p": "N1 と N2 を V (N1 and N2)",
+     "l": 4,
+     "en": "と joins the two things you use: 日本語と英語を使います = I use Japanese and English.",
+     "vi": "と nối hai danh từ: 日本語と英語を使います = dùng tiếng Nhật và tiếng Anh.",
+     "ex": [
+      "日本語と英語を使います。",
+      "にほんごとえいごをつかいます。",
+      "I use Japanese and English."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -397,23 +1054,94 @@
    "talk": [
     [
      "ユキ",
-     "東京のフィンテック企業マネーフォワードが、海外からシニアエンジニアを募集しています。",
-     "とうきょうのフィンテックきぎょうマネーフォワードが、かいがいからシニアエンジニアをぼしゅうしています。",
-     "Money Forward, a fintech company in Tokyo, is hiring senior engineers from abroad."
+     "マネーフォワードは東京の会社です。海外からエンジニアを探します。",
+     "マネーフォワードはとうきょうのかいしゃです。かいがいからエンジニアをさがします。",
+     "Money Forward is a company in Tokyo. They look for engineers from abroad.",
+     "Money Forward là công ty ở Tokyo. Họ tuyển kỹ sư từ nước ngoài."
     ],
     [
      "ハル",
-     "ビザも引っ越しもサポートしてくれます。日本語は必要ありません！チームは主にルビーを使っています。",
-     "ビザもひっこしもサポートしてくれます。にほんごはひつようありません！チームはおもにルビーをつかっています。",
-     "They support visas and the move. No Japanese needed! The team mostly uses Ruby."
+     "仕事は英語です。ビザもサポートします！",
+     "しごとはえいごです。ビザもサポートします！",
+     "The work is in English. They help with your visa too!",
+     "Làm việc bằng tiếng Anh. Họ còn hỗ trợ visa nữa!"
     ],
     [
      "ユキ",
-     "給料は年900万円から1200万円で、5年くらいの経験が必要です。",
-     "きゅうりょうはねんきゅうひゃくまんえんからせんにひゃくまんえんで、ごねんくらいのけいけんがひつようです。",
-     "Pay is 9 to 12 million yen a year, for about 5 years of experience."
+     "給料は1年900万円から1200万円までです。",
+     "きゅうりょうはいちねんきゅうひゃくまんえんからせんにひゃくまんえんまでです。",
+     "Pay is 9 to 12 million yen a year.",
+     "Lương từ 9 đến 12 triệu yên một năm."
     ]
    ],
+   "ja": {
+    "t": [
+     "日本の仕事：マネーフォワード",
+     "にほんのしごと：マネーフォワード"
+    ],
+    "vi": "Việc ở Nhật: Money Forward",
+    "job": {
+     "role": [
+      "シニアエンジニア",
+      "シニアエンジニア"
+     ],
+     "jp": [
+      "いりません",
+      "いりません"
+     ],
+     "pay": [
+      "1年900万〜1200万円",
+      "いちねんきゅうひゃくまん〜せんにひゃくまんえん"
+     ],
+     "exp": [
+      "5年ぐらい",
+      "ごねんぐらい"
+     ]
+    }
+   },
+   "learn": {
+    "w": [
+     [
+      "東京",
+      "とうきょう",
+      "Tokyo",
+      "Tokyo",
+      "ĐÔNG KINH"
+     ],
+     [
+      "探します",
+      "さがします",
+      "look for",
+      "tìm",
+      "THAM"
+     ],
+     [
+      "英語",
+      "えいご",
+      "English",
+      "tiếng Anh",
+      "ANH NGỮ"
+     ],
+     [
+      "ビザ",
+      "ビザ",
+      "visa",
+      "visa",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "N1 は N2 です (N1 is N2)",
+     "l": 1,
+     "en": "The first pattern in Minna: マネーフォワードは東京の会社です = Money Forward is a Tokyo company. の links nouns: 東京の会社 = a company in Tokyo.",
+     "vi": "Mẫu đầu tiên trong Minna: マネーフォワードは東京の会社です = Money Forward là công ty ở Tokyo. の nối danh từ: 東京の会社 = công ty ở Tokyo.",
+     "ex": [
+      "マネーフォワードは東京の会社です。",
+      "マネーフォワードはとうきょうのかいしゃです。",
+      "Money Forward is a company in Tokyo."
+     ]
+    }
+   },
    "vo": "j"
   },
   {
@@ -437,24 +1165,96 @@
    "talk": [
     [
      "ハル",
-     "楽天の東京のデータチームが、デブオプスエンジニアを探しています。ビザと引っ越しのサポートもあります。",
-     "らくてんのとうきょうのデータチームが、デブオプスエンジニアをさがしています。ビザとひっこしのサポートもあります。",
-     "Rakuten's data team in Tokyo is looking for a DevOps engineer, with visa and moving support."
+     "楽天も、東京でエンジニアを探します。ビザもサポートします。",
+     "らくてんも、とうきょうでエンジニアをさがします。ビザもサポートします。",
+     "Rakuten is looking for an engineer in Tokyo too, with visa support.",
+     "Rakuten cũng tuyển kỹ sư ở Tokyo, có hỗ trợ visa."
     ],
     [
      "ユキ",
-     "日本語は必要ないと書いてありますが、面接ではN2くらいのビジネス日本語をチェックします。",
-     "にほんごはひつようないとかいてありますが、めんせつではNにくらいのビジネスにほんごをチェックします。",
-     "The listing says Japanese isn't required, but the interview checks business Japanese at about N2."
+     "でも、面接はN2ぐらいの日本語です。",
+     "でも、めんせつはNにぐらいのにほんごです。",
+     "But the interview checks your Japanese, at about N2.",
+     "Nhưng buổi phỏng vấn kiểm tra tiếng Nhật, khoảng N2."
     ],
     [
      "ハル",
-     "だから、日本語の勉強をがんばりましょう！給料は年560万円から750万円です。",
-     "だから、にほんごのべんきょうをがんばりましょう！きゅうりょうはねんごひゃくろくじゅうまんえんからななひゃくごじゅうまんえんです。",
-     "So keep studying Japanese, everyone! Pay is 5.6 to 7.5 million yen a year."
+     "毎日、日本語を勉強しましょう！",
+     "まいにち、にほんごをべんきょうしましょう！",
+     "Let's study Japanese every day!",
+     "Mỗi ngày cùng học tiếng Nhật nhé!"
     ]
    ],
+   "ja": {
+    "t": [
+     "日本の仕事：楽天（ビザあり）",
+     "にほんのしごと：らくてん（ビザあり）"
+    ],
+    "vi": "Việc ở Nhật: Rakuten (có visa)",
+    "job": {
+     "role": [
+      "デブオプスエンジニア",
+      "デブオプスエンジニア"
+     ],
+     "jp": [
+      "面接でN2ぐらい",
+      "めんせつでNにぐらい"
+     ],
+     "pay": [
+      "1年560万〜750万円",
+      "いちねんごひゃくろくじゅうまん〜ななひゃくごじゅうまんえん"
+     ]
+    }
+   },
+   "learn": {
+    "w": [
+     [
+      "面接",
+      "めんせつ",
+      "job interview",
+      "phỏng vấn",
+      "DIỆN TIẾP"
+     ],
+     [
+      "ぐらい",
+      "ぐらい",
+      "about, around",
+      "khoảng",
+      ""
+     ],
+     [
+      "毎日",
+      "まいにち",
+      "every day",
+      "mỗi ngày",
+      "MỖI NHẬT"
+     ],
+     [
+      "勉強します",
+      "べんきょうします",
+      "study",
+      "học",
+      "MIỄN CƯỜNG"
+     ]
+    ],
+    "g": {
+     "p": "～ましょう (let's …)",
+     "l": 6,
+     "en": "～ましょう invites someone to do it with you: 勉強しましょう = let's study.",
+     "vi": "～ましょう rủ cùng làm: 勉強しましょう = cùng học nhé.",
+     "ex": [
+      "毎日、日本語を勉強しましょう！",
+      "まいにち、にほんごをべんきょうしましょう！",
+      "Let's study Japanese every day!"
+     ]
+    }
+   },
    "vo": "j"
   }
- ]
+ ],
+ "level": {
+  "lesson": 7,
+  "book": "Minna no Nihongo"
+ },
+ "js": 10
 }

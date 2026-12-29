@@ -106,41 +106,54 @@ service cloud.firestore {
 
 ## Feed › Today (daily news)
 
-The Feed has a **Today** chip (js/feed/news.js, css/news.css). Its first card shows today's weather
-(Open-Meteo, no key; Ho Chi Minh City unless the visitor shares their location) and a list of stories.
-Stories come from `data/news.json`, so a daily job only needs to replace that one file:
+The Feed's **今日 Today** chip (js/feed/news.js, css/news.css) is a Japanese-first daily news feed: today's
+weather, a list of stories, then one card per story where Haru (ハル) and Yuki (ユキ) talk it through in
+easy Japanese, with furigana, English and Vietnamese under each line, and a mini lesson (key words with
+Hán Việt plus one grammar point). Everything comes from `data/news.json`, so a daily job only replaces
+that file and `audio/news`.
 
 ```json
 {
-  "date": "YYYY-MM-DD",
-  "updated": "YYYY-MM-DDTHH:MM:SS+07:00",
+  "date": "YYYY-MM-DD", "updated": "YYYY-MM-DDTHH:MM:SS+07:00",
+  "js": 10,
+  "level": {"lesson": 7, "book": "Minna no Nihongo"},
   "items": [
-    {"id": "YYYY-MM-DD-NN", "cat": "gacha|steam|dev|jobs", "title": "...",
-     "sum": "2-3 sentences in your own words",
+    {"id": "YYYY-MM-DD-NN", "cat": "gacha|steam|dev|jobs",
+     "title": "English headline", "sum": "2-3 sentences in English, your own words",
      "date": "YYYY-MM-DD", "src": "Site name", "url": "https://article",
-     "talk": [["ユキ", "日本語の文", "にほんごのぶん", "English translation"], ["ハル", "...", "...", "..."]],
-     "yt": "11-char YouTube id from the publisher's own channel (optional)",
-     "vt": "short video label (optional)",
-     "img": "https://official image (optional, used when there is no yt)",
-     "job": {"company": "", "city": "", "role": "", "jp": "", "pay": "", "exp": "",
-             "visa": true, "move": true, "abroad": true}}
+     "yt": "11-char YouTube id from the publisher's own channel (optional)", "vt": "short video label (optional)",
+     "ja": {"t": ["日本語の見出し", "にほんごのみだし"], "vi": "Vietnamese headline",
+            "job": {"role": ["…", "…"], "jp": ["…", "…"], "pay": ["…", "…"], "exp": ["…", "…"]}},
+     "talk": [["ユキ", "日本語の文", "にほんごのぶん", "English", "Tiếng Việt"], ["ハル", "…", "…", "…", "…"]],
+     "learn": {"w": [["来ます", "きます", "come", "đến", "LAI"]],
+               "g": {"p": "～で (by means of)", "l": 7, "en": "…", "vi": "…", "ex": ["メールでもらいます。", "メールでもらいます。", "I get it by mail."]}},
+     "job": {"company": "", "city": "", "role": "", "jp": "", "pay": "", "exp": "", "visa": true, "move": true, "abroad": true}}
   ]
 }
 ```
 
-Cards are sorted gacha → steam → dev → jobs; `job` is only for `cat: "jobs"`. Videos play through
-standard youtube.com embeds, nothing is re-hosted.
+**Readings.** Every Japanese text comes as `[japanese, reading]`. The reading is the same text with each
+kanji or number part written in hiragana and everything else copied exactly; it becomes the furigana and is
+what gets spoken (`"1月1日に来ます。"` → `"いちがつついたちにきます。"`). A part that ends in a counter
+(日 月 年 時 円 回 位 人) must end in that counter's reading. Put a comma between a number and a following
+kanji word (`100万本、売れました`), since the two would otherwise be one part.
 
-**Hosts and voices.** Each story with `talk` gets a stage where Haru (ハル) and Yuki (ユキ) talk
-through it in Japanese: 2-3 short lines each, polite and easy (about JLPT N4-N3), with game names
-in katakana. Every line is `[speaker, japanese, reading, english]`. The reading is the same line
-with every kanji and number part written in hiragana and everything else copied exactly (it
-becomes the furigana and is what gets spoken), e.g. `"1月1日に登場します。"` →
-`"いちがつついたちにとうじょうします。"`. Avoid a number or kanji run followed by a particle that also
-starts its reading (write `12月31日から`, not `12月31日に`), or the furigana splits in the wrong place.
+**Level: follow what the user is studying.** The user studies Minna no Nihongo in order with this channel's
+daily lesson routine; its latest posts in the channel (and the lesson the user says they finished) give the
+current lesson. Set `level.lesson` to the last lesson they finished and write the hosts' lines with only
+grammar from lessons 1 to that lesson and mostly words from them (data/lessons.js lists each lesson's
+words). Keep sentences short and polite (です/ます). Each story may use one or two new words; put them in
+`learn.w` so they are taught. `learn.w` has 3-5 key words from the lines: `[word, reading, English,
+Vietnamese, Hán Việt in capitals or ""]`. `learn.g` is one grammar point used in the lines, with `l` = the
+Minna lesson that teaches it, preferring the newest lesson they've done; its `ex` is a sentence from the lines.
+Translations must say what the Japanese says (not the English article).
 
-Voices come from Kokoro's Japanese voices (needs ffmpeg; Debian's system pip can't build unidic-lite,
-so use a venv; the first run downloads about 350 MB of model files):
+On the device, each word is matched against data/lessons.js and the visitor's current lesson (`S.cur`) and
+marked ✓ learned, ★ this lesson, → coming up or NEW; tapping a word says it. Vietnamese and Hán Việt show
+only where the site shows Vietnamese.
+
+**Voices.** Kokoro's Japanese voices (needs ffmpeg; Debian's system pip can't build unidic-lite, so use a
+venv; the first run downloads about 350 MB of model files):
 
 ```
 python3 -m venv ~/.cache/mizu-voice
@@ -149,7 +162,8 @@ python3 -m venv ~/.cache/mizu-voice
 ~/.cache/mizu-voice/bin/python tools/news-voice.py
 ```
 
-It stops if a reading doesn't fit its line (fix the line and run it again; `--check` only checks),
-writes `audio/news/<id>/jNN.mp3`, deletes folders for stories no longer in the file and sets
-`"vo": "j"` on voiced stories. Commit `data/news.json` and `audio/news` together. A story without
-`vo` falls back to the browser's own Japanese voice.
+It checks every reading first (`--check` only checks) and stops on one that doesn't fit, then writes
+`audio/news/<id>/jNN.mp3`, deletes folders for stories no longer in the file and sets `"vo": "j"`.
+Commit `data/news.json` and `audio/news` together. Cards are sorted gacha → steam → dev → jobs. Videos play
+through standard youtube.com embeds, nothing is re-hosted. Raise `js` (and `NWV` in news.js) only when the
+data needs newer code: pages already open then reload once.

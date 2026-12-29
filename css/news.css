@@ -98,3 +98,38 @@
 .nwtrt a{color:#cfd6e4;font-weight:700;text-decoration:none}
 .nwtr.open{flex-direction:column;align-items:stretch}
 .nwtr.open .nwvid.sm{width:100%}
+/* Japanese-first labels: Japanese with furigana, English small under it (or beside it with .in) */
+.nwlb{display:inline-flex;flex-direction:column;line-height:1.15}
+.nwlb small{font-size:10.5px;font-weight:600;color:#a9b1c2;letter-spacing:.2px}
+.nwlb.in{flex-direction:row;align-items:baseline;gap:5px}
+.nwlb.in small{font-size:.8em}
+.nwlb rt,.nwh rt,.nwir rt,.nwday rt,.nwjf rt,.nwlearn rt{font-size:.5em;font-weight:600;color:#c9d2e3;letter-spacing:-.3px}
+.nwday small.nwdaye{display:block;font-size:12px;font-weight:600;color:#a9b1c2;margin-top:2px}
+.nwday .jp ruby{line-height:2}
+.nwh .jp{line-height:1.8}
+.nwhe{font-size:13px;color:#b8c1d3;margin-top:-6px;line-height:1.35}
+.nwir span small{display:block;font-size:11.5px;color:#a9b1c2;line-height:1.3}
+.nwir .jp{font-size:14.5px;line-height:1.9}
+.nwjf div small{display:block;font-size:11px;color:#a9b1c2;margin-top:1px}
+.nwjf b .nwlb small{text-transform:none}
+.nwsub .nwv{margin-top:1px}
+.nwread .nwlb small{color:#555b66}.nwread>small{font-weight:600;color:#555b66}
+/* the story's mini lesson */
+.nwlearn{background:#ffffff0d;border:1px solid #ffffff1a;border-radius:14px;padding:9px 10px;display:flex;flex-direction:column;gap:8px}
+.nwlh{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;font-weight:800}
+.nwkey{white-space:nowrap}.nwkey i{font-style:normal;font-weight:800;margin-left:4px}
+.nwkey .ok,.nww.ok i{color:#5fd39a}.nwkey .now,.nww.now i{color:#ffcf5a}.nwkey .new,.nww.new i{color:#ff7aa8}.nww.soon i{color:#8fb4ff}
+.nwws{display:flex;flex-wrap:wrap;gap:6px}
+.nww{display:flex;flex-direction:column;align-items:flex-start;gap:1px;background:#ffffff12;border:1px solid #ffffff1f;border-radius:11px;padding:5px 9px 6px;color:inherit;font:inherit;text-align:left;cursor:pointer;position:relative;max-width:100%}
+.nww.new{border-color:#ff7aa866;background:#ff7aa814}.nww.now{border-color:#ffcf5a55}
+.nwwj{font-size:16px;font-weight:700;line-height:1.75}
+.nwwm{font-size:11.5px;color:#c3cad8;line-height:1.3}
+.nww i{position:absolute;top:3px;right:6px;font-size:10px;font-style:normal;font-weight:800}
+.nwwj{padding-right:26px}
+.nwg{border-top:1px solid #ffffff1a;padding-top:7px;font-size:13px;line-height:1.45}
+.nwgh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nwgh b{font-size:15px}.nwgh i{font-style:normal;font-size:11px;font-weight:800;color:#5fd39a}
+.nwg.now .nwgh i{color:#ffcf5a}.nwg.soon .nwgh i,.nwg.new .nwgh i{color:#8fb4ff}
+.nwgx{background:#ffffff10;border-radius:9px;padding:4px 9px;margin:5px 0 3px}
+.nwgx .jp{font-size:15px;line-height:1.9;display:block}.nwgx small{color:#b8c1d3}
+.nwg p{margin:3px 0 0;color:#d5dbe6}
