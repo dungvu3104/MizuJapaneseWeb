@@ -36,12 +36,12 @@ let NWLX=null;function nwLx(){if(NWLX)return NWLX;NWLX=new Map();if(typeof F!=='
  for(const n of Object.keys(F).map(Number).sort((a,b)=>a-b)){const v=F[n]&&F[n].v;if(typeof v!=='string')continue;for(const ln of v.split('\n')){const [k,kj]=ln.split('|');for(const w of [cl(k),cl(kj)])if(w&&!NWLX.has(w))NWLX.set(w,n)}}return NWLX}
 const nwCur=()=>Math.max(1,(typeof S==='object'&&S.cur)||1);
 function nwWordLv(w){const lx=nwLx(),cl=x=>String(x||'').replace(/[～〜]/g,'').trim();const n=lx.get(cl(w[0]))||lx.get(cl(w[1]))||+w[5]||0,c=nwCur();
- if(!n)return['new','NEW','Mới · ','New word'];if(n<c)return['ok','✓ '+n,'Đã học · ',LN(n)];if(n===c)return['now','★ '+n,'Đang học · ',LN(n)+', your lesson now'];return['soon','→ '+n,'Sắp học · ',LN(n)+', coming up']}
+ if(!n)return['nwnew','NEW','Mới · ','New word'];if(n<c)return['nwok','✓ '+n,'Đã học · ',LN(n)];if(n===c)return['nwnow','★ '+n,'Đang học · ',LN(n)+', your lesson now'];return['nwsoon','→ '+n,'Sắp học · ',LN(n)+', coming up']}
 function nwLearn(it){const L=it.learn;if(!L||!(L.w||[]).length&&!L.g)return'';const c=nwCur();
  const ws=(L.w||[]).map(w=>{const [cl,b,vi,en]=nwWordLv(w);return `<button class="nww ${cl}" data-nwsay="${esc(w[1]||w[0])}" title="${esc(en)}"><span class="nwwj jp" lang="ja">${nwRb(w[0],w[1])}</span><span class="nwwm">${esc(w[2]||'')}<span lang="vi"> · ${esc(w[3]||'')}</span>${w[4]?`<span class="rd-hv" lang="vi"> · ${esc(w[4])}</span>`:''}</span><i>${b}</i></button>`}).join('');
- const g=L.g;const gl=g&&g.l?(g.l<c?'ok':g.l===c?'now':'soon'):'new';
- const gh=g?`<div class="nwg ${gl}"><div class="nwgh">${nwL('gram')}<b class="jp" lang="ja">${esc(g.p||'')}</b>${g.l?`<i>${gl==='ok'?'✓ ':gl==='now'?'★ ':'→ '}${esc(LN(g.l))}</i>`:''}</div>${g.ex?`<div class="nwgx">${nwJ(g.ex)}<small>${esc(g.ex[2]||'')}</small></div>`:''}<p>${esc(g.en||'')}</p>${g.vi?`<p lang="vi">${esc(g.vi)}</p>`:''}</div>`:'';
- return `<div class="nwlearn"><div class="nwlh">${nwL('words')}<span class="nwmut">${esc(LN(c))} · <span class="nwkey"><i class="ok">✓</i> learned <i class="now">★</i> now <i class="new">NEW</i></span></span></div><div class="nwws">${ws}</div>${gh}</div>`}
+ const g=L.g;const gl=g&&g.l?(g.l<c?'nwok':g.l===c?'nwnow':'nwsoon'):'nwnew';
+ const gh=g?`<div class="nwg ${gl}"><div class="nwgh">${nwL('gram')}<b class="jp" lang="ja">${esc(g.p||'')}</b>${g.l?`<i>${gl==='nwok'?'✓ ':gl==='nwnow'?'★ ':'→ '}${esc(LN(g.l))}</i>`:''}</div>${g.ex?`<div class="nwgx">${nwJ(g.ex)}<small>${esc(g.ex[2]||'')}</small></div>`:''}<p>${esc(g.en||'')}</p>${g.vi?`<p lang="vi">${esc(g.vi)}</p>`:''}</div>`:'';
+ return `<div class="nwlearn"><div class="nwlh">${nwL('words')}<span class="nwmut">${esc(LN(c))} · <span class="nwkey"><i class="nwok">✓</i> learned <i class="nwnow">★</i> now <i class="nwnew">NEW</i></span></span></div><div class="nwws">${ws}</div>${gh}</div>`}
 
 
 /* ---------- weather ---------- */
