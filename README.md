@@ -94,3 +94,28 @@ service cloud.firestore {
   - Ads: on or off, AdSense publisher ID and ad unit ID. Ads never show for paid-plan users or inside games.
   - Give or remove a plan for a user ID (each user can copy theirs from their plan card), for a number of days or forever.
 - **Firestore paths:** `users/{uid}` (each person's progress), `site/settings` (public read, owner write), `plans/{uid}` (owner writes, the person reads their own), `owner/check` (owner only).
+
+## Feed › Today (daily news)
+
+The Feed has a **Today** chip (js/feed/news.js, css/news.css). Its first card shows today's weather
+(Open-Meteo, no key; Ho Chi Minh City unless the visitor shares their location) and a list of stories.
+Stories come from `data/news.json`, so a daily job only needs to replace that one file:
+
+```json
+{
+  "date": "YYYY-MM-DD",
+  "updated": "YYYY-MM-DDTHH:MM:SS+07:00",
+  "items": [
+    {"cat": "gacha|steam|dev|jobs", "title": "...", "sum": "2-3 sentences in your own words",
+     "date": "YYYY-MM-DD", "src": "Site name", "url": "https://article",
+     "yt": "11-char YouTube id from the publisher's own channel (optional)",
+     "vt": "short video label (optional)",
+     "img": "https://official image (optional, used when there is no yt)",
+     "job": {"company": "", "city": "", "role": "", "jp": "", "pay": "", "exp": "",
+             "visa": true, "move": true, "abroad": true}}
+  ]
+}
+```
+
+Cards are sorted gacha → steam → dev → jobs; `job` is only for `cat: "jobs"`. Videos play through
+youtube-nocookie.com embeds, nothing is re-hosted.
