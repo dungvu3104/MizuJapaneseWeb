@@ -94,7 +94,6 @@ nav.tabs,.tabs{box-shadow:none!important;-webkit-backdrop-filter:none!important;
 .glft{grid-area:ft;margin-top:6px!important}
 .glbest{font-weight:500!important;font-size:13px!important}
 .glgo{background:none!important;color:var(--cl-acc)!important;padding:0!important;border-radius:0!important;font-weight:650!important}
-.glgo::after{content:" \2192"}
 .glc:hover .glgo{transform:none!important;text-decoration:underline;text-underline-offset:3px}
 
 /* ---------- Game screens: one plain panel style for menus, prompts and answer cards ---------- */
@@ -153,3 +152,19 @@ nav.tabs,.tabs{box-shadow:none!important;-webkit-backdrop-filter:none!important;
 #fdcnt i{display:none!important}
 .fca .fdb,.fdb{box-shadow:none!important}
 .fdchip[hidden]{display:none!important}
+
+/* stage picker, shop and quest buttons in the game menus */
+.gstage .gstg button,.gstg button{background:#262624!important;color:#f2f1ee!important;border:1px solid #3d3d3a!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gstage .gstg button small,.gstg button small{color:#a29f99!important}
+.gstage .gstg button.on,.gstg button.on{background:#f2f1ee!important;color:#1c1b19!important;border-color:#f2f1ee!important}
+.gstage .gstg button.on small{color:#68645e!important}
+.gstage .gstg button.clr:not(.on),.gstg button.clr:not(.on){background:#253028!important;border-color:#3d5a45!important}
+.gstage .gstg button:disabled,.gstg button:disabled{background:#1f1f1d!important;color:#77746e!important;border-color:#2e2e2b!important}
+.gstage .gmeta button,.gmeta button{background:#262624!important;color:#f2f1ee!important;border:1px solid #3d3d3a!important;border-radius:var(--cl-r)!important;box-shadow:none!important}
+.gmeta button b{color:#f2f1ee!important}
+.gmeta button span{color:#a29f99!important;font-weight:500!important}
+.gstage .gmeta button:hover,.gstage .gmodes button:hover,.gstage .gstg button:not(:disabled):hover{transform:none!important;filter:none!important;border-color:#77746e!important}
+.gstage[data-g=td]{background:#1d1d1b!important}
+.sxseg button,.sxseg button.on{box-shadow:none!important}
+#boot .bl{box-shadow:none!important;border-radius:12px!important;background:var(--cl-acc)!important}
+.fttl em{background:#1c1b19!important;color:#fff!important;border:0!important;box-shadow:none!important}
