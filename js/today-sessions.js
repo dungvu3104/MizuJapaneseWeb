@@ -61,7 +61,7 @@ function sesStoryBody(n,s,N){const k=sstKey(n,s.i),hit=S.sst[k];
  setTimeout(()=>genSesStory(n,s),0);
  return `<div class="genbox" id="tssgen"><div class="spin"></div><p>Writing a short story from this session's words…</p><p class="hint" id="genst"></p></div>`}
 const sstFail={};let sstBusy='';
-async function genSesStory(n,s){const k=sstKey(n,s.i);if(sstBusy===k||S.sst[k])return;const sm=await smP;if(!sm){smOK=false;if(TS&&TS.n===n&&TS.i===s.i)drawSes();return}
+async function genSesStory(n,s){const k=sstKey(n,s.i);if(sstBusy===k||S.sst[k])return;const sm=await smP;if(!sm){smOK=false;if(TS&&TS.n===n&&TS.i===s.i)sesStoryRefresh(n,s);return}
  sstBusy=k;const words=s.words.filter(okWord).slice(0,10),gram=s.gram.slice(0,4);
  const allowed=[];for(let j=1;j<=n;j++)vocab[j].forEach(w=>allowed.push(w.j?`${w.k}=${w.j}`:w.k));
  const prompt=`You write a short reading for a Vietnamese learner of Japanese who follows Minna no Nihongo and is studying lesson ${n} (all lessons before it are finished).
@@ -78,7 +78,7 @@ Give exactly 2 questions about the story, in English. Use only Japanese names an
  try{const v=await sm.json(prompt,{modelTier:'default',onText:({text})=>{const e=$('#genst');if(e)e.textContent=`${text.length} characters so far`}});
   const story=normGen(v);S.sst[k]={t:Date.now(),story};const ks=Object.keys(S.sst).sort((a,b)=>S.sst[b].t-S.sst[a].t);ks.slice(40).forEach(x=>delete S.sst[x]);save()}
  catch(e){if(e&&e.code==='not_granted')smOK=false;else sstFail[k]=1}
- sstBusy='';if(TS&&TS.n===n&&TS.i===s.i&&sesSteps(s)[TS.si]==='story')drawSes()}
+ sstBusy='';if(TS&&TS.n===n&&TS.i===s.i)sesStoryRefresh(n,s)}
 function sesOpen(i){TSrest=0;const n=topL(),P=sesPlan(n);i=Math.max(0,Math.min(i,P.length-1));TS={n,i,si:0,fin:0};drawSes();applyPrefs();sesTop()}
 const smoothB=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
 function sesTop(){const el=$('#tses');if(el&&el.scrollIntoView)el.scrollIntoView({block:'start',behavior:smoothB()})}
@@ -93,19 +93,28 @@ function drawSes(){const el=$('#tses');if(!el)return;const n=topL(),P=sesPlan(n)
   ${done<tot?`<p class="sin">${esc(sesWhat(P[done]))}</p><button type="button" class="btn pri" data-ses="${done}">Start session ${done+1}</button>`
    :`<p class="sin">You finished all ${tot} sessions of ${LN(n)}.</p>${n<NFULL?`<button type="button" class="btn pri" data-sesnext="${n+1}">Start ${LN(n+1)}</button>`:''}`}
   </div>`;return}
- const s=P[TS.i],steps=sesSteps(s),si=Math.min(TS.si,steps.length-1),step=steps[si];TS.si=si;
- let body='';
- if(step==='words')body=`<p class="hint" style="margin:0 0 12px">Read each word out loud, and tap the speaker to hear it.</p><div class="vgrid">${s.words.map(wordCard).join('')}</div>`;
- if(step==='grammar')body=s.gram.map(gpCard).join('');
- if(step==='kanji')body=`<p class="hint" style="margin:0 0 12px">New kanji in this session, with Hán Việt and the parts each one is built from. Tap one for its memory tip.</p><div class="lkj">${s.kanji.map(kCard).join('')}</div>`;
- if(step==='story')body=sesStoryBody(n,s,tot-1);
- if(step==='quiz')body=`<div class="qwrap" id="tq"></div>`;
- el.innerHTML=`<div class="card ses"><div class="shd"><div><p class="sub">${LN(n)} · ${s.review?'Review':`Session ${TS.i+1} of ${tot}`}</p><h3>${STEPN[step]}</h3></div>${sesIsDone(n,TS.i)?`<button type="button" class="btn sm okb" data-sesunmark title="Tap to unmark">✓ Studied</button>`:`<button type="button" class="btn sm okb" data-sesmark>✓ Mark as studied</button>`}</div>${dots}
- <div class="ssteps" role="group" aria-label="Parts of this session">${steps.map((x,j)=>`<button type="button" data-sesstep="${j}" class="${j<si?'ok':j===si?'now':''}"${j===si?' aria-current="step"':''}>${j<si?'✓ ':''}${j+1}. ${STEPN[x]}</button>`).join('')}</div>
- <div class="sbody">${body}</div>
- ${step==='quiz'?'':`<div class="snav">${si>0?'<button type="button" class="btn" data-sesgo="-1">‹ Back</button>':'<span></span>'}<button type="button" class="btn pri" data-sesgo="1">Next: ${STEPN[steps[si+1]]} ›</button></div>`}
+ /* Dec 30: every part of the session sits on one page you scroll through (story, words, grammar, kanji, quiz).
+    The numbered chips jump to a part; nothing has to be finished before you can scroll on. */
+ const s=P[TS.i],steps=sesSteps(s);
+ const part=x=>x==='words'?`<p class="hint" style="margin:0 0 12px">Read each word out loud, and tap the speaker to hear it.</p><div class="vgrid">${s.words.map(wordCard).join('')}</div>`
+  :x==='grammar'?s.gram.map(gpCard).join('')
+  :x==='kanji'?`<p class="hint" style="margin:0 0 12px">New kanji in this session, with Hán Việt and the parts each one is built from. Tap one for its memory tip.</p><div class="lkj">${s.kanji.map(kCard).join('')}</div>`
+  :x==='story'?`<div id="tsstory">${sesStoryBody(n,s,tot-1)}</div>`
+  :`<div class="qwrap" id="tq"></div>`;
+ el.innerHTML=`<div class="card ses sesall"><div class="shd"><div><p class="sub">${LN(n)} · ${s.review?'Review':`Session ${TS.i+1} of ${tot}`}</p><h3>${esc(s.review?'Review quiz':EN[n-1])}</h3></div>${sesIsDone(n,TS.i)?`<button type="button" class="btn sm okb" data-sesunmark title="Tap to unmark">✓ Studied</button>`:`<button type="button" class="btn sm okb" data-sesmark>✓ Mark as studied</button>`}</div>${dots}
+ ${steps.length>1?`<div class="ssteps" role="group" aria-label="Jump to a part of this session">${steps.map((x,j)=>`<button type="button" data-sesjump="${x}" class="${j===0?'now':''}">${j+1}. ${STEPN[x]}</button>`).join('')}</div>`:''}
+ ${steps.map((x,j)=>`<section class="sseg" id="ss-${x}" aria-label="${STEPN[x]}">${steps.length>1?`<h4 class="ssh">${j+1}. ${STEPN[x]}</h4>`:''}<div class="sbody">${part(x)}</div></section>`).join('')}
  <div class="smark">${sesIsDone(n,TS.i)?`<span class="did">✓ Studied</span><button type="button" class="btn sm" data-sesunmark>Unmark</button>`:`<button type="button" class="btn okb" data-sesmark>✓ Mark as studied</button>`}</div></div>`;
- if(step==='quiz'){const ti=TS.i;startQuiz('tq',()=>sesQs(n,s,P),(sc,t)=>sesDone(n,ti,tot))}}
+ {const ti=TS.i;startQuiz('tq',()=>sesQs(n,s,P),(sc,t)=>sesDone(n,ti,tot))}
+ sesWatch(el)}
+/* the chip of the part you are reading lights up as you scroll */
+let sesIO=null;
+function sesWatch(el){if(sesIO)sesIO.disconnect();if(!('IntersectionObserver' in window))return;
+ sesIO=new IntersectionObserver(es=>{for(const e of es){if(!e.isIntersecting)continue;const x=e.target.id.slice(3);el.querySelectorAll('[data-sesjump]').forEach(b=>b.classList.toggle('now',b.dataset.sesjump===x))}},{rootMargin:'-35% 0px -60% 0px'});
+ el.querySelectorAll('.sseg').forEach(c=>sesIO.observe(c))}
+document.addEventListener('click',e=>{const b=e.target&&e.target.closest&&e.target.closest('[data-sesjump]');if(!b)return;const sec=document.getElementById('ss-'+b.dataset.sesjump);if(sec)sec.scrollIntoView({block:'start',behavior:smoothB()})});
+/* a story that finishes writing only swaps the story part, so a quiz in progress is kept */
+function sesStoryRefresh(n,s){const box=document.getElementById('tsstory');if(!box){drawSes();return}const P=sesPlan(n);box.innerHTML=sesStoryBody(n,s,P.length-1);if(typeof applyPrefs==='function')applyPrefs()}
 function sesDone(n,i,tot){if(!TS||TS.n!==n||TS.i!==i)return;const dt=dk(new Date());
  if(!TS.fin){TS.fin=1;const ps=sesPlan(n)[i];if(ps&&ps.words)ps.words.filter(okWord).forEach(w=>gdPlant(n,w));sesMark(n,i);S.sd[dt]=(S.sd[dt]||0)+1;act(10);save();markDay()}
  const c=S.sd[dt],last=i+1>=tot,all=sesCount(n,tot)>=tot;
