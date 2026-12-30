@@ -177,3 +177,9 @@ main button,main a.btn,main .btn,.pfav,.sxhead button{box-shadow:none!important}
  nav.tabs a.on svg{color:var(--cl-ink)!important}
  .sxind{display:none!important}
 }
+/* Feed "Today": one normal page that scrolls smoothly on phones.
+   Each story card is as tall as its story, with no snapping and no scroll box inside the card,
+   so a swipe never gets stuck inside a card or pulled back to the top of one. */
+#feed.nwmode{scroll-snap-type:none!important;-webkit-overflow-scrolling:touch}
+#feed.nwmode>.fc{height:auto!important;min-height:100%;overflow:visible!important;scroll-snap-align:none!important;scroll-snap-stop:normal!important;align-items:flex-start!important}
+#feed.nwmode .nwin{max-height:none!important;overflow:visible!important}
