@@ -1,69 +1,76 @@
 {
- "date": "2026-12-29",
- "updated": "2026-12-29T16:30:00+07:00",
+ "date": "2027-01-01",
+ "updated": "2027-01-01T11:50:00+07:00",
+ "js": 10,
+ "level": {
+  "lesson": 7,
+  "book": "Minna no Nihongo"
+ },
  "items": [
   {
-   "id": "2026-12-29-01",
+   "id": "2027-01-01-01",
    "cat": "gacha",
-   "title": "NIKKE starts the New Year with Dorothy: Goddess",
-   "sum": "A new SSR, Dorothy: Goddess, can be recruited from January 1 until January 22. The New Year story event \"Fairy Tale's End\" opens on December 31, and mail rewards from December 28 to January 3 add up to at least 35 free pulls.",
-   "date": "2026-12-28",
-   "src": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-   "yt": "HtpVpGi-nxk",
-   "vt": "FAIRY TALE'S END PV · GODDESS OF VICTORY: NIKKE",
+   "title": "Arknights: Endfield 2.0 arrives on January 7 with a free 6-star pick",
+   "sum": "Version 2.0, The Pallid's End, launches on January 7. Warfarin and Namtch join, and every player can pick one 6-star Operator for free from five choices, plus Oroberyl gifts for logging in.",
+   "date": "2026-12-29",
+   "src": "GachaGo",
+   "url": "https://gachago.com/en/news/arknights-endfield-2-0-release-date-the-pallids-end",
+   "yt": "7sT6NDAgvJY",
+   "vt": "Version 2.0 Trailer (Japanese) · Arknights: Endfield",
+   "ja": {
+    "t": [
+     "アークナイツ：エンドフィールド2.0は1月7日から",
+     "アークナイツ：エンドフィールドに.ぜろはいちがつなのかから"
+    ],
+    "vi": "Arknights: Endfield 2.0 ra mắt từ ngày 7/1"
+   },
    "talk": [
     [
      "ユキ",
-     "ニケのニュースです。ドロシー・ゴッデスは1月1日に来ます。",
-     "ニケのニュースです。ドロシー・ゴッデスはいちがつついたちにきます。",
-     "News from NIKKE. Dorothy: Goddess comes on January 1.",
-     "Tin NIKKE đây. Dorothy: Goddess sẽ đến vào ngày 1 tháng 1."
+     "アークナイツ：エンドフィールドのニュースです。バージョン2.0は1月7日からです。",
+     "アークナイツ：エンドフィールドのニュースです。バージョンに.ぜろはいちがつなのかからです。",
+     "Arknights: Endfield news. Version 2.0 starts on January 7.",
+     "Tin Arknights: Endfield. Phiên bản 2.0 bắt đầu từ ngày 7 tháng 1."
     ],
     [
      "ハル",
-     "ガチャは1月22日までです。",
-     "ガチャはいちがつにじゅうににちまでです。",
-     "Her banner runs until January 22.",
-     "Gacha của cô ấy kéo dài đến ngày 22 tháng 1."
+     "新しいキャラクターは、ワルファリンとナムチです。",
+     "あたらしいキャラクターは、ワルファリンとナムチです。",
+     "The new characters are Warfarin and Namtch.",
+     "Nhân vật mới là Warfarin và Namtch."
     ],
     [
      "ユキ",
-     "メールで、無料のガチャを35回もらいます！",
-     "メールで、むりょうのガチャをさんじゅうごかいもらいます！",
-     "You get 35 free pulls by mail!",
-     "Bạn nhận 35 lượt gacha miễn phí qua thư!"
+     "星6のキャラクターを一人、選びます。無料です！",
+     "ほしろくのキャラクターをひとり、えらびます。むりょうです！",
+     "You pick one 6-star character. It's free!",
+     "Bạn được chọn một nhân vật 6 sao. Miễn phí!"
     ]
    ],
-   "ja": {
-    "t": [
-     "ニケ：1月1日にドロシー・ゴッデス",
-     "ニケ：いちがつついたちにドロシー・ゴッデス"
-    ],
-    "vi": "NIKKE: Dorothy: Goddess sắp ra mắt ngày 1/1"
-   },
    "learn": {
     "w": [
      [
-      "来ます",
-      "きます",
-      "come",
-      "đến",
-      "LAI"
+      "7日",
+      "なのか",
+      "the 7th",
+      "ngày 7",
+      "THẤT NHẬT",
+      5
      ],
      [
-      "メール",
-      "メール",
-      "mail, email",
-      "thư, email",
-      ""
+      "一人",
+      "ひとり",
+      "one person",
+      "một người",
+      "NHẤT NHÂN",
+      11
      ],
      [
-      "もらいます",
-      "もらいます",
-      "receive, get",
-      "nhận",
-      ""
+      "選びます",
+      "えらびます",
+      "choose, pick",
+      "chọn",
+      "TUYỂN"
      ],
      [
       "無料",
@@ -71,94 +78,233 @@
       "free (no cost)",
       "miễn phí",
       "VÔ LIỆU"
-     ],
-     [
-      "～回",
-      "～かい",
-      "… times",
-      "… lần",
-      "HỒI"
      ]
     ],
     "g": {
-     "p": "～で (by means of)",
-     "l": 7,
-     "en": "で marks the means or tool: メールで = by mail, バスで = by bus, はしで = with chopsticks.",
-     "vi": "で chỉ phương tiện, công cụ: メールで = bằng thư, バスで = bằng xe buýt, はしで = bằng đũa.",
+     "p": "～から (from …)",
+     "l": 4,
+     "en": "から after a time means \"from\": 1月7日からです = it starts on January 7. Add まで for the end.",
+     "vi": "から sau thời gian nghĩa là \"từ\": 1月7日からです = bắt đầu từ ngày 7/1. Thêm まで cho điểm kết thúc.",
      "ex": [
-      "メールで、ガチャをもらいます。",
-      "メールで、ガチャをもらいます。",
-      "I get pulls by mail."
+      "バージョン2.0は1月7日からです。",
+      "バージョンに.ぜろはいちがつなのかからです。",
+      "Version 2.0 starts on January 7."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2026-12-29-02",
+   "id": "2027-01-01-02",
    "cat": "gacha",
-   "title": "Kafka joins Zenless Zone Zero on January 1",
-   "sum": "Kafka arrives as a new S-Rank agent from January 1 to January 21, with an Alice rerun until January 12. Logging in on 7 days by January 12 gives 1,600 Polychromes.",
-   "date": "2026-12-28",
-   "src": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-   "yt": "ZcnzP7AUke4",
-   "vt": "Kafka Character Demo · Zenless Zone Zero",
+   "title": "Zenless Zone Zero 3.5 brings Cecilia on January 13",
+   "sum": "Version 3.5, In Our Times, arrives on January 13 with Cecilia, a Wind Support agent, in the first banner until February 3. Hugie, an Ice agent, follows in the second banner from February 3.",
+   "date": "2026-12-30",
+   "src": "GachaGo",
+   "url": "https://gachago.com/en/news/zenless-zone-zero-3-5-release-date-cecilia-hugie",
+   "yt": "9PElQn6_M6U",
+   "vt": "Version 3.5 \"In Our Times\" Special Program · Zenless Zone Zero",
+   "ja": {
+    "t": [
+     "ゼンゼロ3.5：セシリアは1月13日に",
+     "ゼンゼロさん.ご：セシリアはいちがつじゅうさんにちに"
+    ],
+    "vi": "ZZZ 3.5: Cecilia ra mắt ngày 13/1"
+   },
    "talk": [
     [
      "ハル",
-     "ゼンレスゾーンゼロのニュースです。カフカは1月1日に来ます。",
-     "ゼンレスゾーンゼロのニュースです。カフカはいちがつついたちにきます。",
-     "Zenless Zone Zero news. Kafka comes on January 1.",
-     "Tin Zenless Zone Zero. Kafka sẽ đến vào ngày 1 tháng 1."
+     "ゼンレスゾーンゼロのバージョン3.5は、1月13日からです。",
+     "ゼンレスゾーンゼロのバージョンさん.ごは、いちがつじゅうさんにちからです。",
+     "Zenless Zone Zero version 3.5 starts on January 13.",
+     "Phiên bản 3.5 của Zenless Zone Zero bắt đầu từ ngày 13 tháng 1."
     ],
     [
      "ユキ",
-     "カフカのガチャは1月21日までです。アリスのガチャも1月12日までです。",
-     "カフカのガチャはいちがつにじゅういちにちまでです。アリスのガチャもいちがつじゅうににちまでです。",
-     "Kafka's banner runs until January 21. Alice's banner is also back, until January 12.",
-     "Gacha của Kafka đến ngày 21/1. Gacha của Alice cũng có đến ngày 12/1."
-    ],
-    [
-     "ハル",
-     "7日ログインしましょう！ポリクロームを1600もらいます。",
-     "なのかログインしましょう！ポリクロームをせんろっぴゃくもらいます。",
-     "Let's log in on 7 days! You get 1,600 Polychromes.",
-     "Hãy đăng nhập đủ 7 ngày nhé! Bạn nhận 1600 Polychrome."
+     "新しいキャラクターはセシリアです。2月3日に、もう一人のキャラクターが来ます。",
+     "あたらしいキャラクターはセシリアです。にがつみっかに、もうひとりのキャラクターがきます。",
+     "The new character is Cecilia. One more arrives on February 3.",
+     "Nhân vật mới là Cecilia. Ngày 3/2 sẽ có thêm một người nữa."
     ]
    ],
-   "ja": {
-    "t": [
-     "ゼンゼロ：1月1日にカフカ",
-     "ゼンゼロ：いちがつついたちにカフカ"
-    ],
-    "vi": "Zenless Zone Zero: Kafka ra mắt ngày 1/1"
-   },
    "learn": {
     "w": [
      [
+      "13日",
+      "じゅうさんにち",
+      "the 13th",
+      "ngày 13",
+      "THẬP TAM NHẬT",
+      5
+     ],
+     [
+      "3日",
+      "みっか",
+      "the 3rd",
+      "ngày 3",
+      "TAM NHẬT"
+     ],
+     [
+      "新しい",
+      "あたらしい",
+      "new",
+      "mới",
+      "TÂN"
+     ],
+     [
+      "来ます",
+      "きます",
+      "come",
+      "đến",
+      "LAI"
+     ]
+    ],
+    "g": {
+     "p": "time + に",
+     "l": 4,
+     "en": "Put に after a date to say when it happens: 2月3日に来ます = comes on February 3.",
+     "vi": "Thêm に sau ngày để nói khi nào: 2月3日に来ます = đến vào ngày 3/2.",
+     "ex": [
+      "2月3日に、もう一人のキャラクターが来ます。",
+      "にがつみっかに、もうひとりのキャラクターがきます。",
+      "One more comes on February 3."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-01-03",
+   "cat": "gacha",
+   "title": "Love and Deepspace's 3rd anniversary gives up to 100 free pulls",
+   "sum": "The 3rd anniversary update is live with five wedding-themed Memories, and the To Silvered Years event gives up to 100 free pulls.",
+   "date": "2026-12-29",
+   "src": "Pocket Gamer",
+   "url": "https://www.pocketgamer.com/weve-gacha-covered/december-29th-2026/",
+   "ja": {
+    "t": [
+     "恋と深空：3周年で無料ガチャ100回",
+     "こいとしんくう：さんしゅうねんでむりょうガチャひゃっかい"
+    ],
+    "vi": "Love and Deepspace: 100 lượt gacha miễn phí mừng 3 năm"
+   },
+   "talk": [
+    [
+     "ユキ",
+     "恋と深空は3周年です！",
+     "こいとしんくうはさんしゅうねんです！",
+     "Love and Deepspace turns three!",
+     "Love and Deepspace tròn 3 năm!"
+    ],
+    [
+     "ハル",
+     "イベントで、無料のガチャを100回までもらいます。",
+     "イベントで、むりょうのガチャをひゃっかいまでもらいます。",
+     "The event gives you up to 100 free pulls.",
+     "Sự kiện tặng tối đa 100 lượt gacha miễn phí."
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "3周年",
+      "さんしゅうねん",
+      "3rd anniversary",
+      "kỷ niệm 3 năm",
+      "TAM CHU NIÊN"
+     ],
+     [
+      "100回",
+      "ひゃっかい",
+      "100 times",
+      "100 lần",
+      "BÁCH HỒI",
+      11
+     ],
+     [
       "～まで",
       "～まで",
-      "until …",
-      "đến …",
+      "up to, until",
+      "đến",
       "",
       4
      ],
      [
-      "～も",
-      "～も",
-      "too, also",
-      "cũng",
-      "",
-      1
+      "もらいます",
+      "もらいます",
+      "receive, get",
+      "nhận",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "place + で",
+     "l": 6,
+     "en": "で marks where something happens: イベントで = at the event. 図書館で勉強します = I study at the library.",
+     "vi": "で chỉ nơi diễn ra hành động: イベントで = tại sự kiện. 図書館で勉強します = học ở thư viện.",
+     "ex": [
+      "イベントで、ガチャをもらいます。",
+      "イベントで、ガチャをもらいます。",
+      "You get pulls at the event."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-01-04",
+   "cat": "gacha",
+   "title": "Bleach: Brave Souls passes 110 million downloads",
+   "sum": "To celebrate 110 million downloads, a login bonus gives 10 characters (nine 5-star and one 6-star) until January 11.",
+   "date": "2026-12-29",
+   "src": "Pocket Gamer",
+   "url": "https://www.pocketgamer.com/weve-gacha-covered/december-29th-2026/",
+   "ja": {
+    "t": [
+     "ブリーチ ブレイブソウルズ、1億1000万ダウンロード",
+     "ブリーチ ブレイブソウルズ、いちおくいっせんまんダウンロード"
+    ],
+    "vi": "Bleach: Brave Souls vượt 110 triệu lượt tải"
+   },
+   "talk": [
+    [
+     "ハル",
+     "ブリーチ ブレイブソウルズは、1億1000万ダウンロードを超えました！",
+     "ブリーチ ブレイブソウルズは、いちおくいっせんまんダウンロードをこえました！",
+     "Bleach: Brave Souls has passed 110 million downloads!",
+     "Bleach: Brave Souls đã vượt 110 triệu lượt tải!"
+    ],
+    [
+     "ユキ",
+     "1月11日までログインしましょう。キャラクターを10人もらいます！",
+     "いちがつじゅういちにちまでログインしましょう。キャラクターをじゅうにんもらいます！",
+     "Log in until January 11 and you get 10 characters!",
+     "Đăng nhập đến hết ngày 11/1 nhé. Bạn nhận 10 nhân vật!"
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "1億",
+      "いちおく",
+      "100 million",
+      "một trăm triệu",
+      "NHẤT ỨC"
      ],
      [
-      "7日",
-      "なのか",
-      "7 days; the 7th",
-      "7 ngày; ngày 7",
-      "THẤT NHẬT",
-      5
+      "超えました",
+      "こえました",
+      "went past",
+      "đã vượt qua",
+      "SIÊU"
+     ],
+     [
+      "10人",
+      "じゅうにん",
+      "10 people",
+      "10 người",
+      "THẬP NHÂN",
+      11
      ],
      [
       "ログインします",
@@ -171,373 +317,56 @@
     "g": {
      "p": "～ましょう (let's …)",
      "l": 6,
-     "en": "Change ～ます to ～ましょう to say \"let's do it\": 行きましょう = let's go.",
-     "vi": "Đổi ～ます thành ～ましょう để rủ \"cùng làm nhé\": 行きましょう = đi thôi.",
+     "en": "～ましょう invites someone to do it: ログインしましょう = let's log in.",
+     "vi": "～ましょう rủ cùng làm: ログインしましょう = đăng nhập thôi.",
      "ex": [
-      "ログインしましょう！",
-      "ログインしましょう！",
-      "Let's log in!"
+      "1月11日までログインしましょう。",
+      "いちがつじゅういちにちまでログインしましょう。",
+      "Let's log in until January 11."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2026-12-29-03",
-   "cat": "gacha",
-   "title": "Wuthering Waves: Anna's banner runs until January 14",
-   "sum": "The new 5-star Anna shares the current convene with Aemeath and Mornye until January 14. The Cyberpunk: Edgerunners crossover reruns, Lucy and Rebecca, stay until February 1.",
-   "date": "2026-12-28",
-   "src": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-   "yt": "Q5Liq-FO2JY",
-   "vt": "Resonator Showcase · Anna · Wuthering Waves",
-   "talk": [
-    [
-     "ユキ",
-     "鳴潮のニュースです。アンナのガチャは1月14日までです。",
-     "めいちょうのニュースです。アンナのガチャはいちがつじゅうよっかまでです。",
-     "Wuthering Waves news. Anna's banner runs until January 14.",
-     "Tin Wuthering Waves. Gacha của Anna đến ngày 14 tháng 1."
-    ],
-    [
-     "ハル",
-     "サイバーパンクのルーシーとレベッカも来ます。2月1日までです。",
-     "サイバーパンクのルーシーとレベッカもきます。にがつついたちまでです。",
-     "Lucy and Rebecca from Cyberpunk are back too, until February 1.",
-     "Lucy và Rebecca của Cyberpunk cũng quay lại, đến ngày 1 tháng 2."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "鳴潮：アンナのガチャは1月14日まで",
-     "めいちょう：アンナのガチャはいちがつじゅうよっかまで"
-    ],
-    "vi": "Wuthering Waves: gacha Anna đến ngày 14/1"
-   },
-   "learn": {
-    "w": [
-     [
-      "鳴潮",
-      "めいちょう",
-      "Wuthering Waves (game name)",
-      "Wuthering Waves (Minh Triều)",
-      "MINH TRIỀU"
-     ],
-     [
-      "14日",
-      "じゅうよっか",
-      "the 14th",
-      "ngày 14",
-      "THẬP TỨ NHẬT",
-      5
-     ],
-     [
-      "1日",
-      "ついたち",
-      "the 1st (of a month)",
-      "ngày mùng 1",
-      "NHẤT NHẬT"
-     ],
-     [
-      "～と～",
-      "～と～",
-      "… and …",
-      "… và …",
-      "",
-      4
-     ]
-    ],
-    "g": {
-     "p": "N1 と N2 (and)",
-     "l": 4,
-     "en": "と joins two nouns: ルーシーとレベッカ = Lucy and Rebecca. Use it for nouns only, not sentences.",
-     "vi": "と nối hai danh từ: ルーシーとレベッカ = Lucy và Rebecca. Chỉ dùng cho danh từ, không nối câu.",
-     "ex": [
-      "ルーシーとレベッカも来ます。",
-      "ルーシーとレベッカもきます。",
-      "Lucy and Rebecca come too."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-04",
-   "cat": "gacha",
-   "title": "Honkai: Star Rail 4.8 gives a free 5-star Astra Yao",
-   "sum": "Version 4.8 brings the Zenless Zone Zero crossover, with Ellen and Astra Yao playable. Players who log in during the event get the limited 5-star Astra Yao for free, and the crossover warps run until February 1.",
-   "date": "2026-12-28",
-   "src": "Inven Global",
-   "url": "https://www.invenglobal.com/articles/30517/nikke-and-zenless-zone-zero-lead-a-12-game-new-year-banner-roundup",
-   "yt": "OzbfCoIYG-I",
-   "vt": "Version 4.8 Trailer · Honkai: Star Rail",
-   "talk": [
-    [
-     "ハル",
-     "スターレイルのバージョン4.8は、ゼンゼロとのコラボです！",
-     "スターレイルのバージョンよん.はちは、ゼンゼロとのコラボです！",
-     "Star Rail version 4.8 is a collab with Zenless Zone Zero!",
-     "Phiên bản 4.8 của Star Rail hợp tác với Zenless Zone Zero!"
-    ],
-    [
-     "ユキ",
-     "ログインしましょう！星5のアストラ・ヤオを無料でもらいます！",
-     "ログインしましょう！ほしごのアストラ・ヤオをむりょうでもらいます！",
-     "Let's log in! You get the 5-star Astra Yao for free!",
-     "Đăng nhập thôi! Bạn nhận Astra Yao 5 sao miễn phí!"
-    ],
-    [
-     "ハル",
-     "コラボのガチャは2月1日までです。",
-     "コラボのガチャはにがつついたちまでです。",
-     "The collab banners run until February 1.",
-     "Gacha hợp tác kéo dài đến ngày 1 tháng 2."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "スターレイル4.8：アストラ・ヤオは無料",
-     "スターレイルよん.はち：アストラ・ヤオはむりょう"
-    ],
-    "vi": "Star Rail 4.8: Astra Yao miễn phí"
-   },
-   "learn": {
-    "w": [
-     [
-      "星5",
-      "ほしご",
-      "5-star",
-      "5 sao",
-      "TINH"
-     ],
-     [
-      "無料で",
-      "むりょうで",
-      "for free",
-      "miễn phí",
-      "VÔ LIỆU"
-     ],
-     [
-      "もらいます",
-      "もらいます",
-      "receive, get",
-      "nhận",
-      ""
-     ],
-     [
-      "コラボ",
-      "コラボ",
-      "collab, crossover",
-      "hợp tác (collab)",
-      ""
-     ]
-    ],
-    "g": {
-     "p": "N を もらいます (receive N)",
-     "l": 7,
-     "en": "を marks what you receive: アストラ・ヤオをもらいます = I get Astra Yao. From someone: 友達にもらいます.",
-     "vi": "を đánh dấu vật nhận được: アストラ・ヤオをもらいます = nhận Astra Yao. Nhận từ ai: 友達にもらいます.",
-     "ex": [
-      "アストラ・ヤオを無料でもらいます。",
-      "アストラ・ヤオをむりょうでもらいます。",
-      "I get Astra Yao for free."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-05",
+   "id": "2027-01-01-05",
    "cat": "steam",
-   "title": "StarRupture passes 1 million copies on Steam",
-   "sum": "Creepy Jar, the Polish studio behind Green Hell, says its base-building survival game has sold over 1 million copies in Early Access, with more than $16.7 million in gross Steam revenue. The full 1.0 release is now planned for the second half of 2027.",
-   "date": "2026-12-28",
-   "src": "Outsider Gaming",
-   "url": "https://outsidergaming.com/starrupture-1-million-sales/",
-   "yt": "ZQywin8d2U8",
-   "vt": "StarRupture · Early Access Launch Trailer",
+   "title": "Counter-Strike 2 tops Steam's global chart",
+   "sum": "On SteamDB's weekly global top sellers for December 22 to 29, Counter-Strike 2 was No. 1, Path of Exile 2 No. 2 and Apex Legends No. 3.",
+   "date": "2026-12-29",
+   "src": "SteamDB",
+   "url": "https://steamdb.info/topsellers/",
+   "ja": {
+    "t": [
+     "スチーム：カウンターストライク2が1位",
+     "スチーム：カウンターストライクにがいちい"
+    ],
+    "vi": "Steam: Counter-Strike 2 đứng hạng 1"
+   },
    "talk": [
     [
      "ユキ",
-     "スターラプチャーは、もう100万本、売れました！",
-     "スターラプチャーは、もうひゃくまんぼん、うれました！",
-     "StarRupture has already sold 1 million copies!",
-     "StarRupture đã bán được 1 triệu bản rồi!"
+     "12月22日から29日まで、スチームの1位はカウンターストライク2です。",
+     "じゅうにがつにじゅうににちからにじゅうくにちまで、スチームのいちいはカウンターストライクにです。",
+     "From December 22 to 29, Counter-Strike 2 was No. 1 on Steam worldwide.",
+     "Từ 22 đến 29/12, Counter-Strike 2 đứng hạng 1 trên Steam toàn cầu."
     ],
     [
      "ハル",
-     "ポーランドの会社のゲームです。バージョン1.0は2027年の後半です。",
-     "ポーランドのかいしゃのゲームです。バージョンいち.ぜろはにせんにじゅうななねんのこうはんです。",
-     "It's a game by a Polish company. Version 1.0 comes in the second half of 2027.",
-     "Đây là game của một công ty Ba Lan. Bản 1.0 sẽ ra vào nửa sau năm 2027."
+     "2位はパス・オブ・エグザイル2、3位はエーペックスレジェンズです。",
+     "にいはパス・オブ・エグザイルに、さんいはエーペックスレジェンズです。",
+     "No. 2 is Path of Exile 2, and No. 3 is Apex Legends.",
+     "Hạng 2 là Path of Exile 2, hạng 3 là Apex Legends."
     ]
    ],
-   "ja": {
-    "t": [
-     "スターラプチャー、100万本！",
-     "スターラプチャー、ひゃくまんぼん！"
-    ],
-    "vi": "StarRupture bán được 1 triệu bản!"
-   },
    "learn": {
     "w": [
-     [
-      "もう",
-      "もう",
-      "already",
-      "đã … rồi",
-      ""
-     ],
-     [
-      "売れました",
-      "うれました",
-      "sold (was sold)",
-      "đã bán được",
-      "MẠI"
-     ],
-     [
-      "会社",
-      "かいしゃ",
-      "company",
-      "công ty",
-      "HỘI XÃ"
-     ],
-     [
-      "後半",
-      "こうはん",
-      "second half",
-      "nửa sau",
-      "HẬU BÁN"
-     ]
-    ],
-    "g": {
-     "p": "もう ～ました (already)",
-     "l": 7,
-     "en": "もう + ～ました means it has already happened: もう売れました = it has already sold. Answer \"not yet\" with まだです.",
-     "vi": "もう + ～ました: việc đã xảy ra rồi. もう売れました = đã bán được rồi. Trả lời \"chưa\" bằng まだです.",
-     "ex": [
-      "もう100万本、売れました。",
-      "もうひゃくまんぼん、うれました。",
-      "It has already sold 1 million copies."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-06",
-   "cat": "steam",
-   "title": "Elden Ring is back at No. 1 on Steam",
-   "sum": "Winter Sale discounts pushed Elden Ring to the top of Steam's weekly paid chart for the week ending December 22. Baldur's Gate 3, Cyberpunk 2077, Helldivers 2 and Red Dead Redemption 2 also came back into the top 10.",
-   "date": "2026-12-23",
-   "src": "OtakuKart",
-   "url": "https://otakukart.com/elden-ring-reclaims-no-1-spot-on-steam-weekly-top-sellers-chart-during-winter-sale/",
-   "yt": "qqiC88f9ogU",
-   "vt": "ELDEN RING · Official Launch Trailer",
-   "talk": [
-    [
-     "ハル",
-     "エルデンリングは、またスチームで1位です！",
-     "エルデンリングは、またスチームでいちいです！",
-     "Elden Ring is No. 1 on Steam again!",
-     "Elden Ring lại đứng hạng 1 trên Steam!"
-    ],
-    [
-     "ユキ",
-     "ウィンターセールです。バルダーズ・ゲート3もトップ10です。",
-     "ウィンターセールです。バルダーズ・ゲートすりーもトップてんです。",
-     "It's the Winter Sale. Baldur's Gate 3 is in the top 10 too.",
-     "Đang mùa Winter Sale. Baldur's Gate 3 cũng nằm trong top 10."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "エルデンリング、また1位",
-     "エルデンリング、またいちい"
-    ],
-    "vi": "Elden Ring lại đứng hạng 1"
-   },
-   "learn": {
-    "w": [
-     [
-      "また",
-      "また",
-      "again",
-      "lại",
-      ""
-     ],
      [
       "1位",
       "いちい",
-      "first place, No. 1",
+      "first place",
       "hạng 1",
       "NHẤT VỊ"
-     ],
-     [
-      "～も",
-      "～も",
-      "too, also",
-      "cũng",
-      "",
-      1
-     ]
-    ],
-    "g": {
-     "p": "N も (too, also)",
-     "l": 1,
-     "en": "も replaces は to say \"too\": バルダーズ・ゲート3もトップ10です = Baldur's Gate 3 is in the top 10 too.",
-     "vi": "も thay cho は để nói \"cũng\": バルダーズ・ゲート3もトップ10です = Baldur's Gate 3 cũng ở top 10.",
-     "ex": [
-      "バルダーズ・ゲート3もトップ10です。",
-      "バルダーズ・ゲートすりーもトップてんです。",
-      "Baldur's Gate 3 is in the top 10 too."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-07",
-   "cat": "steam",
-   "title": "New strategy game Defilade debuts at No. 2",
-   "sum": "Defilade, a real-time strategy game that came out in Early Access on December 15, went straight to second place on Steam's weekly paid chart, behind only Elden Ring.",
-   "date": "2026-12-23",
-   "src": "OtakuKart",
-   "url": "https://otakukart.com/elden-ring-reclaims-no-1-spot-on-steam-weekly-top-sellers-chart-during-winter-sale/",
-   "yt": "6vlQUZA251I",
-   "vt": "Defilade · Early Access Launch",
-   "talk": [
-    [
-     "ユキ",
-     "ディファイレードは新しいゲームです。スチームで2位です！",
-     "ディファイレードはあたらしいゲームです。スチームでにいです！",
-     "Defilade is a new game. It's No. 2 on Steam!",
-     "Defilade là một game mới. Đang đứng hạng 2 trên Steam!"
-    ],
-    [
-     "ハル",
-     "12月15日に出ました。リアルタイムストラテジーのゲームです。",
-     "じゅうにがつじゅうごにちにでました。リアルタイムストラテジーのゲームです。",
-     "It came out on December 15. It's a real-time strategy game.",
-     "Game ra mắt ngày 15 tháng 12. Là game chiến thuật thời gian thực."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "新しいゲーム、ディファイレードは2位",
-     "あたらしいゲーム、ディファイレードはにい"
-    ],
-    "vi": "Game mới Defilade đứng hạng 2"
-   },
-   "learn": {
-    "w": [
-     [
-      "新しい",
-      "あたらしい",
-      "new",
-      "mới",
-      "TÂN"
      ],
      [
       "2位",
@@ -547,143 +376,311 @@
       "NHỊ VỊ"
      ],
      [
-      "出ました",
-      "でました",
-      "came out, was released",
-      "đã ra mắt",
-      "XUẤT"
+      "3位",
+      "さんい",
+      "third place",
+      "hạng 3",
+      "TAM VỊ"
+     ],
+     [
+      "29日",
+      "にじゅうくにち",
+      "the 29th",
+      "ngày 29",
+      "",
+      5
      ]
     ],
     "g": {
-     "p": "time + に",
+     "p": "～から ～まで (from … to …)",
      "l": 4,
-     "en": "Put に after a date or clock time to say when something happens: 12月15日に出ました = it came out on December 15.",
-     "vi": "Thêm に sau ngày giờ để nói khi nào: 12月15日に出ました = ra mắt vào ngày 15/12.",
+     "en": "から is the start and まで the end: 22日から29日まで = from the 22nd to the 29th.",
+     "vi": "から là điểm bắt đầu, まで là điểm kết thúc: 22日から29日まで = từ ngày 22 đến ngày 29.",
      "ex": [
-      "12月15日に出ました。",
-      "じゅうにがつじゅうごにちにでました。",
-      "It came out on December 15."
+      "12月22日から29日までです。",
+      "じゅうにがつにじゅうににちからにじゅうくにちまでです。",
+      "It's from December 22 to 29."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2026-12-29-08",
+   "id": "2027-01-01-06",
    "cat": "steam",
-   "title": "Steam Winter Sale ends on January 4",
-   "sum": "The sale started on December 17 and ends on January 4 at 10 AM Pacific time, which is January 5 at 1 AM in Vietnam.",
-   "date": "2026-12-18",
-   "src": "Tech Insider",
-   "url": "https://tech-insider.org/steam-winter-sale-2026-ends-jan-4-steam-awards-vote-jan-2/",
+   "title": "Escape from Tarkov peaks at 61,531 players",
+   "sum": "One year after its Steam release, Escape from Tarkov reached a peak of 61,531 players at the same time on December 27.",
+   "date": "2026-12-27",
+   "src": "SteamDB on Steam News",
+   "url": "https://store.steampowered.com/news/group/4777282/view/398169224348961600",
+   "ja": {
+    "t": [
+     "タルコフ、6万1531人",
+     "タルコフ、ろくまんせんごひゃくさんじゅういちにん"
+    ],
+    "vi": "Escape from Tarkov đạt 61.531 người chơi"
+   },
    "talk": [
     [
      "ハル",
-     "スチームのウィンターセールは、1月4日までです。",
-     "スチームのウィンターセールは、いちがつよっかまでです。",
-     "The Steam Winter Sale runs until January 4.",
-     "Đợt Winter Sale của Steam kéo dài đến ngày 4 tháng 1."
+     "エスケープ・フロム・タルコフは、スチームで1年です。",
+     "エスケープ・フロム・タルコフは、スチームでいちねんです。",
+     "Escape from Tarkov has been on Steam for a year.",
+     "Escape from Tarkov đã có mặt trên Steam được một năm."
     ],
     [
      "ユキ",
-     "ベトナムの時間で、1月5日の午前1時に終わります。",
-     "ベトナムのじかんで、いちがついつかのごぜんいちじにおわります。",
-     "In Vietnam time, it ends at 1 AM on January 5.",
-     "Theo giờ Việt Nam, sale kết thúc lúc 1 giờ sáng ngày 5 tháng 1."
-    ],
-    [
-     "ハル",
-     "ゲームを買いましょう！",
-     "ゲームをかいましょう！",
-     "Let's buy some games!",
-     "Mua game thôi nào!"
+     "12月27日に、6万1531人がいっしょにプレーしました！",
+     "じゅうにがつにじゅうしちにちに、ろくまんせんごひゃくさんじゅういちにんがいっしょにプレーしました！",
+     "On December 27, 61,531 people played at the same time!",
+     "Ngày 27/12, có 61.531 người cùng chơi một lúc!"
     ]
    ],
-   "ja": {
-    "t": [
-     "スチームのセールは1月4日まで",
-     "スチームのセールはいちがつよっかまで"
-    ],
-    "vi": "Sale của Steam kéo dài đến 4/1"
-   },
    "learn": {
     "w": [
      [
-      "4日",
-      "よっか",
-      "the 4th",
-      "ngày 4",
-      "TỨ NHẬT"
+      "1年",
+      "いちねん",
+      "one year",
+      "một năm",
+      "NHẤT NIÊN"
      ],
      [
-      "午前",
-      "ごぜん",
-      "a.m., morning",
-      "buổi sáng (a.m.)",
-      "NGỌ TIỀN"
+      "いっしょに",
+      "いっしょに",
+      "together",
+      "cùng nhau",
+      "",
+      6
      ],
      [
-      "終わります",
-      "おわります",
-      "end, finish",
-      "kết thúc",
-      "CHUNG"
+      "6万",
+      "ろくまん",
+      "60,000",
+      "60 nghìn",
+      "LỤC VẠN"
      ],
      [
-      "買います",
-      "かいます",
-      "buy",
-      "mua",
-      "MÃI"
+      "プレーします",
+      "プレーします",
+      "play (a game)",
+      "chơi",
+      ""
      ]
     ],
     "g": {
-     "p": "N を V ます (object)",
+     "p": "いっしょに V (together)",
      "l": 6,
-     "en": "を marks the thing you act on: ゲームを買います = I buy games.",
-     "vi": "を đánh dấu tân ngữ: ゲームを買います = mua game.",
+     "en": "いっしょに before a verb means doing it together: いっしょにプレーしました = played together.",
+     "vi": "いっしょに trước động từ nghĩa là cùng làm: いっしょにプレーしました = đã cùng chơi.",
      "ex": [
-      "ゲームを買いましょう！",
-      "ゲームをかいましょう！",
-      "Let's buy games!"
+      "6万1531人がいっしょにプレーしました。",
+      "ろくまんせんごひゃくさんじゅういちにんがいっしょにプレーしました。",
+      "61,531 people played together."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2026-12-29-09",
+   "id": "2027-01-01-07",
    "cat": "dev",
-   "title": "GameMaker cuts staff after going free",
-   "sum": "Right after saying GameMaker will be free for commercial use, the company laid off several people and says it will go on with a smaller core team. It did not say how many people lost their jobs.",
-   "date": "2026-12-19",
-   "src": "GameFromScratch",
-   "url": "https://gamefromscratch.com/layoffs-at-gamemaker/",
-   "yt": "LFXWj0uFbac",
-   "vt": "Is GameMaker in Trouble? · Gamefromscratch",
+   "title": "GTA 6 has sold an estimated 65.4 million copies",
+   "sum": "Alinea Analytics estimates GTA 6 at 65.4 million copies and $5.7 billion, with $203.9 million in Christmas week alone. These are outside estimates, not Rockstar's own figures.",
+   "date": "2026-12-29",
+   "src": "Wccftech",
+   "url": "https://wccftech.com/grand-theft-auto-vi-sold-65-4-million-copies-outselling-3-6x-combined/",
+   "yt": "_yl5ELcmugI",
+   "vt": "Grand Theft Auto VI: Out Now · Rockstar Games",
+   "ja": {
+    "t": [
+     "GTA6、6540万本",
+     "GTAシックス、ろくせんごひゃくよんじゅうまんぼん"
+    ],
+    "vi": "GTA 6 bán khoảng 65,4 triệu bản"
+   },
    "talk": [
     [
      "ユキ",
-     "ゲームメーカーの会社は、社員をレイオフしました。",
-     "ゲームメーカーのかいしゃは、しゃいんをレイオフしました。",
-     "The company behind GameMaker laid off some employees.",
-     "Công ty làm GameMaker đã cho một số nhân viên nghỉ việc."
+     "GTA6は、もう6540万本、売れました。",
+     "GTAシックスは、もうろくせんごひゃくよんじゅうまんぼん、うれました。",
+     "GTA 6 has already sold 65.4 million copies.",
+     "GTA 6 đã bán được 65,4 triệu bản rồi."
     ],
     [
      "ハル",
-     "ゲームメーカーは、今は無料です。でも、チームは小さいです。",
-     "ゲームメーカーは、いまはむりょうです。でも、チームはちいさいです。",
-     "GameMaker is free now, even for commercial games. But the team is smaller.",
-     "GameMaker giờ miễn phí. Nhưng đội ngũ đã nhỏ lại."
+     "アリネア・アナリティクスの計算です。ロックスターの数字じゃありません。",
+     "アリネア・アナリティクスのけいさんです。ロックスターのすうじじゃありません。",
+     "That's Alinea Analytics' estimate, not Rockstar's own number.",
+     "Đây là ước tính của Alinea Analytics, không phải số của Rockstar."
+    ],
+    [
+     "ユキ",
+     "クリスマスの1週間で、2億390万ドルです！",
+     "クリスマスのいっしゅうかんで、におくさんびゃくきゅうじゅうまんドルです！",
+     "Christmas week alone brought in $203.9 million!",
+     "Chỉ riêng tuần Giáng sinh đã thu về 203,9 triệu đô!"
     ]
    ],
+   "learn": {
+    "w": [
+     [
+      "売れました",
+      "うれました",
+      "sold (was sold)",
+      "đã bán được",
+      "MẠI"
+     ],
+     [
+      "計算",
+      "けいさん",
+      "calculation, estimate",
+      "tính toán",
+      "KẾ TOÁN"
+     ],
+     [
+      "数字",
+      "すうじ",
+      "number, figure",
+      "con số",
+      "SỐ TỰ"
+     ],
+     [
+      "1週間",
+      "いっしゅうかん",
+      "one week",
+      "một tuần",
+      "NHẤT CHU GIAN"
+     ]
+    ],
+    "g": {
+     "p": "N じゃありません (is not N)",
+     "l": 1,
+     "en": "じゃありません is the \"not\" form of です: ロックスターの数字じゃありません = it isn't Rockstar's number.",
+     "vi": "じゃありません là dạng phủ định của です: ロックスターの数字じゃありません = không phải số của Rockstar.",
+     "ex": [
+      "ロックスターの数字じゃありません。",
+      "ロックスターのすうじじゃありません。",
+      "It isn't Rockstar's number."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-01-08",
+   "cat": "dev",
+   "title": "GameMaker's GMRT games no longer need the $99.99 licence",
+   "sum": "From January 1, games built on GMRT, GameMaker's new runtime, can be sold on desktop, mobile, web and GX Games without the $99.99 Professional licence. GMRT is still in beta, and consoles still need the Enterprise plan.",
+   "date": "2026-12-13",
+   "src": "Indie Tooling",
+   "url": "https://indietooling.com/posts/engines-2026-recap-pick-for-2027",
    "ja": {
     "t": [
-     "ゲームメーカーの会社がレイオフ",
-     "ゲームメーカーのかいしゃがレイオフ"
+     "ゲームメーカー：1月1日からライセンスは要りません",
+     "ゲームメーカー：いちがつついたちからライセンスはいりません"
     ],
-    "vi": "Công ty GameMaker cắt giảm nhân sự"
+    "vi": "GameMaker: từ 1/1 không cần giấy phép 99,99 đô"
    },
+   "talk": [
+    [
+     "ハル",
+     "ゲームメーカーの新しいGMRTのニュースです。",
+     "ゲームメーカーのあたらしいGMRTのニュースです。",
+     "News about GameMaker's new GMRT runtime.",
+     "Tin về GMRT, nền tảng chạy mới của GameMaker."
+    ],
+    [
+     "ユキ",
+     "1月1日から、99.99ドルのライセンスは要りません！",
+     "いちがつついたちから、きゅうじゅうきゅう.きゅうじゅうきゅうドルのライセンスはいりません！",
+     "From January 1, you don't need the $99.99 licence!",
+     "Từ ngày 1/1, không cần giấy phép 99,99 đô nữa!"
+    ],
+    [
+     "ハル",
+     "GMRTのゲームを、パソコンとスマホとウェブで売ります。でも、コンソールはエンタープライズプランです。",
+     "GMRTのゲームを、パソコンとスマホとウェブでうります。でも、コンソールはエンタープライズプランです。",
+     "You can sell GMRT games on PC, phones and the web. Consoles still need the Enterprise plan.",
+     "Bạn bán game GMRT trên máy tính, điện thoại và web. Còn console vẫn cần gói Enterprise."
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "要ります",
+      "いります",
+      "need",
+      "cần",
+      "YẾU"
+     ],
+     [
+      "売ります",
+      "うります",
+      "sell",
+      "bán",
+      "MẠI"
+     ],
+     [
+      "パソコン",
+      "パソコン",
+      "computer, PC",
+      "máy tính",
+      ""
+     ],
+     [
+      "でも",
+      "でも",
+      "but",
+      "nhưng",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "N1 と N2 と N3 (and)",
+     "l": 4,
+     "en": "と joins nouns in a list: パソコンとスマホとウェブ = PC, phones and the web.",
+     "vi": "と nối các danh từ: パソコンとスマホとウェブ = máy tính, điện thoại và web.",
+     "ex": [
+      "パソコンとスマホとウェブで売ります。",
+      "パソコンとスマホとウェブでうります。",
+      "You sell on PC, phones and the web."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-01-09",
+   "cat": "dev",
+   "title": "Game layoffs reached 13,924 in 2026",
+   "sum": "Amir Satvat counted 13,924 game industry job cuts in 2026 across 232 layoff events, and starts 2027 with a forecast of about 20,000.",
+   "date": "2026-12-29",
+   "src": "GamesBeat",
+   "url": "https://gamesbeat.com/gaming-layoffs-could-hit-20000-in-2027-amir-satvat",
+   "ja": {
+    "t": [
+     "2026年のゲームのレイオフは1万3924人",
+     "にせんにじゅうろくねんのゲームのレイオフはいちまんさんぜんきゅうひゃくにじゅうよにん"
+    ],
+    "vi": "Năm 2026 có 13.924 người trong ngành game mất việc"
+   },
+   "talk": [
+    [
+     "ユキ",
+     "2026年、ゲームの会社で1万3924人が仕事をなくしました。",
+     "にせんにじゅうろくねん、ゲームのかいしゃでいちまんさんぜんきゅうひゃくにじゅうよにんがしごとをなくしました。",
+     "In 2026, 13,924 people at game companies lost their jobs.",
+     "Năm 2026, 13.924 người ở các công ty game đã mất việc."
+    ],
+    [
+     "ハル",
+     "アミール・サトヴァトさんの数字です。2027年は2万人ぐらいです。",
+     "アミール・サトヴァトさんのすうじです。にせんにじゅうななねんはにまんにんぐらいです。",
+     "That's Amir Satvat's count. The forecast for 2027 is about 20,000.",
+     "Đây là số liệu của Amir Satvat. Dự báo năm 2027 là khoảng 20.000 người."
+    ]
+   ],
    "learn": {
     "w": [
      [
@@ -694,195 +691,6 @@
       "HỘI XÃ"
      ],
      [
-      "社員",
-      "しゃいん",
-      "employee",
-      "nhân viên",
-      "XÃ VIÊN"
-     ],
-     [
-      "今",
-      "いま",
-      "now",
-      "bây giờ",
-      "KIM"
-     ],
-     [
-      "小さい",
-      "ちいさい",
-      "small",
-      "nhỏ",
-      "TIỂU"
-     ]
-    ],
-    "g": {
-     "p": "～ました (past)",
-     "l": 4,
-     "en": "～ます becomes ～ました for the past: レイオフしました = (they) laid off.",
-     "vi": "～ます đổi thành ～ました để nói quá khứ: レイオフしました = đã cắt giảm.",
-     "ex": [
-      "社員をレイオフしました。",
-      "しゃいんをレイオフしました。",
-      "They laid off employees."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-10",
-   "cat": "dev",
-   "title": "2026 in games: GTA 6, layoffs and BioWare's closure",
-   "sum": "GTA 6 launched and won Game of the Year at The Game Awards. Xbox cut 3,200 jobs, EA was bought in a $55 billion deal, and BioWare was shut down. Sony also plans to stop making discs for new PlayStation games from January 2028.",
-   "date": "2026-12-25",
-   "src": "80.lv",
-   "url": "https://80.lv/articles/2026-gaming-industry-recap-gta-6-bioware-s-closure-sony-s-digital-shift",
-   "yt": "_yl5ELcmugI",
-   "vt": "Grand Theft Auto VI: Out Now · Rockstar Games",
-   "talk": [
-    [
-     "ハル",
-     "GTA6は、2026年に出ました！",
-     "GTAシックスは、にせんにじゅうろくねんにでました！",
-     "GTA 6 came out in 2026!",
-     "GTA 6 đã ra mắt năm 2026!"
-    ],
-    [
-     "ユキ",
-     "ゲーム・オブ・ザ・イヤーも取りました。",
-     "ゲーム・オブ・ザ・イヤーもとりました。",
-     "It also won Game of the Year.",
-     "Nó cũng giành giải Game of the Year."
-    ],
-    [
-     "ハル",
-     "でも、大変な年でした。バイオウェアは終わりました。",
-     "でも、たいへんなとしでした。バイオウェアはおわりました。",
-     "But it was a hard year. The studio BioWare closed.",
-     "Nhưng đó là một năm khó khăn. Studio BioWare đã đóng cửa."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "2026年のゲーム：GTA6など",
-     "にせんにじゅうろくねんのゲーム：GTAシックスなど"
-    ],
-    "vi": "Game năm 2026: GTA 6 và hơn thế"
-   },
-   "learn": {
-    "w": [
-     [
-      "年",
-      "とし",
-      "year (after a number it is read ねん)",
-      "năm (sau số đọc là ねん)",
-      "NIÊN"
-     ],
-     [
-      "取りました",
-      "とりました",
-      "took, won",
-      "đã giành",
-      "THỦ"
-     ],
-     [
-      "大変",
-      "たいへん",
-      "hard, tough",
-      "vất vả, khó khăn",
-      "ĐẠI BIẾN"
-     ],
-     [
-      "終わりました",
-      "おわりました",
-      "ended",
-      "đã kết thúc",
-      "CHUNG"
-     ]
-    ],
-    "g": {
-     "p": "year + に",
-     "l": 5,
-     "en": "Years take に too: 2026年に出ました = it came out in 2026. (今日, 毎日 and 来年 take no に.)",
-     "vi": "Năm cũng dùng に: 2026年に出ました = ra mắt năm 2026. (今日, 毎日, 来年 thì không có に.)",
-     "ex": [
-      "2026年に出ました。",
-      "にせんにじゅうろくねんにでました。",
-      "It came out in 2026."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-11",
-   "cat": "jobs",
-   "title": "Wizcorp is hiring an Unreal Engine game programmer",
-   "sum": "The Tokyo game studio takes applications from abroad and lists relocation to Japan. Overseas applicants need about 7 years of software work, including 6 with Unreal Engine and console games.",
-   "date": "2026-12-23",
-   "src": "TokyoDev",
-   "url": "https://www.tokyodev.com/companies/wizcorp/jobs/unreal-engine-game-programmer",
-   "job": {
-    "company": "Wizcorp",
-    "city": "Tokyo",
-    "role": "Unreal Engine Game Programmer",
-    "jp": "Conversational, JLPT N3+",
-    "pay": "¥4.8M to ¥7.92M a year",
-    "exp": "7+ years from abroad",
-    "abroad": true,
-    "move": true
-   },
-   "talk": [
-    [
-     "ユキ",
-     "日本の仕事のニュースです。東京の会社、ウィズコープです。",
-     "にほんのしごとのニュースです。とうきょうのかいしゃ、ウィズコープです。",
-     "Jobs in Japan. This one is Wizcorp, a company in Tokyo.",
-     "Tin việc làm ở Nhật. Lần này là Wizcorp, một công ty ở Tokyo."
-    ],
-    [
-     "ハル",
-     "アンリアルエンジンのエンジニアです。海外からも大丈夫です。",
-     "アンリアルエンジンのエンジニアです。かいがいからもだいじょうぶです。",
-     "They want an Unreal Engine engineer. Applying from abroad is fine.",
-     "Họ tìm kỹ sư Unreal Engine. Ứng tuyển từ nước ngoài cũng được."
-    ],
-    [
-     "ユキ",
-     "日本語はN3です。給料は1年480万円から792万円までです。",
-     "にほんごはNさんです。きゅうりょうはいちねんよんひゃくはちじゅうまんえんからななひゃくきゅうじゅうにまんえんまでです。",
-     "Japanese at about N3. Pay is 4.8 to 7.92 million yen a year.",
-     "Tiếng Nhật khoảng N3. Lương từ 4,8 đến 7,92 triệu yên một năm."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "日本の仕事：ウィズコープ（アンリアル）",
-     "にほんのしごと：ウィズコープ（アンリアル）"
-    ],
-    "vi": "Việc ở Nhật: Wizcorp (Unreal)",
-    "job": {
-     "role": [
-      "ゲームプログラマー（アンリアルエンジン）",
-      "ゲームプログラマー（アンリアルエンジン）"
-     ],
-     "jp": [
-      "N3ぐらい",
-      "Nさんぐらい"
-     ],
-     "pay": [
-      "1年480万〜792万円",
-      "いちねんよんひゃくはちじゅうまん〜ななひゃくきゅうじゅうにまんえん"
-     ],
-     "exp": [
-      "海外から：7年ぐらい",
-      "かいがいから：ななねんぐらい"
-     ]
-    }
-   },
-   "learn": {
-    "w": [
-     [
       "仕事",
       "しごと",
       "job, work",
@@ -890,232 +698,82 @@
       "SĨ SỰ"
      ],
      [
-      "エンジニア",
-      "エンジニア",
-      "engineer",
-      "kỹ sư",
-      ""
+      "数字",
+      "すうじ",
+      "number, figure",
+      "con số",
+      "SỐ TỰ"
      ],
      [
-      "海外",
-      "かいがい",
-      "abroad, overseas",
-      "nước ngoài",
-      "HẢI NGOẠI"
-     ],
-     [
-      "給料",
-      "きゅうりょう",
-      "pay, salary",
-      "lương",
-      "CẤP LIỆU"
-     ],
-     [
-      "～円",
-      "～えん",
-      "… yen",
-      "… yên",
-      "VIÊN",
-      3
+      "ぐらい",
+      "ぐらい",
+      "about",
+      "khoảng",
+      "",
+      5
      ]
     ],
     "g": {
-     "p": "～から ～まで (from … to …)",
-     "l": 4,
-     "en": "から is the start and まで the end, for times, places and prices: 480万円から792万円まで = from 4.8 to 7.92 million yen.",
-     "vi": "から là điểm bắt đầu, まで là điểm kết thúc (thời gian, nơi chốn, giá): 480万円から792万円まで = từ 4,8 đến 7,92 triệu yên.",
+     "p": "place + で",
+     "l": 6,
+     "en": "で marks where something happens: ゲームの会社で = at game companies.",
+     "vi": "で chỉ nơi xảy ra: ゲームの会社で = ở các công ty game.",
      "ex": [
-      "480万円から792万円までです。",
-      "よんひゃくはちじゅうまんえんからななひゃくきゅうじゅうにまんえんまでです。",
-      "From 4.8 to 7.92 million yen."
+      "ゲームの会社で、仕事をなくしました。",
+      "ゲームのかいしゃで、しごとをなくしました。",
+      "People lost jobs at game companies."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2026-12-29-12",
+   "id": "2027-01-01-10",
    "cat": "jobs",
-   "title": "Wizcorp also needs a game server programmer",
-   "sum": "A second Wizcorp role builds the servers behind its games. It is open to people abroad who will move to Japan, and asks for conversational Japanese and business English.",
-   "date": "2026-12-23",
-   "src": "TokyoDev",
-   "url": "https://www.tokyodev.com/companies/wizcorp/jobs/game-server-programmer",
-   "job": {
-    "company": "Wizcorp",
-    "city": "Tokyo",
-    "role": "Game Server Programmer",
-    "jp": "Conversational, JLPT N3+",
-    "pay": "¥4.8M to ¥7.2M a year",
-    "abroad": true,
-    "move": true
-   },
-   "talk": [
-    [
-     "ハル",
-     "ウィズコープのもう一つの仕事は、サーバーのエンジニアです。",
-     "ウィズコープのもうひとつのしごとは、サーバーのエンジニアです。",
-     "Wizcorp's other job is a game server engineer.",
-     "Công việc còn lại của Wizcorp là kỹ sư server."
-    ],
-    [
-     "ユキ",
-     "日本語と英語を使います。",
-     "にほんごとえいごをつかいます。",
-     "You use Japanese and English at work.",
-     "Dùng tiếng Nhật và tiếng Anh khi làm việc."
-    ],
-    [
-     "ハル",
-     "給料は1年480万円から720万円までです。",
-     "きゅうりょうはいちねんよんひゃくはちじゅうまんえんからななひゃくにじゅうまんえんまでです。",
-     "Pay is 4.8 to 7.2 million yen a year.",
-     "Lương từ 4,8 đến 7,2 triệu yên một năm."
-    ]
-   ],
-   "ja": {
-    "t": [
-     "日本の仕事：ウィズコープ（サーバー）",
-     "にほんのしごと：ウィズコープ（サーバー）"
-    ],
-    "vi": "Việc ở Nhật: Wizcorp (server)",
-    "job": {
-     "role": [
-      "ゲームサーバーのプログラマー",
-      "ゲームサーバーのプログラマー"
-     ],
-     "jp": [
-      "N3ぐらい",
-      "Nさんぐらい"
-     ],
-     "pay": [
-      "1年480万〜720万円",
-      "いちねんよんひゃくはちじゅうまん〜ななひゃくにじゅうまんえん"
-     ]
-    }
-   },
-   "learn": {
-    "w": [
-     [
-      "日本語",
-      "にほんご",
-      "Japanese (language)",
-      "tiếng Nhật",
-      "NHẬT BẢN NGỮ"
-     ],
-     [
-      "英語",
-      "えいご",
-      "English (language)",
-      "tiếng Anh",
-      "ANH NGỮ"
-     ],
-     [
-      "使います",
-      "つかいます",
-      "use",
-      "dùng, sử dụng",
-      "SỬ"
-     ],
-     [
-      "もう一つ",
-      "もうひとつ",
-      "one more, the other",
-      "một cái nữa",
-      "NHẤT",
-      11
-     ]
-    ],
-    "g": {
-     "p": "N1 と N2 を V (N1 and N2)",
-     "l": 4,
-     "en": "と joins the two things you use: 日本語と英語を使います = I use Japanese and English.",
-     "vi": "と nối hai danh từ: 日本語と英語を使います = dùng tiếng Nhật và tiếng Anh.",
-     "ex": [
-      "日本語と英語を使います。",
-      "にほんごとえいごをつかいます。",
-      "I use Japanese and English."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2026-12-29-13",
-   "cat": "jobs",
-   "title": "Money Forward hires senior engineers from abroad",
-   "sum": "The Tokyo fintech company sponsors visas and helps with the move to Japan for its Cloud Accounting team. No Japanese is needed, and the team works mostly in Ruby, with one office day a week.",
-   "date": "2026-12-10",
+   "title": "Metanomaly hires an ML infrastructure engineer from abroad",
+   "sum": "The Tokyo company takes applicants from abroad for a hybrid machine learning infrastructure role, with visa sponsorship and relocation to Japan. No Japanese is needed; fluent English is.",
+   "date": "2026-12-31",
    "src": "Japan Dev",
-   "url": "https://japan-dev.com/jobs/money-forward/money-forward-senior-software-engineer--accounting-development-division-tokyo-veh5rb",
-   "job": {
-    "company": "Money Forward",
-    "city": "Tokyo",
-    "role": "Senior Software Engineer",
-    "jp": "Not needed",
-    "pay": "¥9M to ¥12M a year",
-    "exp": "About 5+ years",
-    "visa": true,
-    "abroad": true,
-    "move": true
-   },
-   "talk": [
-    [
-     "ユキ",
-     "マネーフォワードは東京の会社です。海外からエンジニアを探します。",
-     "マネーフォワードはとうきょうのかいしゃです。かいがいからエンジニアをさがします。",
-     "Money Forward is a company in Tokyo. They look for engineers from abroad.",
-     "Money Forward là công ty ở Tokyo. Họ tuyển kỹ sư từ nước ngoài."
-    ],
-    [
-     "ハル",
-     "仕事は英語です。ビザもサポートします！",
-     "しごとはえいごです。ビザもサポートします！",
-     "The work is in English. They help with your visa too!",
-     "Làm việc bằng tiếng Anh. Họ còn hỗ trợ visa nữa!"
-    ],
-    [
-     "ユキ",
-     "給料は1年900万円から1200万円までです。",
-     "きゅうりょうはいちねんきゅうひゃくまんえんからせんにひゃくまんえんまでです。",
-     "Pay is 9 to 12 million yen a year.",
-     "Lương từ 9 đến 12 triệu yên một năm."
-    ]
-   ],
+   "url": "https://japan-dev.com/jobs/metanomaly/metanomaly-machine-learning-infrastructure-engineer-07tjyc",
    "ja": {
     "t": [
-     "日本の仕事：マネーフォワード",
-     "にほんのしごと：マネーフォワード"
+     "日本の仕事：メタノマリー",
+     "にほんのしごと：メタノマリー"
     ],
-    "vi": "Việc ở Nhật: Money Forward",
+    "vi": "Việc ở Nhật: Metanomaly",
     "job": {
      "role": [
-      "シニアエンジニア",
-      "シニアエンジニア"
+      "AIインフラのエンジニア",
+      "AIインフラのエンジニア"
      ],
      "jp": [
-      "いりません",
+      "要りません",
       "いりません"
      ],
-     "pay": [
-      "1年900万〜1200万円",
-      "いちねんきゅうひゃくまん〜せんにひゃくまんえん"
-     ],
      "exp": [
-      "5年ぐらい",
-      "ごねんぐらい"
+      "1〜2年ぐらいから",
+      "いち〜にねんぐらいから"
      ]
     }
    },
+   "talk": [
+    [
+     "ハル",
+     "東京の会社、メタノマリーは、AIのインフラのエンジニアを探します。",
+     "とうきょうのかいしゃ、メタノマリーは、AIのインフラのエンジニアをさがします。",
+     "Metanomaly, a company in Tokyo, is looking for an AI infrastructure engineer.",
+     "Metanomaly, một công ty ở Tokyo, đang tìm kỹ sư hạ tầng AI."
+    ],
+    [
+     "ユキ",
+     "日本語は要りません。英語の仕事です。ビザと引っ越しもサポートします。",
+     "にほんごはいりません。えいごのしごとです。ビザとひっこしもサポートします。",
+     "No Japanese needed; the work is in English. They help with your visa and move too.",
+     "Không cần tiếng Nhật, làm việc bằng tiếng Anh. Họ còn hỗ trợ visa và chuyển nhà."
+    ]
+   ],
    "learn": {
     "w": [
-     [
-      "東京",
-      "とうきょう",
-      "Tokyo",
-      "Tokyo",
-      "ĐÔNG KINH"
-     ],
      [
       "探します",
       "さがします",
@@ -1131,105 +789,213 @@
       "ANH NGỮ"
      ],
      [
-      "ビザ",
-      "ビザ",
-      "visa",
-      "visa",
-      ""
+      "引っ越し",
+      "ひっこし",
+      "moving house",
+      "chuyển nhà",
+      "DẪN VIỆT"
+     ],
+     [
+      "要ります",
+      "いります",
+      "need",
+      "cần",
+      "YẾU"
      ]
     ],
     "g": {
-     "p": "N1 は N2 です (N1 is N2)",
+     "p": "N1 は N2 です",
      "l": 1,
-     "en": "The first pattern in Minna: マネーフォワードは東京の会社です = Money Forward is a Tokyo company. の links nouns: 東京の会社 = a company in Tokyo.",
-     "vi": "Mẫu đầu tiên trong Minna: マネーフォワードは東京の会社です = Money Forward là công ty ở Tokyo. の nối danh từ: 東京の会社 = công ty ở Tokyo.",
+     "en": "The first Minna pattern: 英語の仕事です = it's an English-language job. の joins two nouns.",
+     "vi": "Mẫu đầu tiên trong Minna: 英語の仕事です = công việc bằng tiếng Anh. の nối hai danh từ.",
      "ex": [
-      "マネーフォワードは東京の会社です。",
-      "マネーフォワードはとうきょうのかいしゃです。",
-      "Money Forward is a company in Tokyo."
+      "英語の仕事です。",
+      "えいごのしごとです。",
+      "It's a job in English."
      ]
     }
+   },
+   "job": {
+    "company": "Metanomaly",
+    "city": "Tokyo",
+    "role": "Machine Learning Infrastructure Engineer",
+    "jp": "Not required",
+    "pay": "",
+    "exp": "About 1-2+ years",
+    "visa": true,
+    "move": true,
+    "abroad": true
    },
    "vo": "j"
   },
   {
-   "id": "2026-12-29-14",
+   "id": "2027-01-01-11",
    "cat": "jobs",
-   "title": "Rakuten: DevOps engineer with visa support",
-   "sum": "Rakuten's data platform team in Tokyo sponsors visas and supports relocation. The listing says Japanese isn't required, but the interview checks business Japanese at about JLPT N2.",
-   "date": "2026-11-20",
+   "title": "DeepX needs a technical project manager",
+   "sum": "DeepX, a Tokyo company automating cranes and excavators, is hiring a technical project manager with 3+ years leading software teams. It sponsors visas, supports relocation, and Japanese isn't required.",
+   "date": "2026-12-25",
    "src": "Japan Dev",
-   "url": "https://japan-dev.com/jobs/rakuten/rakuten-group-inc-rakuten-groupdevops-engineer--data-platform-department-dpd-6pdux9",
+   "url": "https://japan-dev.com/jobs/deepx/deepx-technical-project-manager-6kg1t6",
+   "ja": {
+    "t": [
+     "日本の仕事：ディープエックス",
+     "にほんのしごと：ディープエックス"
+    ],
+    "vi": "Việc ở Nhật: DeepX",
+    "job": {
+     "role": [
+      "テクニカル・プロジェクトマネージャー",
+      "テクニカル・プロジェクトマネージャー"
+     ],
+     "jp": [
+      "要りません",
+      "いりません"
+     ],
+     "exp": [
+      "3年から",
+      "さんねんから"
+     ]
+    }
+   },
+   "talk": [
+    [
+     "ユキ",
+     "ディープエックスは東京の会社です。クレーンとショベルカーのAIを作ります。",
+     "ディープエックスはとうきょうのかいしゃです。クレーンとショベルカーのAIをつくります。",
+     "DeepX is a Tokyo company. They build AI for cranes and excavators.",
+     "DeepX là công ty ở Tokyo. Họ làm AI cho cần cẩu và máy xúc."
+    ],
+    [
+     "ハル",
+     "テクニカル・プロジェクトマネージャーを探します。日本語は要りません。",
+     "テクニカル・プロジェクトマネージャーをさがします。にほんごはいりません。",
+     "They want a technical project manager. No Japanese needed.",
+     "Họ tìm quản lý dự án kỹ thuật. Không cần tiếng Nhật."
+    ],
+    [
+     "ユキ",
+     "3年の経験が要ります。ビザと引っ越しもサポートします。",
+     "さんねんのけいけんがいります。ビザとひっこしもサポートします。",
+     "You need 3 years of experience. They help with your visa and move too.",
+     "Cần 3 năm kinh nghiệm. Có hỗ trợ visa và chuyển nhà."
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "作ります",
+      "つくります",
+      "make, build",
+      "làm, chế tạo",
+      "TÁC"
+     ],
+     [
+      "経験",
+      "けいけん",
+      "experience",
+      "kinh nghiệm",
+      "KINH NGHIỆM"
+     ],
+     [
+      "3年",
+      "さんねん",
+      "3 years",
+      "3 năm",
+      "TAM NIÊN"
+     ],
+     [
+      "要ります",
+      "いります",
+      "need",
+      "cần",
+      "YẾU"
+     ]
+    ],
+    "g": {
+     "p": "N1 と N2 (and)",
+     "l": 4,
+     "en": "と joins two nouns: クレーンとショベルカー = cranes and excavators.",
+     "vi": "と nối hai danh từ: クレーンとショベルカー = cần cẩu và máy xúc.",
+     "ex": [
+      "クレーンとショベルカーのAIを作ります。",
+      "クレーンとショベルカーのAIをつくります。",
+      "They make AI for cranes and excavators."
+     ]
+    }
+   },
    "job": {
-    "company": "Rakuten",
+    "company": "DeepX",
     "city": "Tokyo",
-    "role": "DevOps Engineer, Data Platform",
-    "jp": "Interview checks about N2",
-    "pay": "¥5.6M to ¥7.5M a year",
+    "role": "Technical Project Manager",
+    "jp": "Not required (a plus)",
+    "pay": "",
+    "exp": "3+ years",
     "visa": true,
-    "abroad": true,
-    "move": true
+    "move": true,
+    "abroad": true
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-01-12",
+   "cat": "jobs",
+   "title": "AI Robot Association hires a data engineer",
+   "sum": "The Tokyo non-profit AI Robot Association wants a data engineer for robot data pipelines, on a renewable one-year contract. It asks for everyday Japanese and 5+ years of data engineering, and sponsors visas and relocation.",
+   "date": "2026-12-22",
+   "src": "Japan Dev",
+   "url": "https://japan-dev.com/jobs/ai-robot-association/ai-robot-association-airoa-data-engineer-eem93t",
+   "ja": {
+    "t": [
+     "日本の仕事：AIロボット協会",
+     "にほんのしごと：AIロボットきょうかい"
+    ],
+    "vi": "Việc ở Nhật: AI Robot Association",
+    "job": {
+     "role": [
+      "データエンジニア（1年の契約）",
+      "データエンジニア（いちねんのけいやく）"
+     ],
+     "jp": [
+      "毎日の会話ぐらい",
+      "まいにちのかいわぐらい"
+     ],
+     "exp": [
+      "5年から",
+      "ごねんから"
+     ]
+    }
    },
    "talk": [
     [
      "ハル",
-     "楽天も、東京でエンジニアを探します。ビザもサポートします。",
-     "らくてんも、とうきょうでエンジニアをさがします。ビザもサポートします。",
-     "Rakuten is looking for an engineer in Tokyo too, with visa support.",
-     "Rakuten cũng tuyển kỹ sư ở Tokyo, có hỗ trợ visa."
+     "AIロボット協会は東京のグループです。データエンジニアを探します。",
+     "AIロボットきょうかいはとうきょうのグループです。データエンジニアをさがします。",
+     "The AI Robot Association is a group in Tokyo. They're looking for a data engineer.",
+     "AI Robot Association là một tổ chức ở Tokyo. Họ đang tìm kỹ sư dữ liệu."
     ],
     [
      "ユキ",
-     "でも、面接はN2ぐらいの日本語です。",
-     "でも、めんせつはNにぐらいのにほんごです。",
-     "But the interview checks your Japanese, at about N2.",
-     "Nhưng buổi phỏng vấn kiểm tra tiếng Nhật, khoảng N2."
+     "日本語は毎日の会話ぐらいです。経験は5年です。",
+     "にほんごはまいにちのかいわぐらいです。けいけんはごねんです。",
+     "You need everyday conversational Japanese and 5 years of experience.",
+     "Cần tiếng Nhật giao tiếp hằng ngày và 5 năm kinh nghiệm."
     ],
     [
      "ハル",
-     "毎日、日本語を勉強しましょう！",
-     "まいにち、にほんごをべんきょうしましょう！",
-     "Let's study Japanese every day!",
-     "Mỗi ngày cùng học tiếng Nhật nhé!"
+     "ビザもサポートします。毎日、日本語を勉強しましょう！",
+     "ビザもサポートします。まいにち、にほんごをべんきょうしましょう！",
+     "They support visas too. Let's study Japanese every day!",
+     "Họ cũng hỗ trợ visa. Mỗi ngày cùng học tiếng Nhật nhé!"
     ]
    ],
-   "ja": {
-    "t": [
-     "日本の仕事：楽天（ビザあり）",
-     "にほんのしごと：らくてん（ビザあり）"
-    ],
-    "vi": "Việc ở Nhật: Rakuten (có visa)",
-    "job": {
-     "role": [
-      "デブオプスエンジニア",
-      "デブオプスエンジニア"
-     ],
-     "jp": [
-      "面接でN2ぐらい",
-      "めんせつでNにぐらい"
-     ],
-     "pay": [
-      "1年560万〜750万円",
-      "いちねんごひゃくろくじゅうまん〜ななひゃくごじゅうまんえん"
-     ]
-    }
-   },
    "learn": {
     "w": [
      [
-      "面接",
-      "めんせつ",
-      "job interview",
-      "phỏng vấn",
-      "DIỆN TIẾP"
-     ],
-     [
-      "ぐらい",
-      "ぐらい",
-      "about, around",
-      "khoảng",
-      "",
-      5
+      "会話",
+      "かいわ",
+      "conversation",
+      "hội thoại",
+      "HỘI THOẠI"
      ],
      [
       "毎日",
@@ -1237,6 +1003,13 @@
       "every day",
       "mỗi ngày",
       "MỖI NHẬT"
+     ],
+     [
+      "5年",
+      "ごねん",
+      "5 years",
+      "5 năm",
+      "NGŨ NIÊN"
      ],
      [
       "勉強します",
@@ -1258,12 +1031,18 @@
      ]
     }
    },
+   "job": {
+    "company": "AI Robot Association",
+    "city": "Tokyo",
+    "role": "Data Engineer (1-year contract, renewable)",
+    "jp": "Conversational",
+    "pay": "",
+    "exp": "5+ years",
+    "visa": true,
+    "move": true,
+    "abroad": true
+   },
    "vo": "j"
   }
- ],
- "level": {
-  "lesson": 7,
-  "book": "Minna no Nihongo"
- },
- "js": 10
+ ]
 }
