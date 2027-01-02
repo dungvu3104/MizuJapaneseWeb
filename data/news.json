@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "updated": "2027-01-01T19:50:00+07:00",
+ "date": "2027-01-02",
+ "updated": "2027-01-02T19:55:00+07:00",
  "js": 10,
  "level": {
   "lesson": 7,
@@ -8,676 +8,662 @@
  },
  "items": [
   {
-   "id": "2027-01-01-21",
+   "id": "2027-01-02-01",
    "cat": "gacha",
-   "title": "Kuro Games' Burn Nor Blaze will have no character gacha",
-   "sum": "After its first technical test, Kuro Games wrote that Burn Nor Blaze will have no character gacha: every character is earned by playing, and money will come mainly from cosmetics. There's no release date or price yet.",
-   "date": "2026-12-31",
-   "src": "Tooltip",
-   "url": "https://tooltip.gg/gacha-games/burn-nor-blaze/technical-test-letter/",
-   "yt": "bHfK5Lggm9o",
-   "vt": "『バーン・ノア・ブレイズ』初公開PV · Burn Nor Blaze",
+   "title": "Fate/Grand Order adds Touko Aozaki as a limited 5-star Caster",
+   "sum": "TYPE-MOON revealed Touko Aozaki on its New Year's Eve special, and her banner runs until January 15. A new story chapter follows in early February. Both are in the Japanese version only for now.",
+   "date": "2027-01-02",
+   "src": "Zero1 Gaming",
+   "url": "https://zero1gaming.io/news/fate-grand-order-touko-aozaki-february-2027-story-chapter",
+   "yt": "r1k-uuYXb0Y",
+   "vt": "蒼崎橙子 伽藍の堂 · Fate/Grand Order",
    "ja": {
     "t": [
-     "バーン・ノア・ブレイズ：キャラクターのガチャはありません",
-     "バーン・ノア・ブレイズ：キャラクターのガチャはありません"
+     "FGO：蒼崎橙子は1月15日まで",
+     "FGO：あおざきとうこはいちがつじゅうごにちまで"
     ],
-    "vi": "Burn Nor Blaze: không có gacha nhân vật"
+    "vi": "FGO: Aozaki Touko đến ngày 15/1"
    },
    "talk": [
     [
      "ユキ",
-     "クロゲームズの新しいゲーム、バーン・ノア・ブレイズのニュースです。",
-     "クロゲームズのあたらしいゲーム、バーン・ノア・ブレイズのニュースです。",
-     "News on Burn Nor Blaze, Kuro Games' new game.",
-     "Tin về Burn Nor Blaze, game mới của Kuro Games."
+     "フェイト・グランドオーダーに、蒼崎橙子が来ました！",
+     "フェイト・グランドオーダーに、あおざきとうこがきました！",
+     "Touko Aozaki has arrived in Fate/Grand Order!",
+     "Aozaki Touko đã đến Fate/Grand Order!"
     ],
     [
      "ハル",
-     "キャラクターのガチャはありません！キャラクターはゲームでもらいます。",
-     "キャラクターのガチャはありません！キャラクターはゲームでもらいます。",
-     "There's no character gacha! You get characters by playing.",
-     "Không có gacha nhân vật! Bạn nhận nhân vật bằng cách chơi game."
+     "星5のキャスターです。ガチャは1月15日までです。",
+     "ほしごのキャスターです。ガチャはいちがつじゅうごにちまでです。",
+     "She's a 5-star Caster. Her banner runs until January 15.",
+     "Cô ấy là Caster 5 sao. Gacha đến hết ngày 15/1."
     ],
     [
      "ユキ",
-     "ゲームの会社は、キャラクターの服を売ります。",
-     "ゲームのかいしゃは、キャラクターのふくをうります。",
-     "The studio will sell outfits for characters instead.",
-     "Công ty sẽ bán trang phục cho nhân vật."
+     "2月の初めに、新しい話もあります。でも、日本だけです。",
+     "にがつのはじめに、あたらしいはなしもあります。でも、にほんだけです。",
+     "A new story chapter comes in early February too, but only in Japan for now.",
+     "Đầu tháng 2 còn có chương truyện mới, nhưng hiện chỉ ở bản Nhật."
     ]
    ],
    "learn": {
     "w": [
      [
-      "新しい",
-      "あたらしい",
-      "new",
-      "mới",
-      "TÂN"
-     ],
-     [
-      "ありません",
-      "ありません",
-      "there isn't",
-      "không có",
+      "蒼崎橙子",
+      "あおざきとうこ",
+      "Touko Aozaki",
+      "Aozaki Touko",
       ""
      ],
      [
-      "服",
-      "ふく",
-      "clothes",
-      "quần áo",
-      "PHỤC"
-     ],
-     [
-      "売ります",
-      "うります",
-      "sell",
-      "bán",
-      "MẠI"
-     ]
-    ],
-    "g": {
-     "p": "N で (by means of)",
-     "l": 7,
-     "en": "で after a noun can mean \"by, through\": ゲームでもらいます = you get them through the game. 箸で食べます = eat with chopsticks.",
-     "vi": "で sau danh từ có thể chỉ phương tiện: ゲームでもらいます = nhận qua việc chơi game. 箸で食べます = ăn bằng đũa.",
-     "ex": [
-      "キャラクターはゲームでもらいます。",
-      "キャラクターはゲームでもらいます。",
-      "You get characters through the game."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2027-01-01-22",
-   "cat": "gacha",
-   "title": "Genshin Impact: Nicole and Varka banners run January 5 to 26",
-   "sum": "In the second half of version 7.3, Nicole (Pyro) and Varka (Anemo) are the two 5-star characters from January 5 to January 26, with Prune, Thoma and Noelle as the 4-stars.",
-   "date": "2026-12-31",
-   "src": "Tooltip",
-   "url": "https://tooltip.gg/gacha-games/genshin-impact/nicole-varka-wishes/",
-   "yt": "-8JSKIEGYyo",
-   "vt": "Character Trailer: Nicole · Genshin Impact",
-   "ja": {
-    "t": [
-     "原神：ニコールとヴァルカは1月5日から",
-     "げんしん：ニコールとヴァルカはいちがついつかから"
-    ],
-    "vi": "Genshin Impact: Nicole và Varka từ ngày 5/1"
-   },
-   "talk": [
-    [
-     "ハル",
-     "原神のバージョン7.3のニュースです。",
-     "げんしんのバージョンなな.さんのニュースです。",
-     "Genshin Impact version 7.3 news.",
-     "Tin phiên bản 7.3 của Genshin Impact."
-    ],
-    [
-     "ユキ",
-     "星5のキャラクターは、ニコールとヴァルカです。",
-     "ほしごのキャラクターは、ニコールとヴァルカです。",
-     "The 5-star characters are Nicole and Varka.",
-     "Nhân vật 5 sao là Nicole và Varka."
-    ],
-    [
-     "ハル",
-     "1月5日から26日までです。",
-     "いちがついつかからにじゅうろくにちまでです。",
-     "It runs from January 5 to 26.",
-     "Từ ngày 5 đến ngày 26 tháng 1."
-    ]
-   ],
-   "learn": {
-    "w": [
-     [
-      "原神",
-      "げんしん",
-      "Genshin Impact",
-      "Genshin Impact",
-      "NGUYÊN THẦN"
-     ],
-     [
-      "星5",
-      "ほしご",
-      "5-star",
-      "5 sao",
-      "TINH NGŨ"
-     ],
-     [
-      "5日",
-      "いつか",
-      "the 5th",
-      "ngày 5",
-      "NGŨ NHẬT",
-      5
-     ],
-     [
-      "26日",
-      "にじゅうろくにち",
-      "the 26th",
-      "ngày 26",
+      "15日",
+      "じゅうごにち",
+      "the 15th",
+      "ngày 15",
       "",
       5
+     ],
+     [
+      "初め",
+      "はじめ",
+      "beginning",
+      "đầu",
+      "SƠ"
+     ],
+     [
+      "日本",
+      "にほん",
+      "Japan",
+      "Nhật Bản",
+      "NHẬT BẢN",
+      1
      ]
     ],
     "g": {
-     "p": "～から ～まで (from … to …)",
+     "p": "～まで (until)",
      "l": 4,
-     "en": "から is the start and まで the end: 5日から26日まで = from the 5th to the 26th.",
-     "vi": "から là điểm bắt đầu, まで là điểm kết thúc: 5日から26日まで = từ ngày 5 đến ngày 26.",
+     "en": "まで after a time means \"until\": 1月15日までです = it runs until January 15.",
+     "vi": "まで sau thời gian nghĩa là \"đến\": 1月15日までです = đến hết ngày 15/1.",
      "ex": [
-      "1月5日から26日までです。",
-      "いちがついつかからにじゅうろくにちまでです。",
-      "It's from January 5 to 26."
+      "ガチャは1月15日までです。",
+      "ガチャはいちがつじゅうごにちまでです。",
+      "The banner runs until January 15."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2027-01-01-23",
+   "id": "2027-01-02-02",
    "cat": "gacha",
-   "title": "Wuthering Waves shows a second new 5-star for 4.1",
-   "sum": "Kuro Games' teaser posts show Cairn, a masked hunter who can control water, as the second new 5-star for version 4.1 after Amethyst. His attribute, weapon and banner dates aren't official yet.",
-   "date": "2026-12-30",
-   "src": "FandomWire",
-   "url": "https://fandomwire.com/wuthering-waves-cairn-version-4-1-banners/",
+   "title": "Heaven Burns Red's New Year campaign gives up to 170 free pulls",
+   "sum": "The Japanese version's New Year campaign gives up to 170 free pulls (100 from login bonuses, 70 from bingo missions) plus 3,000 Quartz. The login bonus runs until January 18, Japan time.",
+   "date": "2026-12-31",
+   "src": "GachaGo",
+   "url": "https://gachago.com/en/news/heaven-burns-red-new-year-2027-free-pulls",
+   "yt": "uIFybpt5Mwk",
+   "vt": "ヘブバン情報局プラス 年末年始情報公開！ · Heaven Burns Red",
    "ja": {
     "t": [
-     "鳴潮4.1：もう一人の新しい星5",
-     "めいちょうよん.いち：もうひとりのあたらしいほしご"
+     "ヘブバン：お正月に無料ガチャ170回",
+     "ヘブバン：おしょうがつにむりょうガチャひゃくななじゅっかい"
     ],
-    "vi": "Wuthering Waves 4.1: thêm một nhân vật 5 sao mới"
+    "vi": "Heaven Burns Red: 170 lượt gacha miễn phí dịp Tết"
    },
    "talk": [
     [
+     "ハル",
+     "ヘブンバーンズレッドのお正月のイベントです。",
+     "ヘブンバーンズレッドのおしょうがつのイベントです。",
+     "Heaven Burns Red's New Year event.",
+     "Sự kiện Tết của Heaven Burns Red."
+    ],
+    [
      "ユキ",
-     "鳴潮のバージョン4.1に、新しい星5のキャラクターが二人来ます。",
-     "めいちょうのバージョンよん.いちに、あたらしいほしごのキャラクターがふたりきます。",
-     "Two new 5-star characters are coming in Wuthering Waves 4.1.",
-     "Wuthering Waves 4.1 sẽ có hai nhân vật 5 sao mới."
+     "無料のガチャを170回までもらいます！",
+     "むりょうのガチャをひゃくななじゅっかいまでもらいます！",
+     "You get up to 170 free pulls!",
+     "Bạn nhận tối đa 170 lượt gacha miễn phí!"
     ],
     [
      "ハル",
-     "もう一人は、マスクの男の人です。水の力があります。",
-     "もうひとりは、マスクのおとこのひとです。みずのちからがあります。",
-     "The second one, Cairn, is a masked man. He has power over water.",
-     "Người thứ hai, Cairn, là một người đàn ông đeo mặt nạ. Anh ấy có sức mạnh của nước."
-    ],
-    [
-     "ユキ",
-     "でも、ガチャの日はまだわかりません。",
-     "でも、ガチャのひはまだわかりません。",
-     "But the banner dates aren't known yet.",
-     "Nhưng ngày mở gacha thì vẫn chưa rõ."
+     "毎日ログインしましょう。ログインボーナスは1月18日までです。",
+     "まいにちログインしましょう。ログインボーナスはいちがつじゅうはちにちまでです。",
+     "Let's log in every day. The login bonus runs until January 18.",
+     "Hãy đăng nhập mỗi ngày nhé. Quà đăng nhập đến hết ngày 18/1."
     ]
    ],
    "learn": {
     "w": [
      [
-      "二人",
-      "ふたり",
-      "two people",
-      "hai người",
-      "NHỊ NHÂN",
+      "お正月",
+      "おしょうがつ",
+      "New Year",
+      "Tết",
+      "CHÍNH NGUYỆT"
+     ],
+     [
+      "170回",
+      "ひゃくななじゅっかい",
+      "170 times",
+      "170 lần",
+      "",
       11
      ],
      [
-      "男の人",
-      "おとこのひと",
-      "man",
-      "người đàn ông",
-      "NAM NHÂN"
+      "毎日",
+      "まいにち",
+      "every day",
+      "mỗi ngày",
+      "MỖI NHẬT"
      ],
      [
-      "水",
-      "みず",
-      "water",
-      "nước",
-      "THỦY"
-     ],
-     [
-      "まだ",
-      "まだ",
-      "not yet",
-      "vẫn chưa",
-      "",
-      7
-     ]
-    ],
-    "g": {
-     "p": "まだ ～ません (not yet)",
-     "l": 7,
-     "en": "まだ with a negative verb means \"not yet\": まだわかりません = we don't know yet. Lesson 7 has もう～ました and まだです.",
-     "vi": "まだ với động từ phủ định nghĩa là \"vẫn chưa\": まだわかりません = vẫn chưa biết. Bài 7 có もう～ました và まだです.",
-     "ex": [
-      "ガチャの日はまだわかりません。",
-      "ガチャのひはまだわかりません。",
-      "The banner dates aren't known yet."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2027-01-01-24",
-   "cat": "dev",
-   "title": "Tim Sweeney: developers have \"a few months\" to adapt to AI",
-   "sum": "In a post on X, Epic's CEO said developers have \"a few months\" to adapt to AI, \"not years.\" 80 Level also reports that Unreal Engine 6 drops Blueprints for Verse, with early access aimed at the end of 2027.",
-   "date": "2026-12-30",
-   "src": "80 Level",
-   "url": "https://80.lv/articles/tim-sweeney-says-game-developers-have-a-few-months-to-adapt-to-ai-not-years",
-   "ja": {
-    "t": [
-     "エピックの社長、AIの話",
-     "エピックのしゃちょう、AIのはなし"
-    ],
-    "vi": "CEO Epic nói về AI"
-   },
-   "talk": [
-    [
-     "ハル",
-     "エピックゲームズの社長、ティム・スウィーニーさんの話です。",
-     "エピックゲームズのしゃちょう、ティム・スウィーニーさんのはなしです。",
-     "This is about Tim Sweeney, the head of Epic Games.",
-     "Đây là chuyện của Tim Sweeney, giám đốc Epic Games."
-    ],
-    [
-     "ユキ",
-     "AIの準備の時間は、何年もありません。数か月です。",
-     "AIのじゅんびのじかんは、なんねんもありません。すうかげつです。",
-     "He says developers don't have years to get ready for AI, only a few months.",
-     "Ông ấy nói thời gian chuẩn bị cho AI không phải vài năm, mà chỉ vài tháng."
-    ],
-    [
-     "ハル",
-     "アンリアルエンジン6は、2027年の終わりにアーリーアクセスです。",
-     "アンリアルエンジンろくは、にせんにじゅうななねんのおわりにアーリーアクセスです。",
-     "Unreal Engine 6 early access is aimed at the end of 2027.",
-     "Unreal Engine 6 dự kiến mở truy cập sớm vào cuối năm 2027."
-    ]
-   ],
-   "learn": {
-    "w": [
-     [
-      "社長",
-      "しゃちょう",
-      "company president",
-      "giám đốc",
-      "XÃ TRƯỞNG"
-     ],
-     [
-      "話",
-      "はなし",
-      "talk, story",
-      "câu chuyện",
-      "THOẠI"
-     ],
-     [
-      "時間",
-      "じかん",
-      "time",
-      "thời gian",
-      "THỜI GIAN"
-     ],
-     [
-      "数か月",
-      "すうかげつ",
-      "a few months",
-      "vài tháng",
-      "SỐ NGUYỆT"
-     ]
-    ],
-    "g": {
-     "p": "time + に",
-     "l": 4,
-     "en": "Put に after a time to say when: 2027年の終わりに = at the end of 2027.",
-     "vi": "Thêm に sau thời gian để nói khi nào: 2027年の終わりに = vào cuối năm 2027.",
-     "ex": [
-      "2027年の終わりにアーリーアクセスです。",
-      "にせんにじゅうななねんのおわりにアーリーアクセスです。",
-      "Early access is at the end of 2027."
-     ]
-    }
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2027-01-01-25",
-   "cat": "dev",
-   "title": "Free Unreal assets on Fab until January 12",
-   "sum": "Fab's giveaway from December 29 to January 12 includes Sandstorm FX, a low poly animated animal pack and forest environment assets. Once you claim them, they're yours to keep.",
-   "date": "2026-12-29",
-   "src": "GameFromScratch",
-   "url": "https://gamefromscratch.com/free-gamedev-asset-giveaways-dec-29-jan-12/",
-   "ja": {
-    "t": [
-     "ファブ：無料のアセットは1月12日まで",
-     "ファブ：むりょうのアセットはいちがつじゅうににちまで"
-    ],
-    "vi": "Fab: tài nguyên miễn phí đến ngày 12/1"
-   },
-   "talk": [
-    [
-     "ユキ",
-     "ファブで、アンリアルエンジンのアセットが無料です。",
-     "ファブで、アンリアルエンジンのアセットがむりょうです。",
-     "Unreal Engine assets are free on Fab.",
-     "Tài nguyên Unreal Engine đang miễn phí trên Fab."
-    ],
-    [
-     "ハル",
-     "砂あらしのエフェクトと、動物のモデルがあります。",
-     "すなあらしのエフェクトと、どうぶつのモデルがあります。",
-     "There are sandstorm effects and animal models.",
-     "Có hiệu ứng bão cát và mô hình động vật."
-    ],
-    [
-     "ユキ",
-     "1月12日までです。早く、もらいましょう！",
-     "いちがつじゅうににちまでです。はやく、もらいましょう！",
-     "It's until January 12. Let's grab them soon!",
-     "Đến hết ngày 12/1. Nhanh tay nhận thôi!"
-    ]
-   ],
-   "learn": {
-    "w": [
-     [
-      "無料",
-      "むりょう",
-      "free (no cost)",
-      "miễn phí",
-      "VÔ LIỆU"
-     ],
-     [
-      "動物",
-      "どうぶつ",
-      "animal",
-      "động vật",
-      "ĐỘNG VẬT"
-     ],
-     [
-      "12日",
-      "じゅうににち",
-      "the 12th",
-      "ngày 12",
+      "18日",
+      "じゅうはちにち",
+      "the 18th",
+      "ngày 18",
       "",
       5
-     ],
-     [
-      "早く",
-      "はやく",
-      "soon, quickly",
-      "nhanh",
-      "TẢO"
      ]
     ],
     "g": {
      "p": "～ましょう (let's …)",
      "l": 6,
-     "en": "～ましょう invites someone to do it with you: もらいましょう = let's get them.",
-     "vi": "～ましょう rủ cùng làm: もらいましょう = cùng nhận nhé.",
+     "en": "～ましょう invites someone to do it with you: ログインしましょう = let's log in.",
+     "vi": "～ましょう rủ cùng làm: ログインしましょう = cùng đăng nhập nhé.",
      "ex": [
-      "早く、もらいましょう！",
-      "はやく、もらいましょう！",
-      "Let's grab them soon!"
+      "毎日ログインしましょう。",
+      "まいにちログインしましょう。",
+      "Let's log in every day."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2027-01-01-26",
+   "id": "2027-01-02-03",
    "cat": "dev",
-   "title": "Ska Studios reveals Salt and Sacrilege for 2027",
-   "sum": "The third Salt game returns to the series' roots with a seamless open world. It's coming to PC and consoles in 2027.",
-   "date": "2026-12-30",
-   "src": "80 Level",
-   "url": "https://80.lv/articles/2d-soulslike-series-salt-and-sanctuary-returns-with-third-game",
-   "yt": "G-MkN_pnJGk",
-   "vt": "Salt and Sacrilege Announcement Trailer · Ska Studios",
+   "title": "Toshihiro Nagoshi speaks for the first time since his studio closed",
+   "sum": "On a Famitsu stream, Nagoshi said he's doing fine and wanted to finish Gang of Dragon. Bloomberg reported that NetEase pulled funding after the game needed ¥7 billion more, and he says he'll now work freelance.",
+   "date": "2027-01-01",
+   "src": "VGC",
+   "url": "https://www.videogameschronicle.com/news/toshihiro-nagoshi-breaks-silence-after-seeing-his-studio-closed/",
    "ja": {
     "t": [
-     "ソルトシリーズの3作目は2027年",
-     "ソルトシリーズのさんさくめはにせんにじゅうななねん"
+     "名越稔洋さん、これからはフリー",
+     "なごしとしひろさん、これからはフリー"
     ],
-    "vi": "Phần 3 của series Salt ra mắt năm 2027"
+    "vi": "Toshihiro Nagoshi lên tiếng, sẽ làm tự do"
    },
    "talk": [
     [
+     "ユキ",
+     "龍が如くの名越稔洋さんのニュースです。",
+     "りゅうがごとくのなごしとしひろさんのニュースです。",
+     "News about Toshihiro Nagoshi, the creator of Yakuza.",
+     "Tin về Toshihiro Nagoshi, cha đẻ Yakuza."
+    ],
+    [
      "ハル",
-     "スカ・スタジオの新しいゲーム、ソルト・アンド・サクリレッジです。",
-     "スカ・スタジオのあたらしいゲーム、ソルト・アンド・サクリレッジです。",
-     "Ska Studios' new game is Salt and Sacrilege.",
-     "Game mới của Ska Studios là Salt and Sacrilege."
+     "ゲームは、あと70億円要りました。ネットイースは、お金を出しませんでした。",
+     "ゲームは、あとななじゅうおくえんいりました。ネットイースは、おかねをだしませんでした。",
+     "Bloomberg says the game needed ¥7 billion more, and NetEase didn't put up the money.",
+     "Theo Bloomberg, game cần thêm 7 tỷ yên và NetEase đã không chi."
     ],
     [
      "ユキ",
-     "ソルトシリーズの3作目です。2027年に、パソコンとゲーム機で出ます。",
-     "ソルトシリーズのさんさくめです。にせんにじゅうななねんに、パソコンとゲームきででます。",
-     "It's the third Salt game, coming to PC and consoles in 2027.",
-     "Đây là phần 3 của series Salt, ra mắt trên máy tính và console năm 2027."
+     "これから、名越さんはフリーで働きます。",
+     "これから、なごしさんはフリーではたらきます。",
+     "From now on, Nagoshi will work freelance.",
+     "Từ nay, Nagoshi sẽ làm việc tự do."
     ]
    ],
    "learn": {
     "w": [
      [
-      "3作目",
-      "さんさくめ",
-      "third game in a series",
-      "phần thứ 3",
-      "TAM TÁC MỤC"
+      "70億円",
+      "ななじゅうおくえん",
+      "7 billion yen",
+      "7 tỷ yên",
+      ""
      ],
      [
-      "ゲーム機",
-      "ゲームき",
-      "game console",
-      "máy chơi game",
-      "CƠ"
+      "お金",
+      "おかね",
+      "money",
+      "tiền",
+      "KIM"
      ],
      [
-      "出ます",
-      "でます",
-      "come out, be released",
-      "ra mắt",
+      "出しませんでした",
+      "だしませんでした",
+      "didn't put up (money)",
+      "đã không chi",
       "XUẤT"
      ],
      [
-      "新しい",
-      "あたらしい",
-      "new",
-      "mới",
-      "TÂN"
+      "これから",
+      "これから",
+      "from now on",
+      "từ bây giờ",
+      ""
      ]
     ],
     "g": {
-     "p": "year + に",
+     "p": "～ませんでした (didn't)",
      "l": 4,
-     "en": "に after a year says when: 2027年に出ます = it comes out in 2027.",
-     "vi": "に sau năm để nói khi nào: 2027年に出ます = ra mắt vào năm 2027.",
+     "en": "～ませんでした is the past \"not\": 出しませんでした = didn't put up (the money).",
+     "vi": "～ませんでした là phủ định quá khứ: 出しませんでした = đã không chi.",
      "ex": [
-      "2027年に出ます。",
-      "にせんにじゅうななねんにでます。",
-      "It comes out in 2027."
+      "ネットイースは、お金を出しませんでした。",
+      "ネットイースは、おかねをだしませんでした。",
+      "NetEase didn't put up the money."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2027-01-01-27",
-   "cat": "steam",
-   "title": "Only 30 of Steam's 100 top earners of 2026 came out in 2026",
-   "sum": "Steam's Best of 2026 lists the 100 highest-earning games, and only 30 were released this year. The Platinum tier's 12 games include Counter-Strike 2, Crimson Desert and Marvel Rivals.",
-   "date": "2026-12-30",
-   "src": "Game Informer",
-   "url": "https://gameinformer.com/2026/12/30/just-30-of-the-100-best-selling-games-on-steam-in-2026-were-released-this-year",
+   "id": "2027-01-02-04",
+   "cat": "dev",
+   "title": "AAA budgets average $170M, with fewer AAA games",
+   "sum": "Boston Consulting Group estimates the average AAA budget at $170M in 2026 ($233M counting GTA 6), up from $41M in 2009 to 2013. It counted 29 AAA releases in 2026, down from 41 in 2023.",
+   "date": "2027-01-01",
+   "src": "GameDev Reports",
+   "url": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2fa",
    "ja": {
     "t": [
-     "スチームの2026年ベスト：新しいゲームは30本",
-     "スチームのにせんにじゅうろくねんベスト：あたらしいゲームはさんじゅっぽん"
+     "AAAゲームの予算は1億7000万ドル",
+     "AAAゲームのよさんはいちおくななせんまんドル"
     ],
-    "vi": "Steam 2026: chỉ 30 game mới trong top 100"
+    "vi": "Ngân sách game AAA trung bình 170 triệu đô"
    },
    "talk": [
     [
+     "ハル",
+     "ボストン・コンサルティング・グループの数字です。",
+     "ボストン・コンサルティング・グループのすうじです。",
+     "These are Boston Consulting Group's numbers.",
+     "Đây là số liệu của Boston Consulting Group."
+    ],
+    [
      "ユキ",
-     "スチームの2026年のベスト100が出ました。",
-     "スチームのにせんにじゅうろくねんのベストひゃくがでました。",
-     "Steam's Best of 2026 top 100 is out.",
-     "Steam đã công bố top 100 của năm 2026."
+     "2026年のAAAゲームは、1本1億7000万ドルぐらいです。",
+     "にせんにじゅうろくねんのAAAゲームは、いっぽんいちおくななせんまんドルぐらいです。",
+     "In 2026, an AAA game cost about $170 million each.",
+     "Năm 2026, mỗi game AAA tốn khoảng 170 triệu đô."
     ],
     [
      "ハル",
-     "でも、2026年の新しいゲームは30本だけです。",
-     "でも、にせんにじゅうろくねんのあたらしいゲームはさんじゅっぽんだけです。",
-     "But only 30 of them are new 2026 games.",
-     "Nhưng chỉ có 30 game mới của năm 2026."
-    ],
-    [
-     "ユキ",
-     "みんな、古いゲームをたくさんしますね。",
-     "みんな、ふるいゲームをたくさんしますね。",
-     "Lots of people keep playing older games, huh.",
-     "Mọi người vẫn chơi nhiều game cũ nhỉ."
+     "2023年は41本、2026年は29本だけです。",
+     "にせんにじゅうさんねんはよんじゅういっぽん、にせんにじゅうろくねんはにじゅうきゅうほんだけです。",
+     "There were 41 AAA games in 2023, and only 29 in 2026.",
+     "Năm 2023 có 41 game AAA, năm 2026 chỉ có 29."
     ]
    ],
    "learn": {
     "w": [
      [
-      "古い",
-      "ふるい",
-      "old",
-      "cũ",
-      "CỔ"
+      "予算",
+      "よさん",
+      "budget",
+      "ngân sách",
+      "DỰ TOÁN"
      ],
      [
-      "30本",
-      "さんじゅっぽん",
-      "30 (games)",
-      "30 (trò)",
-      "TAM THẬP BẢN"
+      "数字",
+      "すうじ",
+      "number, figure",
+      "con số",
+      "SỐ TỰ"
      ],
      [
-      "たくさん",
-      "たくさん",
-      "a lot",
-      "nhiều",
+      "ぐらい",
+      "ぐらい",
+      "about",
+      "khoảng",
+      "",
+      11
+     ],
+     [
+      "29本",
+      "にじゅうきゅうほん",
+      "29 (games)",
+      "29 (trò)",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "～ぐらい (about)",
+     "l": 11,
+     "en": "ぐらい after a number means \"about\": 1億7000万ドルぐらい = about $170 million.",
+     "vi": "ぐらい sau số nghĩa là \"khoảng\": 1億7000万ドルぐらい = khoảng 170 triệu đô.",
+     "ex": [
+      "1本1億7000万ドルぐらいです。",
+      "いっぽんいちおくななせんまんドルぐらいです。",
+      "About $170 million each."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-02-05",
+   "cat": "steam",
+   "title": "Slay the Spire II tops new indie games on Steam",
+   "sum": "Alinea Analytics estimates Slay the Spire II earned over $150 million on Steam, the most of any new indie game this year. These are outside estimates, not the studio's figures.",
+   "date": "2027-01-01",
+   "src": "GameDev Reports",
+   "url": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2fa",
+   "ja": {
+    "t": [
+     "スレイ・ザ・スパイア2、1億5000万ドル",
+     "スレイ・ザ・スパイアに、いちおくごせんまんドル"
+    ],
+    "vi": "Slay the Spire II: hơn 150 triệu đô"
+   },
+   "talk": [
+    [
+     "ユキ",
+     "スチームの新しいインディーゲームの1位は、スレイ・ザ・スパイア2です。",
+     "スチームのあたらしいインディーゲームのいちいは、スレイ・ザ・スパイアにです。",
+     "Slay the Spire II is No. 1 among new indie games on Steam.",
+     "Slay the Spire II đứng đầu các game indie mới trên Steam."
+    ],
+    [
+     "ハル",
+     "1億5000万ドル以上、売れました！",
+     "いちおくごせんまんドルいじょう、うれました！",
+     "It earned over $150 million!",
+     "Game đã thu về hơn 150 triệu đô!"
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "1位",
+      "いちい",
+      "first place",
+      "hạng 1",
+      "NHẤT VỊ"
+     ],
+     [
+      "以上",
+      "いじょう",
+      "or more, over",
+      "trở lên",
+      "DĨ THƯỢNG"
+     ],
+     [
+      "売れました",
+      "うれました",
+      "sold",
+      "đã bán được",
+      "MẠI"
+     ],
+     [
+      "インディー",
+      "インディー",
+      "indie",
+      "indie",
+      ""
+     ]
+    ],
+    "g": {
+     "p": "N1 は N2 です",
+     "l": 1,
+     "en": "The first Minna pattern: 1位はスレイ・ザ・スパイア2です = No. 1 is Slay the Spire II.",
+     "vi": "Mẫu đầu tiên trong Minna: 1位はスレイ・ザ・スパイア2です = hạng 1 là Slay the Spire II.",
+     "ex": [
+      "1位は、スレイ・ザ・スパイア2です。",
+      "いちいは、スレイ・ザ・スパイアにです。",
+      "No. 1 is Slay the Spire II."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-02-06",
+   "cat": "steam",
+   "title": "Resident Evil Requiem earns $213M on Steam",
+   "sum": "Alinea Analytics estimates Resident Evil Requiem earned $213 million on Steam this year, and new games from Japanese developers $667 million in total.",
+   "date": "2027-01-01",
+   "src": "GameDev Reports",
+   "url": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2fa",
+   "ja": {
+    "t": [
+     "バイオハザード レクイエム、2億1300万ドル",
+     "バイオハザード レクイエム、におくいっせんさんびゃくまんドル"
+    ],
+    "vi": "Resident Evil Requiem: 213 triệu đô trên Steam"
+   },
+   "talk": [
+    [
+     "ハル",
+     "バイオハザード レクイエムは、スチームで2億1300万ドルです。",
+     "バイオハザード レクイエムは、スチームでにおくいっせんさんびゃくまんドルです。",
+     "Resident Evil Requiem made $213 million on Steam.",
+     "Resident Evil Requiem thu 213 triệu đô trên Steam."
+    ],
+    [
+     "ユキ",
+     "日本の会社の新しいゲームは、ぜんぶで6億6700万ドルです！",
+     "にほんのかいしゃのあたらしいゲームは、ぜんぶでろくおくろくせんななひゃくまんドルです！",
+     "New games from Japanese companies made $667 million in total!",
+     "Game mới của các công ty Nhật thu tổng cộng 667 triệu đô!"
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "日本",
+      "にほん",
+      "Japan",
+      "Nhật Bản",
+      "NHẬT BẢN"
+     ],
+     [
+      "会社",
+      "かいしゃ",
+      "company",
+      "công ty",
+      "HỘI XÃ"
+     ],
+     [
+      "ぜんぶで",
+      "ぜんぶで",
+      "in total",
+      "tổng cộng",
       ""
      ],
      [
-      "だけ",
-      "だけ",
-      "only",
-      "chỉ",
+      "2億",
+      "におく",
+      "200 million",
+      "200 triệu",
+      "NHỊ ỨC"
+     ]
+    ],
+    "g": {
+     "p": "N1 の N2",
+     "l": 1,
+     "en": "の joins two nouns: 日本の会社 = Japanese companies.",
+     "vi": "の nối hai danh từ: 日本の会社 = công ty Nhật.",
+     "ex": [
+      "日本の会社の新しいゲームです。",
+      "にほんのかいしゃのあたらしいゲームです。",
+      "They're new games from Japanese companies."
+     ]
+    }
+   },
+   "vo": "j"
+  },
+  {
+   "id": "2027-01-02-07",
+   "cat": "steam",
+   "title": "A $5.99 game earns $90.8M in 100 days",
+   "sum": "Alinea Analytics estimates Meccha Chameleon, a $5.99 game, earned $90.8 million on Steam in its first 100 days, 10th among new games by revenue.",
+   "date": "2027-01-01",
+   "src": "GameDev Reports",
+   "url": "https://gamedevreports.substack.com/p/weekly-gaming-reports-recap-december-2fa",
+   "ja": {
+    "t": [
+     "5.99ドルのゲーム、100日で9080万ドル",
+     "ご.きゅうじゅうきゅうドルのゲーム、ひゃくにちできゅうせんはちじゅうまんドル"
+    ],
+    "vi": "Game 5,99 đô thu 90,8 triệu đô trong 100 ngày"
+   },
+   "talk": [
+    [
+     "ユキ",
+     "メッチャ・カメレオンは、5.99ドルの安いゲームです。",
+     "メッチャ・カメレオンは、ご.きゅうじゅうきゅうドルのやすいゲームです。",
+     "Meccha Chameleon is a cheap $5.99 game.",
+     "Meccha Chameleon là game rẻ, giá 5,99 đô."
+    ],
+    [
+     "ハル",
+     "でも、100日で9080万ドル売れました！",
+     "でも、ひゃくにちできゅうせんはちじゅうまんドルうれました！",
+     "But it earned $90.8 million in 100 days!",
+     "Nhưng trong 100 ngày đã thu 90,8 triệu đô!"
+    ]
+   ],
+   "learn": {
+    "w": [
+     [
+      "安い",
+      "やすい",
+      "cheap",
+      "rẻ",
+      "AN",
+      8
+     ],
+     [
+      "100日",
+      "ひゃくにち",
+      "100 days",
+      "100 ngày",
       ""
+     ],
+     [
+      "でも",
+      "でも",
+      "but",
+      "nhưng",
+      ""
+     ],
+     [
+      "売れました",
+      "うれました",
+      "sold",
+      "đã bán được",
+      "MẠI"
      ]
     ],
     "g": {
      "p": "い-adjective + noun",
      "l": 8,
-     "en": "An い-adjective goes straight before a noun: 古いゲーム = old games, 新しいゲーム = new games. This is lesson 8, your next one!",
-     "vi": "Tính từ đuôi い đứng ngay trước danh từ: 古いゲーム = game cũ, 新しいゲーム = game mới. Đây là bài 8, bài tiếp theo của bạn!",
+     "en": "An い-adjective goes straight before a noun: 安いゲーム = a cheap game. This is lesson 8, your next one!",
+     "vi": "Tính từ đuôi い đứng ngay trước danh từ: 安いゲーム = game rẻ. Đây là bài 8, bài tiếp theo của bạn!",
      "ex": [
-      "古いゲームをたくさんします。",
-      "ふるいゲームをたくさんします。",
-      "People play a lot of old games."
+      "5.99ドルの安いゲームです。",
+      "ご.きゅうじゅうきゅうドルのやすいゲームです。",
+      "It's a cheap $5.99 game."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2027-01-01-28",
+   "id": "2027-01-02-08",
    "cat": "steam",
-   "title": "Crimson Desert makes Platinum for new releases and top sellers",
-   "sum": "In Steam's Best of 2026, Crimson Desert reached the Platinum tier (the top 12, in no order) for both New Releases and Top Sellers. Phantom Blade Zero got Platinum for New Releases and Gold for Top Sellers.",
-   "date": "2026-12-30",
-   "src": "GamerFuzion",
-   "url": "https://www.gamerfuzion.com/crimson-desert-steam-best-of-2026-platinum-phantom-blade-zero-palworld-top-sellers-tiers/",
+   "title": "Steam Frame tops Steam's New Year's Day chart",
+   "sum": "On Trendoday's tracking of Steam's top sellers for January 1, Valve's Steam Frame headset was No. 1 and Path of Exile 2 No. 2, followed by Rainbow Six Siege, Marvel Rivals and Counter-Strike 2.",
+   "date": "2027-01-01",
+   "src": "Trendoday",
+   "url": "https://trendoday.com/steam/top-sellers/2027/01/01",
    "ja": {
     "t": [
-     "紅の砂漠、スチームでプラチナ",
-     "くれないのさばく、スチームでプラチナ"
+     "1月1日のスチーム：1位はスチームフレーム",
+     "いちがつついたちのスチーム：いちいはスチームフレーム"
     ],
-    "vi": "Crimson Desert đạt hạng Bạch kim trên Steam"
+    "vi": "Steam ngày 1/1: Steam Frame hạng 1"
    },
    "talk": [
     [
      "ハル",
-     "紅の砂漠は、スチームのベストでプラチナです。",
-     "くれないのさばくは、スチームのベストでプラチナです。",
-     "Crimson Desert made Platinum in Steam's Best of 2026.",
-     "Crimson Desert đạt hạng Bạch kim trong Best of 2026 của Steam."
+     "1月1日のスチームのトップセラーです。",
+     "いちがつついたちのスチームのトップセラーです。",
+     "Here are Steam's top sellers on January 1.",
+     "Đây là top bán chạy trên Steam ngày 1/1."
     ],
     [
      "ユキ",
-     "プラチナは、1位から12位までです。",
-     "プラチナは、いちいからじゅうにいまでです。",
-     "Platinum means somewhere from No. 1 to No. 12.",
-     "Bạch kim là từ hạng 1 đến hạng 12."
+     "1位はスチームフレーム、2位はパス・オブ・エグザイル2です。",
+     "いちいはスチームフレーム、にいはパス・オブ・エグザイルにです。",
+     "No. 1 is Steam Frame, and No. 2 is Path of Exile 2.",
+     "Hạng 1 là Steam Frame, hạng 2 là Path of Exile 2."
     ],
     [
      "ハル",
-     "ファントムブレード ゼロも、新しいゲームでプラチナです。",
-     "ファントムブレード ゼロも、あたらしいゲームでプラチナです。",
-     "Phantom Blade Zero is Platinum among new releases too.",
-     "Phantom Blade Zero cũng đạt Bạch kim ở hạng mục game mới."
+     "スチームフレームは、ゲームじゃありません。VRのヘッドセットです。",
+     "スチームフレームは、ゲームじゃありません。VRのヘッドセットです。",
+     "Steam Frame isn't a game. It's a VR headset.",
+     "Steam Frame không phải game. Đó là kính VR."
     ]
    ],
    "learn": {
     "w": [
      [
-      "紅",
-      "くれない",
-      "crimson",
-      "đỏ thẫm",
-      "HỒNG"
-     ],
-     [
-      "砂漠",
-      "さばく",
-      "desert",
-      "sa mạc",
-      "SA MẠC"
-     ],
-     [
-      "12位",
-      "じゅうにい",
-      "12th place",
-      "hạng 12",
+      "トップセラー",
+      "トップセラー",
+      "top sellers",
+      "bán chạy nhất",
       ""
      ],
      [
-      "～も",
-      "～も",
-      "also, too",
-      "cũng",
+      "1日",
+      "ついたち",
+      "the 1st",
+      "ngày 1",
+      "",
+      5
+     ],
+     [
+      "2位",
+      "にい",
+      "second place",
+      "hạng 2",
+      "NHỊ VỊ"
+     ],
+     [
+      "じゃありません",
+      "じゃありません",
+      "is not",
+      "không phải",
       "",
       1
      ]
     ],
     "g": {
-     "p": "N も (also)",
+     "p": "N じゃありません (is not N)",
      "l": 1,
-     "en": "も takes the place of は or が to mean \"also\": ファントムブレード ゼロも = Phantom Blade Zero too.",
-     "vi": "も thay は/が nghĩa là \"cũng\": ファントムブレード ゼロも = Phantom Blade Zero cũng vậy.",
+     "en": "じゃありません is the \"not\" form of です: ゲームじゃありません = it isn't a game.",
+     "vi": "じゃありません là dạng phủ định của です: ゲームじゃありません = không phải game.",
      "ex": [
-      "ファントムブレード ゼロも、プラチナです。",
-      "ファントムブレード ゼロも、プラチナです。",
-      "Phantom Blade Zero is Platinum too."
+      "スチームフレームは、ゲームじゃありません。",
+      "スチームフレームは、ゲームじゃありません。",
+      "Steam Frame isn't a game."
      ]
     }
    },
    "vo": "j"
   },
   {
-   "id": "2027-01-01-29",
+   "id": "2027-01-02-09",
    "cat": "jobs",
    "title": "Mujin hires a robotics algorithm engineer from abroad",
    "sum": "Mujin in Tokyo wants a robotics algorithm engineer for control and motion planning, on site, with 3+ years of experience. No Japanese is needed; it sponsors visas and helps with flights, shipping and housing. Pay is ¥8M to ¥13M a year.",
@@ -780,114 +766,6 @@
     "jp": "Not required",
     "pay": "¥8M–¥13M a year",
     "exp": "3+ years",
-    "visa": true,
-    "move": true,
-    "abroad": true
-   },
-   "vo": "j"
-  },
-  {
-   "id": "2027-01-01-30",
-   "cat": "jobs",
-   "title": "Telexistence needs a robotics software engineer",
-   "sum": "Telexistence in Tokyo is hiring a robotics software engineer for motion planning, with about 2-3+ years of experience. Japanese isn't required but is a plus, work is partly remote, and it offers visa and relocation support. Pay isn't listed.",
-   "date": "2026-12-11",
-   "src": "Japan Dev",
-   "url": "https://japan-dev.com/jobs/telexistence/telexistence-robotics-software-engineer---motion-planning-mrnbzx",
-   "ja": {
-    "t": [
-     "日本の仕事：テレイグジスタンス",
-     "にほんのしごと：テレイグジスタンス"
-    ],
-    "vi": "Việc ở Nhật: Telexistence",
-    "job": {
-     "role": [
-      "ロボットのソフトウェアエンジニア",
-      "ロボットのソフトウェアエンジニア"
-     ],
-     "jp": [
-      "要りません",
-      "いりません"
-     ],
-     "exp": [
-      "2〜3年から",
-      "に〜さんねんから"
-     ]
-    }
-   },
-   "talk": [
-    [
-     "ハル",
-     "テレイグジスタンスも東京の会社です。ロボットのソフトウェアエンジニアを探します。",
-     "テレイグジスタンスもとうきょうのかいしゃです。ロボットのソフトウェアエンジニアをさがします。",
-     "Telexistence is another Tokyo company. They want a robotics software engineer.",
-     "Telexistence cũng là công ty ở Tokyo. Họ tìm kỹ sư phần mềm robot."
-    ],
-    [
-     "ユキ",
-     "日本語は要りません。うちでも、少し働きます。",
-     "にほんごはいりません。うちでも、すこしはたらきます。",
-     "No Japanese needed. You can work from home some of the time.",
-     "Không cần tiếng Nhật. Có thể làm ở nhà một phần thời gian."
-    ],
-    [
-     "ハル",
-     "ビザと引っ越しもサポートします。",
-     "ビザとひっこしもサポートします。",
-     "They help with your visa and the move too.",
-     "Họ cũng hỗ trợ visa và chuyển nhà."
-    ]
-   ],
-   "learn": {
-    "w": [
-     [
-      "探します",
-      "さがします",
-      "look for",
-      "tìm",
-      "THAM"
-     ],
-     [
-      "少し",
-      "すこし",
-      "a little",
-      "một chút",
-      "THIỂU"
-     ],
-     [
-      "うち",
-      "うち",
-      "home",
-      "nhà",
-      ""
-     ],
-     [
-      "引っ越し",
-      "ひっこし",
-      "moving house",
-      "chuyển nhà",
-      "DẪN VIỆT"
-     ]
-    ],
-    "g": {
-     "p": "N1 と N2 (and)",
-     "l": 4,
-     "en": "と joins two nouns: ビザと引っ越し = visas and moving.",
-     "vi": "と nối hai danh từ: ビザと引っ越し = visa và chuyển nhà.",
-     "ex": [
-      "ビザと引っ越しもサポートします。",
-      "ビザとひっこしもサポートします。",
-      "They support visas and moving too."
-     ]
-    }
-   },
-   "job": {
-    "company": "Telexistence",
-    "city": "Tokyo",
-    "role": "Robotics Software Engineer (Motion Planning)",
-    "jp": "Not required (a plus)",
-    "pay": "",
-    "exp": "About 2-3+ years",
     "visa": true,
     "move": true,
     "abroad": true
